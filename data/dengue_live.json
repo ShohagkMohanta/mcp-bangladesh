@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 23:30:58 UTC",
+  "updated_at": "2026-11-29 06:49:37 UTC",
   "source": "DGHS HEOC & Control Room",
   "dengue": {
     "report_date": "25/11/26",
@@ -586,71 +586,71 @@
     ]
   },
   "measles": {
-    "report_date": "26/11/26",
-    "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/10/ead2d6a3-5d54-42ba-b05e-1eb8be196afc.pdf",
+    "report_date": "28/11/26",
+    "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/10/84ae09e7-b16a-4c2d-9c0a-5e0b6c945749.pdf",
     "divisions": [
       {
         "division": "Dhaka",
-        "new_cases_24h": 332,
-        "currently_admitted": 2739,
-        "total_suspected": 108615,
-        "new_deaths_24h": 0,
-        "total_deaths": 563
+        "new_cases_24h": 369,
+        "currently_admitted": 2751,
+        "total_suspected": 109522,
+        "new_deaths_24h": 2,
+        "total_deaths": 568
       },
       {
         "division": "Sylhet",
-        "new_cases_24h": 163,
-        "currently_admitted": 692,
-        "total_suspected": 23858,
-        "new_deaths_24h": 3,
-        "total_deaths": 228
+        "new_cases_24h": 107,
+        "currently_admitted": 677,
+        "total_suspected": 24138,
+        "new_deaths_24h": 1,
+        "total_deaths": 232
       },
       {
         "division": "Chattogram",
-        "new_cases_24h": 245,
-        "currently_admitted": 3280,
-        "total_suspected": 51831,
-        "new_deaths_24h": 1,
-        "total_deaths": 130
+        "new_cases_24h": 160,
+        "currently_admitted": 3282,
+        "total_suspected": 52187,
+        "new_deaths_24h": 2,
+        "total_deaths": 132
       },
       {
         "division": "Mymensingh",
-        "new_cases_24h": 56,
-        "currently_admitted": 574,
-        "total_suspected": 13971,
-        "new_deaths_24h": 1,
-        "total_deaths": 97
+        "new_cases_24h": 67,
+        "currently_admitted": 610,
+        "total_suspected": 14124,
+        "new_deaths_24h": 2,
+        "total_deaths": 99
       },
       {
         "division": "Rajshahi",
-        "new_cases_24h": 11,
-        "currently_admitted": 24,
-        "total_suspected": 12398,
+        "new_cases_24h": 35,
+        "currently_admitted": 31,
+        "total_suspected": 12478,
         "new_deaths_24h": 0,
         "total_deaths": 93
       },
       {
         "division": "Barishal",
-        "new_cases_24h": 75,
-        "currently_admitted": 1020,
-        "total_suspected": 27758,
+        "new_cases_24h": 118,
+        "currently_admitted": 1029,
+        "total_suspected": 28020,
         "new_deaths_24h": 0,
         "total_deaths": 71
       },
       {
         "division": "Khulna",
-        "new_cases_24h": 102,
-        "currently_admitted": 439,
-        "total_suspected": 18019,
-        "new_deaths_24h": 0,
-        "total_deaths": 63
+        "new_cases_24h": 76,
+        "currently_admitted": 438,
+        "total_suspected": 18167,
+        "new_deaths_24h": 1,
+        "total_deaths": 65
       },
       {
         "division": "Rangpur",
-        "new_cases_24h": 23,
-        "currently_admitted": 244,
-        "total_suspected": 5092,
-        "new_deaths_24h": 2,
+        "new_cases_24h": 29,
+        "currently_admitted": 259,
+        "total_suspected": 5140,
+        "new_deaths_24h": 0,
         "total_deaths": 20
       }
     ]

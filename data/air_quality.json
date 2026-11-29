@@ -1,136 +1,136 @@
 {
-  "updated_at": "2026-11-28 23:30:48 UTC",
+  "updated_at": "2026-11-29 06:49:27 UTC",
   "total_cities": 13,
   "cities": [
     {
       "city": "Dhaka",
       "division": "Dhaka",
-      "us_aqi": 108,
+      "us_aqi": 116,
       "category": "Unhealthy for Sensitive Groups",
-      "pm2_5_ugm3": 53.0,
-      "pm10_ugm3": 54.6,
-      "no2_ugm3": 34.8,
-      "o3_ugm3": 17.0
+      "pm2_5_ugm3": 17.6,
+      "pm10_ugm3": 17.6,
+      "no2_ugm3": 6.1,
+      "o3_ugm3": 151.0
     },
     {
       "city": "Narayanganj",
       "division": "Dhaka",
-      "us_aqi": 101,
+      "us_aqi": 109,
       "category": "Unhealthy for Sensitive Groups",
-      "pm2_5_ugm3": 39.0,
-      "pm10_ugm3": 40.3,
-      "no2_ugm3": 29.3,
-      "o3_ugm3": 31.0
+      "pm2_5_ugm3": 25.3,
+      "pm10_ugm3": 25.3,
+      "no2_ugm3": 14.8,
+      "o3_ugm3": 166.0
     },
     {
       "city": "Gazipur",
       "division": "Dhaka",
-      "us_aqi": 108,
+      "us_aqi": 116,
       "category": "Unhealthy for Sensitive Groups",
-      "pm2_5_ugm3": 53.0,
-      "pm10_ugm3": 54.6,
-      "no2_ugm3": 34.8,
-      "o3_ugm3": 17.0
+      "pm2_5_ugm3": 17.6,
+      "pm10_ugm3": 17.6,
+      "no2_ugm3": 6.1,
+      "o3_ugm3": 151.0
     },
     {
       "city": "Chattogram",
       "division": "Chattogram",
-      "us_aqi": 41,
-      "category": "Good",
+      "us_aqi": 52,
+      "category": "Moderate",
       "pm2_5_ugm3": 12.5,
-      "pm10_ugm3": 12.6,
-      "no2_ugm3": 12.7,
-      "o3_ugm3": 27.0
+      "pm10_ugm3": 12.9,
+      "no2_ugm3": 2.8,
+      "o3_ugm3": 145.0
     },
     {
       "city": "Rajshahi",
       "division": "Rajshahi",
-      "us_aqi": 147,
+      "us_aqi": 150,
       "category": "Unhealthy for Sensitive Groups",
-      "pm2_5_ugm3": 58.4,
-      "pm10_ugm3": 60.1,
-      "no2_ugm3": 24.9,
-      "o3_ugm3": 20.0
+      "pm2_5_ugm3": 20.3,
+      "pm10_ugm3": 21.1,
+      "no2_ugm3": 2.7,
+      "o3_ugm3": 133.0
     },
     {
       "city": "Bogura",
       "division": "Rajshahi",
-      "us_aqi": 121,
+      "us_aqi": 120,
       "category": "Unhealthy for Sensitive Groups",
-      "pm2_5_ugm3": 29.3,
-      "pm10_ugm3": 29.8,
-      "no2_ugm3": 14.6,
-      "o3_ugm3": 33.0
+      "pm2_5_ugm3": 17.6,
+      "pm10_ugm3": 18.2,
+      "no2_ugm3": 3.3,
+      "o3_ugm3": 148.0
     },
     {
       "city": "Naogaon",
       "division": "Rajshahi",
-      "us_aqi": 133,
+      "us_aqi": 132,
       "category": "Unhealthy for Sensitive Groups",
-      "pm2_5_ugm3": 43.9,
-      "pm10_ugm3": 44.7,
-      "no2_ugm3": 21.8,
-      "o3_ugm3": 22.0
+      "pm2_5_ugm3": 19.2,
+      "pm10_ugm3": 19.9,
+      "no2_ugm3": 2.5,
+      "o3_ugm3": 132.0
     },
     {
       "city": "Sylhet",
       "division": "Sylhet",
-      "us_aqi": 92,
+      "us_aqi": 86,
       "category": "Moderate",
-      "pm2_5_ugm3": 27.8,
-      "pm10_ugm3": 28.8,
-      "no2_ugm3": 16.7,
-      "o3_ugm3": 27.0
+      "pm2_5_ugm3": 8.8,
+      "pm10_ugm3": 8.8,
+      "no2_ugm3": 2.1,
+      "o3_ugm3": 124.0
     },
     {
       "city": "Khulna",
       "division": "Khulna",
-      "us_aqi": 92,
-      "category": "Moderate",
-      "pm2_5_ugm3": 40.9,
-      "pm10_ugm3": 40.9,
-      "no2_ugm3": 10.3,
-      "o3_ugm3": 57.0
+      "us_aqi": 102,
+      "category": "Unhealthy for Sensitive Groups",
+      "pm2_5_ugm3": 21.5,
+      "pm10_ugm3": 21.5,
+      "no2_ugm3": 4.1,
+      "o3_ugm3": 151.0
     },
     {
       "city": "Barishal",
       "division": "Barishal",
-      "us_aqi": 93,
+      "us_aqi": 98,
       "category": "Moderate",
-      "pm2_5_ugm3": 39.8,
-      "pm10_ugm3": 39.8,
-      "no2_ugm3": 19.7,
-      "o3_ugm3": 40.0
+      "pm2_5_ugm3": 22.0,
+      "pm10_ugm3": 22.0,
+      "no2_ugm3": 3.9,
+      "o3_ugm3": 149.0
     },
     {
       "city": "Rangpur",
       "division": "Rangpur",
-      "us_aqi": 86,
+      "us_aqi": 85,
       "category": "Moderate",
-      "pm2_5_ugm3": 28.4,
-      "pm10_ugm3": 29.3,
-      "no2_ugm3": 13.0,
-      "o3_ugm3": 43.0
+      "pm2_5_ugm3": 17.6,
+      "pm10_ugm3": 18.3,
+      "no2_ugm3": 1.8,
+      "o3_ugm3": 122.0
     },
     {
       "city": "Mymensingh",
       "division": "Mymensingh",
-      "us_aqi": 137,
+      "us_aqi": 139,
       "category": "Unhealthy for Sensitive Groups",
-      "pm2_5_ugm3": 51.3,
-      "pm10_ugm3": 52.0,
-      "no2_ugm3": 38.7,
-      "o3_ugm3": 6.0
+      "pm2_5_ugm3": 9.8,
+      "pm10_ugm3": 10.1,
+      "no2_ugm3": 3.1,
+      "o3_ugm3": 127.0
     },
     {
       "city": "Cumilla",
       "division": "Chattogram",
       "us_aqi": 69,
       "category": "Moderate",
-      "pm2_5_ugm3": 16.7,
-      "pm10_ugm3": 17.1,
-      "no2_ugm3": 14.3,
-      "o3_ugm3": 38.0
+      "pm2_5_ugm3": 11.9,
+      "pm10_ugm3": 12.1,
+      "no2_ugm3": 2.1,
+      "o3_ugm3": 117.0
     }
   ]
 }
