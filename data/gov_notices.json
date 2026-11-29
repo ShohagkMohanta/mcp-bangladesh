@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 06:49:48 UTC",
+  "updated_at": "2026-11-29 16:51:51 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -230,6 +230,13 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "পরিকল্পনা বিভাগের অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক (গ্রেড-১৬) পদে পদোন্নতির লক্ষ্যে কম্পিউটার দক্ষতা যাচাই পরীক্ষা গ্রহণ (৭২৭)",
+      "published_date": "29-11-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/bbb17549-bc07-4011-9d3e-b97b7a941b18.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "সভার নোটিশ (৩৭৭)",
       "published_date": "26-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/b04c7f5e-22cd-4cd6-a4c0-b6d171191ec3.pdf"
@@ -275,13 +282,6 @@
       "title": "সমন্বয় সভার বিজ্ঞপ্তি - সাধারণ অর্থনীতি বিভাগ (৩১)",
       "published_date": "25-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/48161d85-88f1-42b3-8c41-02a2e6af2f5c.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "“বিসিক খাদ্য প্রক্রিয়াজাতকরণ শিল্পনগরী, ঠাকুরগাঁও (১ম সংশোধিত)” প্রকল্পের প্রস্তাবিত ২য় সংশোধিত আরডিপিপি’র ওপর অনুষ্ঠিত প্রকল্প মূল্যায়ন কমিটির (পিইসি) সভার কার্যবিবরণী (৩৭৩)",
-      "published_date": "23-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/b6b0d6ce-a353-4a4c-bf00-ce206595d720.pdf"
     },
     {
       "agency_code": "DPE",
