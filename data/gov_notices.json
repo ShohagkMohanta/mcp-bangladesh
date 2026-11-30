@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 23:53:14 UTC",
+  "updated_at": "2026-11-30 07:32:42 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -118,6 +118,13 @@
     {
       "agency_code": "MOF",
       "agency_name": "Ministry of Finance",
+      "title": "বাসা বরাদ্দের নোটিশ।",
+      "published_date": "30-11-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/10/ddde8c54-d1a5-4d90-aaac-7f717231a672.pdf"
+    },
+    {
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
       "title": "Introduction to Budget Management (IBM) কোর্সের ৬০তম ব্যাচের প্রশিক্ষণে অংশগ্রহণের জন্য প্রশিক্ষণার্থী মনোনয়ন।",
       "published_date": "26-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/10/2bbb42b0-3430-4060-bc96-78c5d8118446.pdf"
@@ -163,13 +170,6 @@
       "title": "Training in Budgeting and Accounting System (TIBAS)” শীর্ষক ৪০তম ব্যাচের প্রশিক্ষণে অংশগ্রহণের জন্য কর্মকর্তা মনোনয়ন।",
       "published_date": "23-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/10/193a971b-d207-4982-ad43-02c0ee294d58.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "জনাব মোঃ রায়হানুল ইসলাম, ব্যক্তিগত কর্মকর্তা (সাময়িক বরখাস্তকৃত), অর্থ বিভাগ-কে \"বাধ্যতামূলক অবসর প্রদান\" এর গুরুদন্ড প্রদান।",
-      "published_date": "22-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/10/8fe313ef-08bb-4c10-9337-0ec0122759a3.pdf"
     },
     {
       "agency_code": "BPSC",
@@ -230,6 +230,13 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "সভার সংশোধিত নোটিশ(২৮৫)",
+      "published_date": "30-11-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/217c08e8-b25d-4aa7-bf48-77ffa6675a93.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "পরিকল্পনা বিভাগের অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক (গ্রেড-১৬) পদে পদোন্নতির লক্ষ্যে কম্পিউটার দক্ষতা যাচাই পরীক্ষা গ্রহণ (৭২৭)",
       "published_date": "29-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/bbb17549-bc07-4011-9d3e-b97b7a941b18.pdf"
@@ -275,13 +282,6 @@
       "title": "সভার নোটিশ - কৃষি, পানি সম্পদ ও পল্লী প্রতিষ্ঠান বিভাগ (২৮৪)",
       "published_date": "26-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/5122e3ab-ab3f-4a78-b7c8-df0651788422.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "সমন্বয় সভার বিজ্ঞপ্তি - সাধারণ অর্থনীতি বিভাগ (৩১)",
-      "published_date": "25-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/48161d85-88f1-42b3-8c41-02a2e6af2f5c.pdf"
     },
     {
       "agency_code": "DPE",
