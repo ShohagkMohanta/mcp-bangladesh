@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30 07:32:51 UTC",
+  "updated_at": "2026-11-30 21:04:20 UTC",
   "source": "Bangladesh Power Development Board (BPDB)",
   "sampled_plants_count": 192,
   "sampled_day_peak_mw": 30305.0,
-  "sampled_evening_peak_mw": 25729.9,
+  "sampled_evening_peak_mw": 25396.8,
   "plants": [
     {
       "serial": 1,
@@ -17,7 +17,7 @@
       "plant_name": "Ghorasal Repowered CCPP UNIT-4",
       "installed_or_derated_mw": 210.0,
       "day_peak_mw": 180.0,
-      "evening_peak_mw": 230.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 3,
@@ -360,7 +360,7 @@
       "plant_name": "Malancha, Ctg.EPZ (United)",
       "installed_or_derated_mw": 0.0,
       "day_peak_mw": 0.0,
-      "evening_peak_mw": 42.0
+      "evening_peak_mw": 30.0
     },
     {
       "serial": 15,
@@ -472,7 +472,7 @@
       "plant_name": "Ashuganj 51 MW PP (Midland)",
       "installed_or_derated_mw": 51.0,
       "day_peak_mw": 51.0,
-      "evening_peak_mw": 51.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 8,
@@ -486,7 +486,7 @@
       "plant_name": "Titas 50 MW PP (Dautkandi)",
       "installed_or_derated_mw": 52.0,
       "day_peak_mw": 52.0,
-      "evening_peak_mw": 20.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 10,
@@ -598,14 +598,14 @@
       "plant_name": "Sarishabari 3 MW Solar Plant",
       "installed_or_derated_mw": 3.0,
       "day_peak_mw": 3.0,
-      "evening_peak_mw": 2.1
+      "evening_peak_mw": 2.0
     },
     {
       "serial": 6,
       "plant_name": "Sutiakhali 50 MW Solar PP",
       "installed_or_derated_mw": 50.0,
       "day_peak_mw": 50.0,
-      "evening_peak_mw": 26.0
+      "evening_peak_mw": 46.0
     },
     {
       "serial": 7,
@@ -633,7 +633,7 @@
       "plant_name": "Fenchuganj CCPP-2(New)",
       "installed_or_derated_mw": 104.0,
       "day_peak_mw": 90.0,
-      "evening_peak_mw": 40.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 3,
