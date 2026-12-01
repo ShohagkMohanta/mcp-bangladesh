@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-11-30 21:04:02 UTC",
+  "updated_at": "2026-12-01 10:33:47 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "২০২৭ শিক্ষাবর্ষে ২য় শ্রেণি হতে ৯ম শ্রেণি পর্যন্ত শিক্ষার্থীদের বয়সের জটিলতা নিরসন সংক্রান্ত।",
+      "published_date": "01-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b92802d1-1f27-44de-b005-1081ec8bfddd.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "ডিজিটাল লটারির মাধ্যেমে ২০২৭ শিক্ষাবর্ষে ১ম থেকে ৯ম শ্রেণিতে অন-লাইনে শিক্ষার্থী ভর্তির আবেদন ফরম পুরণের তারিখ পরিবর্তন প্রসঙ্গে।",
+      "published_date": "01-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/85215a72-f988-45c5-b1e5-94d8ac94f0e9.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -44,20 +58,6 @@
       "title": "দেশের প্রত্যেকটি শিক্ষা প্রতিষ্ঠানে ফুটবল, ক্রিকেট, দাবা, মার্শাল আর্ট, ভলিবল, ব্যাডমিন্টন, অ্যাথলেটিক্স, সাঁতার, টেবিল টেনিস ও কাবাডিসহ অন্যান্য খেলা বার্ষিক একাডেমিক ক্যালেন্ডারের সাথে সামঞ্জস্য রেখে সারা বছরব্যাপী আয়ো",
       "published_date": "15-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/10/270af5bf-2371-4d1f-96ae-f3dec2022dc7.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "সরকারি মাধ্যমিক বিদ্যালয়ের বিএড (২০২৭ শিক্ষাবর্ষে) প্রশিক্ষবিহীন শিক্ষকদের চাহিত তথ্য প্রেরণ।",
-      "published_date": "12-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/10/1de3c6f3-c22d-4340-90a1-32e4552d4787.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "পাকিস্তানের বিভিন্ন প্রতিষ্ঠানে বাংলাদেশি শিক্ষার্থীদের জন্য এমবিবিএস (২০টি) এবং বিডিএস (০৫টি) আসনে ভর্তি সংক্রান্ত।",
-      "published_date": "09-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/10/1e4b6e56-bd03-4141-bed0-acfeb8fe0971.pdf"
     },
     {
       "agency_code": "SHED",
@@ -118,6 +118,13 @@
     {
       "agency_code": "MOF",
       "agency_name": "Ministry of Finance",
+      "title": "অর্থ বিভাগ কর্তৃক প্রণীত PFM Action Plan এর কম্পোনেন্ট ১৩: Procurement (Central Procurement Technical Unit)' শীর্ষক কম্পোনেন্টের PIT পুনর্গঠন।",
+      "published_date": "01-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/9e1b4588-d2c5-410f-a553-8845efcf60c8.pdf"
+    },
+    {
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
       "title": "বাসা বরাদ্দের নোটিশ।",
       "published_date": "30-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/10/ddde8c54-d1a5-4d90-aaac-7f717231a672.pdf"
@@ -163,13 +170,6 @@
       "title": "বাসা বরাদ্দের নোটিশ।",
       "published_date": "23-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/10/7eb2fa08-a869-495c-af8c-adacfa665b1e.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "Training in Budgeting and Accounting System (TIBAS)” শীর্ষক ৪০তম ব্যাচের প্রশিক্ষণে অংশগ্রহণের জন্য কর্মকর্তা মনোনয়ন।",
-      "published_date": "23-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/10/193a971b-d207-4982-ad43-02c0ee294d58.pdf"
     },
     {
       "agency_code": "BPSC",
@@ -230,6 +230,13 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "Policy Analysis শীর্ষক প্রশিক্ষণ কোর্সের ৭ম ব্যাচে(সামগ্রিকভাবে ২৬তম ব্যাচ) কর্মকর্তা মনোনয়ন প্রসঙ্গে(৪৫৪/৩৬)",
+      "published_date": "01-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/aa87f7cc-c3fe-4e7e-837e-46a9c167fc3c.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "সভার সংশোধিত নোটিশ(২৮৫)",
       "published_date": "30-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/217c08e8-b25d-4aa7-bf48-77ffa6675a93.pdf"
@@ -275,13 +282,6 @@
       "title": "পরিকল্পনা বিভাগের মাসিক সমন্বয় সভার নোটিশ (৩৭৬)",
       "published_date": "26-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/ab54b370-cc68-4a91-a122-6f1426a81300.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "সভার নোটিশ - কৃষি, পানি সম্পদ ও পল্লী প্রতিষ্ঠান বিভাগ (২৮৪)",
-      "published_date": "26-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/5122e3ab-ab3f-4a78-b7c8-df0651788422.pdf"
     },
     {
       "agency_code": "DPE",

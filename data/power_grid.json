@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30 21:04:20 UTC",
+  "updated_at": "2026-12-01 10:33:55 UTC",
   "source": "Bangladesh Power Development Board (BPDB)",
   "sampled_plants_count": 192,
   "sampled_day_peak_mw": 30305.0,
-  "sampled_evening_peak_mw": 25396.8,
+  "sampled_evening_peak_mw": 25693.9,
   "plants": [
     {
       "serial": 1,
@@ -17,7 +17,7 @@
       "plant_name": "Ghorasal Repowered CCPP UNIT-4",
       "installed_or_derated_mw": 210.0,
       "day_peak_mw": 180.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 230.0
     },
     {
       "serial": 3,
@@ -297,7 +297,7 @@
       "plant_name": "Teknaf 20 MW PP (Solartech)",
       "installed_or_derated_mw": 20.0,
       "day_peak_mw": 20.0,
-      "evening_peak_mw": 19.0
+      "evening_peak_mw": 18.0
     },
     {
       "serial": 6,
@@ -388,7 +388,7 @@
       "plant_name": "Juldah Unit-2 (Acorn)",
       "installed_or_derated_mw": 100.0,
       "day_peak_mw": 100.0,
-      "evening_peak_mw": 100.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 19,
@@ -472,7 +472,7 @@
       "plant_name": "Ashuganj 51 MW PP (Midland)",
       "installed_or_derated_mw": 51.0,
       "day_peak_mw": 51.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 51.0
     },
     {
       "serial": 8,
@@ -486,7 +486,7 @@
       "plant_name": "Titas 50 MW PP (Dautkandi)",
       "installed_or_derated_mw": 52.0,
       "day_peak_mw": 52.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 20.0
     },
     {
       "serial": 10,
@@ -598,7 +598,7 @@
       "plant_name": "Sarishabari 3 MW Solar Plant",
       "installed_or_derated_mw": 3.0,
       "day_peak_mw": 3.0,
-      "evening_peak_mw": 2.0
+      "evening_peak_mw": 2.1
     },
     {
       "serial": 6,
@@ -661,14 +661,14 @@
       "plant_name": "Sylhet 225MW CCPP",
       "installed_or_derated_mw": 231.0,
       "day_peak_mw": 231.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 120.0
     },
     {
       "serial": 7,
       "plant_name": "Sylhet  20MW GT",
       "installed_or_derated_mw": 20.0,
       "day_peak_mw": 20.0,
-      "evening_peak_mw": 20.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 8,
@@ -710,7 +710,7 @@
       "plant_name": "Shahjibazar 86 MW(Shahjibazar )",
       "installed_or_derated_mw": 86.0,
       "day_peak_mw": 86.0,
-      "evening_peak_mw": 85.0
+      "evening_peak_mw": 82.0
     },
     {
       "serial": 14,
