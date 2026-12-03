@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-02 10:34:18 UTC",
+  "updated_at": "2026-12-03 14:53:18 UTC",
   "source": "Bangladesh Power Development Board (BPDB)",
   "sampled_plants_count": 192,
   "sampled_day_peak_mw": 30305.0,
-  "sampled_evening_peak_mw": 25693.9,
+  "sampled_evening_peak_mw": 26302.4,
   "plants": [
     {
       "serial": 1,
@@ -66,49 +66,49 @@
       "plant_name": "210 MW Shiddirganj TPP",
       "installed_or_derated_mw": 210.0,
       "day_peak_mw": 115.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 412.0
     },
     {
       "serial": 10,
       "plant_name": "Horipur 412 MW CCPP",
       "installed_or_derated_mw": 412.0,
       "day_peak_mw": 412.0,
-      "evening_peak_mw": 412.0
+      "evening_peak_mw": 210.0
     },
     {
       "serial": 11,
       "plant_name": "Siddhirgonj 2*120 MW  GTPP",
       "installed_or_derated_mw": 210.0,
       "day_peak_mw": 210.0,
-      "evening_peak_mw": 210.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 12,
       "plant_name": "Siddhirgonj CCPP 335 MW",
       "installed_or_derated_mw": 335.0,
       "day_peak_mw": 335.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 335.0
     },
     {
       "serial": 13,
       "plant_name": "Meghnaghat 335 MWCCPP (Summit)",
       "installed_or_derated_mw": 335.0,
       "day_peak_mw": 335.0,
-      "evening_peak_mw": 335.0
+      "evening_peak_mw": 55.0
     },
     {
       "serial": 14,
       "plant_name": "Madangonj-55 MW PP (Summit)",
       "installed_or_derated_mw": 55.0,
       "day_peak_mw": 55.0,
-      "evening_peak_mw": 55.0
+      "evening_peak_mw": 102.0
     },
     {
       "serial": 15,
       "plant_name": "Gagnagar102 MW PP (Digital Power)",
       "installed_or_derated_mw": 102.0,
       "day_peak_mw": 102.0,
-      "evening_peak_mw": 102.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 16,
@@ -129,7 +129,7 @@
       "plant_name": "Summit Power Madhabdi",
       "installed_or_derated_mw": 35.0,
       "day_peak_mw": 35.0,
-      "evening_peak_mw": 22.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 19,
@@ -143,49 +143,49 @@
       "plant_name": "Rupgonj 33 MW PP(Summit)",
       "installed_or_derated_mw": 0.0,
       "day_peak_mw": 0.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 52.0
     },
     {
       "serial": 21,
       "plant_name": "Gazipur 52 MW PP",
       "installed_or_derated_mw": 52.0,
       "day_peak_mw": 52.0,
-      "evening_peak_mw": 52.0
+      "evening_peak_mw": 88.0
     },
     {
       "serial": 22,
       "plant_name": "Gazipur 100 MW PP",
       "installed_or_derated_mw": 105.0,
       "day_peak_mw": 105.0,
-      "evening_peak_mw": 88.0
+      "evening_peak_mw": 149.0
     },
     {
       "serial": 23,
       "plant_name": "Kodda 150 MW Power Plant",
       "installed_or_derated_mw": 149.0,
       "day_peak_mw": 149.0,
-      "evening_peak_mw": 149.0
+      "evening_peak_mw": 54.0
     },
     {
       "serial": 24,
       "plant_name": "Kamalaghat 54 MW PP (Banco Energy)",
       "installed_or_derated_mw": 54.0,
       "day_peak_mw": 54.0,
-      "evening_peak_mw": 54.0
+      "evening_peak_mw": 300.0
     },
     {
       "serial": 25,
       "plant_name": "Kodda 300 MW PP Unit-2 (Summit)",
       "installed_or_derated_mw": 300.0,
       "day_peak_mw": 300.0,
-      "evening_peak_mw": 300.0
+      "evening_peak_mw": 149.0
     },
     {
       "serial": 26,
       "plant_name": "Kodda 149 MW PP Unit-1(Summit)",
       "installed_or_derated_mw": 149.0,
       "day_peak_mw": 149.0,
-      "evening_peak_mw": 149.0
+      "evening_peak_mw": 55.0
     },
     {
       "serial": 27,
@@ -199,42 +199,42 @@
       "plant_name": "Manikgonj 55 MW PP (Northen)",
       "installed_or_derated_mw": 55.0,
       "day_peak_mw": 55.0,
-      "evening_peak_mw": 55.0
+      "evening_peak_mw": 104.0
     },
     {
       "serial": 29,
       "plant_name": "Meghnaghat 104 MW PP (OPSL)",
       "installed_or_derated_mw": 104.0,
       "day_peak_mw": 104.0,
-      "evening_peak_mw": 104.0
+      "evening_peak_mw": 162.0
     },
     {
       "serial": 30,
       "plant_name": "Manikgonj 162MW PP (MPGL)",
       "installed_or_derated_mw": 162.0,
       "day_peak_mw": 162.0,
-      "evening_peak_mw": 162.0
+      "evening_peak_mw": 30.0
     },
     {
       "serial": 31,
       "plant_name": "Manikgonj 35 Mw Solar PP (Inspect)",
       "installed_or_derated_mw": 35.0,
       "day_peak_mw": 35.0,
-      "evening_peak_mw": 30.0
+      "evening_peak_mw": 55.0
     },
     {
       "serial": 32,
       "plant_name": "Kanchan Purbachal Power Generation",
       "installed_or_derated_mw": 55.0,
       "day_peak_mw": 55.0,
-      "evening_peak_mw": 55.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 33,
       "plant_name": "Keranigonj 100 MW PP(Powerpac)",
       "installed_or_derated_mw": 0.0,
       "day_peak_mw": 0.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 584.0
     },
     {
       "serial": 34,
@@ -297,7 +297,7 @@
       "plant_name": "Teknaf 20 MW PP (Solartech)",
       "installed_or_derated_mw": 20.0,
       "day_peak_mw": 20.0,
-      "evening_peak_mw": 18.0
+      "evening_peak_mw": 19.0
     },
     {
       "serial": 6,
@@ -388,7 +388,7 @@
       "plant_name": "Juldah Unit-2 (Acorn)",
       "installed_or_derated_mw": 100.0,
       "day_peak_mw": 100.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 100.0
     },
     {
       "serial": 19,
@@ -521,7 +521,7 @@
       "plant_name": "Comilla 25 MW PP Summit",
       "installed_or_derated_mw": 25.0,
       "day_peak_mw": 25.0,
-      "evening_peak_mw": 24.5
+      "evening_peak_mw": 17.83
     },
     {
       "serial": 15,
@@ -549,7 +549,7 @@
       "plant_name": "Ashuganj 55 MW (Precision)",
       "installed_or_derated_mw": 55.0,
       "day_peak_mw": 53.0,
-      "evening_peak_mw": 52.82
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 19,
@@ -605,7 +605,7 @@
       "plant_name": "Sutiakhali 50 MW Solar PP",
       "installed_or_derated_mw": 50.0,
       "day_peak_mw": 50.0,
-      "evening_peak_mw": 46.0
+      "evening_peak_mw": 50.0
     },
     {
       "serial": 7,
@@ -990,7 +990,7 @@
       "plant_name": "Sirajgonj 6.55 MW Solar Power Plant",
       "installed_or_derated_mw": 6.0,
       "day_peak_mw": 6.0,
-      "evening_peak_mw": 5.0
+      "evening_peak_mw": 6.0
     },
     {
       "serial": 18,
