@@ -4,7 +4,7 @@ import re
 import sys
 import tempfile
 from datetime import datetime, timezone
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, unquote
 import pdfplumber
 import requests
 from requests.adapters import HTTPAdapter
@@ -38,7 +38,7 @@ MEASLES_DIV_ORDER = [
 ]
 
 DIGIT_TRANS = str.maketrans(
-    "০১২৩৪৫৬৭৮৯०१२३४५६७८९٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹",
+    "০১২৩৪৫৬৭৮৯०१२३४५६७८९٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵৬۷۸৯",
     "0123456789012345678901234567890123456789",
 )
 
@@ -236,7 +236,11 @@ def resolve_detail_pdf(url, skip_pdfs, default_date):
         print(f"detail lookup error -> {e}")
     return (None, "", None)
 
-def find_latest_bulletin(index_urls, terms):
+def iter_bulletins(index_urls, terms, exclude=None, limit=5):
+    exclude = [e.lower() for e in (exclude or [])]
+    yielded = 0
+    seen_pdfs = set()
+
     for idx_url in index_urls:
         try:
             r = CLIENT.get(idx_url, timeout=15, verify=False)
@@ -252,7 +256,10 @@ def find_latest_bulletin(index_urls, terms):
             seen = set()
             for tr in soup.find_all("tr"):
                 txt = tr.get_text(" ", strip=True)
-                if not any(t in txt.lower() for t in terms):
+                txt_low = txt.lower()
+                if exclude and any(e in txt_low for e in exclude):
+                    continue
+                if not any(t in txt_low for t in terms):
                     continue
                 r_date = parse_date_str(txt)
                 pdfs, details = [], []
@@ -266,20 +273,45 @@ def find_latest_bulletin(index_urls, terms):
                         full = urljoin(ROOT_URL, href)
                         if full not in details:
                             details.append(full)
+
+                row_done = False
                 for p in pdfs:
+                    if p.lower() in seen_pdfs:
+                        row_done = True
+                        break
                     raw = download_pdf_bytes(p)
                     if raw:
-                        return (p, r_date, raw)
+                        seen_pdfs.add(p.lower())
+                        yielded += 1
+                        yield (p, r_date, raw)
+                        row_done = True
+                        if yielded >= limit:
+                            return
+                        break
+
+                if row_done:
+                    continue
+
                 for d in details:
                     seen.add(d)
                     p_url, p_date, raw = resolve_detail_pdf(d, nav_pdfs, r_date)
                     if p_url and raw:
-                        return (p_url, p_date, raw)
+                        if p_url.lower() not in seen_pdfs:
+                            seen_pdfs.add(p_url.lower())
+                            yielded += 1
+                            yield (p_url, p_date, raw)
+                            if yielded >= limit:
+                                return
+                        break
 
             for a in soup.find_all("a", href=True):
                 txt = a.get_text(" ", strip=True)
                 href = a["href"].strip()
-                if not any(t in txt.lower() or t in href.lower() for t in terms):
+                decoded = unquote(href)
+                combined = f"{txt} {decoded}".lower()
+                if exclude and any(e in combined for e in exclude):
+                    continue
+                if not any(t in combined for t in terms):
                     continue
                 if not valid_link(href):
                     continue
@@ -287,13 +319,19 @@ def find_latest_bulletin(index_urls, terms):
                 if full in seen:
                     continue
                 seen.add(full)
-                r_date = parse_date_str(txt) or parse_date_str(href)
+                r_date = parse_date_str(txt) or parse_date_str(decoded)
                 p_url, p_date, raw = resolve_detail_pdf(full, nav_pdfs, r_date)
-                if p_url and raw:
-                    return (p_url, p_date, raw)
+                if p_url and raw and p_url.lower() not in seen_pdfs:
+                    seen_pdfs.add(p_url.lower())
+                    yielded += 1
+                    yield (p_url, p_date, raw)
+                    if yielded >= limit:
+                        return
         except Exception as e:
             print(f"index scan error on {idx_url} -> {e}")
-    return (None, "", None)
+
+def find_latest_bulletin(index_urls, terms):
+    return next(iter_bulletins(index_urls, terms, limit=1), (None, "", None))
 
 def group_words_by_line(page, tol=4.2):
     words = page.extract_words()
@@ -511,56 +549,86 @@ def unpack_measles_nums(nums):
         "total_deaths": tot_d
     }
 
+def is_measles_pdf(pdf):
+    if not pdf.pages:
+        return False
+    sample = "\n".join((p.extract_text() or "") for p in pdf.pages[:2])
+    norm = clean_bn(sample)
+    low = norm.lower()
+    cons = bn_consonants(norm)
+    if "ডঙগ" in cons or "dengue" in low:
+        return False
+    if re.search(r"(?:^|[^অ-ঔক-হ\u09be-\u09cd])হাম(?:$|[^অ-ঔক-হ\u09be-\u09cd])", norm):
+        return True
+    markers = ["হমসঙকরনত", "হমরগ", "সনদহজনকহম", "নসচতহম"]
+    return any(m in cons for m in markers) or "measles" in low
+
 def scrape_measles():
-    pdf_url, rep_date, pdf_bytes = find_latest_bulletin(MEASLES_INDEX_URLS, ["হাম", "measles"])
-    if not pdf_url or not pdf_bytes:
-        print("no live measles pdf found")
-        return None
+    candidates = iter_bulletins(
+        MEASLES_INDEX_URLS,
+        ["হাম", "measles", "প্রেস রিলিজ", "প্রেস-রিলিজ"],
+        exclude=["ডেঙ্গু", "ডেংগু", "dengue"],
+        limit=6
+    )
 
-    print(f"parsing measles pdf -> {pdf_url}")
-    tmp = None
-    try:
-        with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as f:
-            f.write(pdf_bytes)
-            tmp = f.name
+    for pdf_url, rep_date, pdf_bytes in candidates:
+        print(f"checking measles pdf -> {pdf_url}")
+        tmp = None
+        try:
+            with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as f:
+                f.write(pdf_bytes)
+                tmp = f.name
 
-        divisions = {}
-        with pdfplumber.open(tmp) as pdf:
-            for page in pdf.pages:
-                found = []
-                for words in group_words_by_line(page, tol=4.2):
-                    line = clean_bn(" ".join(w["text"] for w in words))
-                    if not line or "%" in line or is_summary_row(line):
-                        continue
-                    nums = parse_int_list(line)
-                    if any(yr in nums for yr in YEAR_NUMS):
-                        continue
-                    parsed = unpack_measles_nums(nums)
-                    if parsed and nums[0] < 1000:
-                        found.append((match_division(line), parsed))
-                if len(found) >= 8:
-                    for i, (div_name, stats) in enumerate(found[:8]):
-                        key = div_name if (div_name and div_name not in divisions) else MEASLES_DIV_ORDER[i]
-                        divisions[key] = stats
-                else:
-                    for div_name, stats in found:
-                        if div_name and div_name not in divisions:
-                            divisions[div_name] = stats
+            divisions = {}
+            with pdfplumber.open(tmp) as pdf:
+                if not is_measles_pdf(pdf):
+                    print("skipping non-measles bulletin")
+                    continue
 
-        return {
-            "report_date": rep_date,
-            "pdf_url": pdf_url,
-            "divisions": [{"division": k, **v} for k, v in divisions.items()]
-        }
-    except Exception as e:
-        print(f"measles parse error -> {e}")
-        return None
-    finally:
-        if tmp and os.path.exists(tmp):
-            try:
-                os.remove(tmp)
-            except OSError:
-                pass
+                if not rep_date and pdf.pages:
+                    rep_date = parse_date_str(pdf.pages[0].extract_text() or "")
+
+                for page in pdf.pages:
+                    found = []
+                    for words in group_words_by_line(page, tol=4.2):
+                        line = clean_bn(" ".join(w["text"] for w in words))
+                        if not line or "%" in line or is_summary_row(line):
+                            continue
+                        nums = parse_int_list(line)
+                        if any(yr in nums for yr in YEAR_NUMS):
+                            continue
+                        parsed = unpack_measles_nums(nums)
+                        if parsed and nums[0] < 1000:
+                            found.append((match_division(line), parsed))
+                    if len(found) >= 8:
+                        for i, (div_name, stats) in enumerate(found[:8]):
+                            key = div_name if (div_name and div_name not in divisions) else MEASLES_DIV_ORDER[i]
+                            divisions[key] = stats
+                    else:
+                        for div_name, stats in found:
+                            if div_name and div_name not in divisions:
+                                divisions[div_name] = stats
+
+            if len(divisions) < 4:
+                print(f"skipping incomplete measles parse ({len(divisions)} divs)")
+                continue
+
+            return {
+                "report_date": rep_date,
+                "pdf_url": pdf_url,
+                "divisions": [{"division": k, **v} for k, v in divisions.items()]
+            }
+        except Exception as e:
+            print(f"measles parse error -> {e}")
+        finally:
+            if tmp and os.path.exists(tmp):
+                try:
+                    os.remove(tmp)
+                except OSError:
+                    pass
+
+    print("no live measles pdf found")
+    return None
 
 def main():
     os.makedirs("data", exist_ok=True)
