@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 03:06:52 UTC",
+  "updated_at": "2026-12-06 13:07:33 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -230,6 +230,13 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "পিইসি সভার সংশোধিত বিজ্ঞপ্তি - শিল্প ও শক্তি বিভাগ (১৬০)",
+      "published_date": "06-12-2026",
+      "url": "https://plandiv.gov.bd/pages/notices/পিইসি-সভার-সংশোধিত-বিজ্ঞপ্তি-শিল্প-ও-শক্তি-বিভাগ-১৬০-ewkuf5-6b14f43e0275ff0b72044e8e"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "দক্ষতা নবায়ন প্রশিক্ষণ কোর্সের ৬ষ্ঠ ব্যাচে কর্মকর্তা/কর্মচারী মনোনয়ন (৩৯)",
       "published_date": "03-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/647e9359-646c-4a3d-b9b5-dd326d9d053c.pdf"
@@ -275,13 +282,6 @@
       "title": "পরিকল্পনা বিভাগের অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক (গ্রেড-১৬) পদে পদোন্নতির লক্ষ্যে কম্পিউটার দক্ষতা যাচাই পরীক্ষা গ্রহণ (৭২৭)",
       "published_date": "29-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/bbb17549-bc07-4011-9d3e-b97b7a941b18.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "সভার নোটিশ (৩৭৭)",
-      "published_date": "26-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/b04c7f5e-22cd-4cd6-a4c0-b6d171191ec3.pdf"
     },
     {
       "agency_code": "DPE",
