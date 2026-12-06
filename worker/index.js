@@ -1,5 +1,6 @@
 const REPO_RAW_BASE = "https://raw.githubusercontent.com/ShohagkMohanta/mcp-bangladesh/main/data";
-const OG_IMAGE_URL = "https://shohag.one/wp-content/uploads/2026/11/mcp-bangladesh-cover.png";
+const CANONICAL_ORIGIN = "https://mcp.shohag.one";
+const OG_IMAGE_URL = "https://shohag.one/wp-content/uploads/2026/11/mcp-bangladesh-cover.png?v=2";
 
 const FILES = {
   health: "dengue_live.json",
@@ -288,6 +289,7 @@ function renderLlmsTxt(origin) {
 
 mcp-bangladesh (${origin}/mcp) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API. It combines 8 live national government datasets into a single free, zero-auth endpoint for Claude, ChatGPT, Cursor, Windsurf, and AI agents.
 
+Author: Shohag Kumar Mohanta (https://shohag.one/)
 MCP Endpoint (Streamable HTTP / JSON-RPC 2.0): ${origin}/mcp
 One-Line CLI Install: npx add-mcp '${origin}/mcp'
 GitHub Repository: https://github.com/ShohagkMohanta/mcp-bangladesh
@@ -317,14 +319,6 @@ function renderSitemapXml(origin) {
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>${origin}/</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>
   <url><loc>${origin}/llms.txt</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>${origin}/api/health</loc><changefreq>hourly</changefreq><priority>0.8</priority></url>
-  <url><loc>${origin}/api/rivers</loc><changefreq>hourly</changefreq><priority>0.8</priority></url>
-  <url><loc>${origin}/api/weather</loc><changefreq>hourly</changefreq><priority>0.8</priority></url>
-  <url><loc>${origin}/api/air</loc><changefreq>hourly</changefreq><priority>0.8</priority></url>
-  <url><loc>${origin}/api/notices</loc><changefreq>hourly</changefreq><priority>0.8</priority></url>
-  <url><loc>${origin}/api/economy</loc><changefreq>hourly</changefreq><priority>0.8</priority></url>
-  <url><loc>${origin}/api/power</loc><changefreq>hourly</changefreq><priority>0.8</priority></url>
-  <url><loc>${origin}/api/catalog</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>`;
 }
 
@@ -335,9 +329,13 @@ function indexPage(origin) {
       {
         "@type": "WebSite",
         "@id": "https://mcp.shohag.one/#website",
-        "url": origin,
+        "url": `${origin}/`,
         "name": "mcp-bangladesh",
+        "inLanguage": "en",
         "publisher": {
+          "@id": "https://shohag.one/#person"
+        },
+        "author": {
           "@id": "https://shohag.one/#person"
         }
       },
@@ -356,10 +354,11 @@ function indexPage(origin) {
           "Bangladesh Public Data MCP Server",
           "Bangladesh First MCP Server"
         ],
-        "url": origin,
+        "url": `${origin}/`,
         "image": OG_IMAGE_URL,
         "datePublished": "2026-11-11T00:00:00+06:00",
-        "documentation": "https://mcp.shohag.one/llms.txt",
+        "dateModified": "2026-12-06T00:00:00+06:00",
+        "documentation": `${origin}/llms.txt`,
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "All",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -385,29 +384,54 @@ function indexPage(origin) {
         "name": "Shohag Kumar Mohanta",
         "alternateName": "shohagkmohanta",
         "url": "https://shohag.one/",
-        "image": "https://shohag.one/wp-content/uploads/2026/10/Shohag-Prof-Pic.jpg",
+        "image": {
+          "@type": "ImageObject",
+          "url": "https://shohag.one/wp-content/uploads/2026/10/Shohag-Prof-Pic.jpg",
+          "width": 472,
+          "height": 472
+        },
         "mainEntityOfPage": {
           "@type": "ProfilePage",
           "@id": "https://shohag.one/#profilepage"
         },
         "email": "mailto:contact@shohag.one",
-        "jobTitle": "Software & AI Developer",
+        "jobTitle": "Founder & Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Dhaka",
+          "addressCountry": "BD"
+        },
+        "worksFor": {
+          "@id": "https://wingscope.org/#organization"
+        },
         "sameAs": [
           "https://shohag.one/",
           "https://github.com/ShohagkMohanta",
           "https://www.linkedin.com/in/shohagkmohanta/",
-          "https://www.facebook.com/ShohagkMohanta/"
+          "https://www.facebook.com/ShohagkMohanta/",
+          "https://x.com/ShohagkMohanta"
         ]
       },
       {
+        "@type": "Organization",
+        "@id": "https://wingscope.org/#organization",
+        "name": "Wing Scope",
+        "url": "https://wingscope.org/",
+        "email": "mailto:contact@wingscope.org",
+        "founder": {
+          "@id": "https://shohag.one/#person"
+        }
+      },
+      {
         "@type": "FAQPage",
+        "@id": "https://mcp.shohag.one/#faq",
         "mainEntity": [
           {
             "@type": "Question",
             "name": "What is Bangladesh's first national public data MCP server?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": `mcp-bangladesh (${origin}/mcp) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API. It combines 8 live government datasets including DGHS dengue surveillance, FFWC river flood levels across 44 stations, BPDB power generation across 40 plants, 15 districts weather, 13 cities AQI, 6 ministry notice boards, Bangladesh Bank forex and inflation, and a national geography catalog.`
+              "text": `mcp-bangladesh (${origin}/mcp) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API. It combines 8 live government datasets including DGHS dengue and measles surveillance, FFWC river flood levels across 44 stations, BPDB power generation across 40 plants, 15 districts weather, 13 cities AQI, 6 ministry notice boards, Bangladesh Bank forex and inflation, and a national geography catalog.`
             }
           },
           {
@@ -459,6 +483,7 @@ function indexPage(origin) {
     body { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-width: 820px; margin: 36px auto; padding: 0 16px; color: #111; line-height: 1.5; font-size: 14px; }
     h1 { font-size: 20px; margin-bottom: 6px; }
     h2 { font-size: 15px; margin-top: 28px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+    h3 { font-size: 14px; margin: 14px 0 4px; color: #111; }
     p { margin: 6px 0 14px; color: #444; }
     table { width: 100%; border-collapse: collapse; margin: 10px 0; }
     th, td { border: 1px solid #ccc; padding: 7px 10px; text-align: left; }
@@ -466,6 +491,7 @@ function indexPage(origin) {
     pre { background: #f5f5f5; border: 1px solid #ccc; padding: 12px; overflow-x: auto; }
     a { color: #0055cc; text-decoration: none; }
     a:hover { text-decoration: underline; }
+    footer { margin-top: 32px; padding-top: 14px; border-top: 1px solid #ddd; color: #555; font-size: 13px; }
   </style>
 </head>
 <body>
@@ -507,6 +533,16 @@ function indexPage(origin) {
     <tr><td>get_bpdb_power_generation</td><td>plant (optional)</td></tr>
     <tr><td>get_bd_geography_catalog</td><td>search (optional)</td></tr>
   </table>
+
+  <h2>FAQ</h2>
+  <h3>What is Bangladesh's first national public data MCP server?</h3>
+  <p>mcp-bangladesh (${origin}/mcp) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API. It combines 8 live government datasets including DGHS dengue and measles surveillance, FFWC river flood levels across 44 stations, BPDB power generation across 40 plants, 15 districts weather, 13 cities AQI, 6 ministry notice boards, Bangladesh Bank forex and inflation, and a national geography catalog.</p>
+  <h3>How to connect the Bangladesh MCP server to Claude, ChatGPT, or Cursor?</h3>
+  <p>Add the remote Streamable HTTP endpoint ${origin}/mcp in Claude, ChatGPT, Cursor, or Windsurf, or run <code>npx add-mcp '${origin}/mcp'</code> in your terminal. No API key or authentication is required.</p>
+
+  <footer>
+    Built by <a href="https://shohag.one/">Shohag Kumar Mohanta</a> | <a href="https://github.com/ShohagkMohanta/mcp-bangladesh">GitHub</a> | <a href="mailto:contact@shohag.one">contact@shohag.one</a>
+  </footer>
 </body>
 </html>`;
 }
@@ -518,7 +554,7 @@ export default {
     }
 
     const url = new URL(request.url);
-    const origin = url.origin.replace(/^http:/, "https:");
+    const origin = CANONICAL_ORIGIN;
     const path = url.pathname.replace(/\/+$/, "") || "/";
 
     if (path === "/favicon.ico") {
@@ -636,6 +672,40 @@ export default {
               ]
             }
           }, { headers: CORS });
+        }
+
+        if (method === "resources/read") {
+          const uri = params && params.uri;
+          let key = "";
+          try {
+            const p = new URL(uri).pathname.replace(/\/+$/, "");
+            if (p.startsWith("/api/")) key = p.slice(5);
+          } catch {}
+
+          if (!key || !FILES[key]) {
+            return Response.json({
+              jsonrpc: "2.0",
+              id,
+              error: { code: -32002, message: `Resource not found: ${uri}` }
+            }, { headers: CORS });
+          }
+
+          try {
+            const data = await fetchDataset(key, env);
+            return Response.json({
+              jsonrpc: "2.0",
+              id,
+              result: {
+                contents: [{ uri, mimeType: "application/json", text: JSON.stringify(data, null, 2) }]
+              }
+            }, { headers: CORS });
+          } catch (e) {
+            return Response.json({
+              jsonrpc: "2.0",
+              id,
+              error: { code: -32603, message: e.message }
+            }, { headers: CORS });
+          }
         }
 
         if (method === "resources/templates/list") {
