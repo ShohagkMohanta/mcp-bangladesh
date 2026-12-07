@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07 03:12:38 UTC",
+  "updated_at": "2026-12-07 14:57:11 UTC",
   "source": "Bangladesh Power Development Board (BPDB)",
   "sampled_plants_count": 192,
   "sampled_day_peak_mw": 30305.0,
-  "sampled_evening_peak_mw": 26302.4,
+  "sampled_evening_peak_mw": 26225.2,
   "plants": [
     {
       "serial": 1,
@@ -213,7 +213,7 @@
       "plant_name": "Manikgonj 162MW PP (MPGL)",
       "installed_or_derated_mw": 162.0,
       "day_peak_mw": 162.0,
-      "evening_peak_mw": 30.0
+      "evening_peak_mw": 32.0
     },
     {
       "serial": 31,
@@ -269,7 +269,7 @@
       "plant_name": "Karnaphuli Hydro PP Unit-1,2,3,4,5",
       "installed_or_derated_mw": 230.0,
       "day_peak_mw": 230.0,
-      "evening_peak_mw": 46.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 2,
@@ -360,7 +360,7 @@
       "plant_name": "Malancha, Ctg.EPZ (United)",
       "installed_or_derated_mw": 0.0,
       "day_peak_mw": 0.0,
-      "evening_peak_mw": 30.0
+      "evening_peak_mw": 42.0
     },
     {
       "serial": 15,
@@ -486,7 +486,7 @@
       "plant_name": "Titas 50 MW PP (Dautkandi)",
       "installed_or_derated_mw": 52.0,
       "day_peak_mw": 52.0,
-      "evening_peak_mw": 20.0
+      "evening_peak_mw": 40.0
     },
     {
       "serial": 10,
@@ -521,7 +521,7 @@
       "plant_name": "Comilla 25 MW PP Summit",
       "installed_or_derated_mw": 25.0,
       "day_peak_mw": 25.0,
-      "evening_peak_mw": 17.83
+      "evening_peak_mw": 17.75
     },
     {
       "serial": 15,
@@ -563,7 +563,7 @@
       "plant_name": "Import India(Tripura)",
       "installed_or_derated_mw": 160.0,
       "day_peak_mw": 160.0,
-      "evening_peak_mw": 84.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 1,
@@ -626,14 +626,14 @@
       "plant_name": "Fenchuganj CCPP-1 (Gas)",
       "installed_or_derated_mw": 97.0,
       "day_peak_mw": 70.0,
-      "evening_peak_mw": 43.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 2,
       "plant_name": "Fenchuganj CCPP-2(New)",
       "installed_or_derated_mw": 104.0,
       "day_peak_mw": 90.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 30.0
     },
     {
       "serial": 3,
@@ -647,7 +647,7 @@
       "plant_name": "Shajibazar GT Unit-8, 9",
       "installed_or_derated_mw": 70.0,
       "day_peak_mw": 66.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 30.0
     },
     {
       "serial": 5,
@@ -710,7 +710,7 @@
       "plant_name": "Shahjibazar 86 MW(Shahjibazar )",
       "installed_or_derated_mw": 86.0,
       "day_peak_mw": 86.0,
-      "evening_peak_mw": 82.0
+      "evening_peak_mw": 83.0
     },
     {
       "serial": 14,
@@ -1074,7 +1074,7 @@
       "plant_name": "Majhipara Tetulia 8 Mw Solar pp (Sympa))",
       "installed_or_derated_mw": 8.0,
       "day_peak_mw": 8.0,
-      "evening_peak_mw": 5.0
+      "evening_peak_mw": 5.8
     },
     {
       "serial": 7,

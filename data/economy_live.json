@@ -1,10 +1,15 @@
 {
-  "updated_at": "2026-12-07 03:12:35 UTC",
+  "updated_at": "2026-12-07 14:57:07 UTC",
   "sources": [
     "Bangladesh Bank (bb.org.bd)",
     "Trading Corporation of Bangladesh (tcb.gov.bd)"
   ],
   "usd_bdt_reference_rates": [
+    {
+      "date": "07 December, 2026",
+      "rate_11am_bdt": "124.6563",
+      "rate_5pm_bdt": "124.8007"
+    },
     {
       "date": "06 December, 2026",
       "rate_11am_bdt": "125.3433",
@@ -24,11 +29,6 @@
       "date": "01 December, 2026",
       "rate_11am_bdt": "125.0643",
       "rate_5pm_bdt": "125.4731"
-    },
-    {
-      "date": "30 November, 2026",
-      "rate_11am_bdt": "124.2036",
-      "rate_5pm_bdt": "125.3388"
     }
   ],
   "cpi_inflation": [
@@ -49,6 +49,11 @@
   ],
   "tcb_daily_price_reports": [
     {
+      "date": "07-12-2026",
+      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/9ec564d6-1fb1-4e87-a664-e8384dcc01e9.pdf"
+    },
+    {
       "date": "06-12-2026",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/b310e7ec-de57-471f-b60a-da64a843e39d.xlsx"
@@ -67,11 +72,6 @@
       "date": "03-12-2026",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/f185b256-6de7-49b9-a17c-5bc551cd683b.pdf"
-    },
-    {
-      "date": "02-12-2026",
-      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/6adee894-7bbb-4924-91d0-0a2e89ede864.pdf"
     }
   ]
 }
