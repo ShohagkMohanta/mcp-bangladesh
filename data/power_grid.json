@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-07 14:57:11 UTC",
+  "updated_at": "2026-12-08 04:54:19 UTC",
   "source": "Bangladesh Power Development Board (BPDB)",
   "sampled_plants_count": 192,
   "sampled_day_peak_mw": 30305.0,
-  "sampled_evening_peak_mw": 26225.2,
+  "sampled_evening_peak_mw": 26203.2,
   "plants": [
     {
       "serial": 1,
@@ -164,7 +164,7 @@
       "plant_name": "Kodda 150 MW Power Plant",
       "installed_or_derated_mw": 149.0,
       "day_peak_mw": 149.0,
-      "evening_peak_mw": 54.0
+      "evening_peak_mw": 5.0
     },
     {
       "serial": 24,
@@ -192,7 +192,7 @@
       "plant_name": "Nababgonj 55 MW PP (Southern) Power",
       "installed_or_derated_mw": 55.0,
       "day_peak_mw": 55.0,
-      "evening_peak_mw": 55.0
+      "evening_peak_mw": 5.0
     },
     {
       "serial": 28,
@@ -353,14 +353,14 @@
       "plant_name": "Hathazari 100 MW Peaking pp",
       "installed_or_derated_mw": 98.0,
       "day_peak_mw": 98.0,
-      "evening_peak_mw": 24.0
+      "evening_peak_mw": 48.0
     },
     {
       "serial": 14,
       "plant_name": "Malancha, Ctg.EPZ (United)",
       "installed_or_derated_mw": 0.0,
       "day_peak_mw": 0.0,
-      "evening_peak_mw": 42.0
+      "evening_peak_mw": 30.0
     },
     {
       "serial": 15,
@@ -626,7 +626,7 @@
       "plant_name": "Fenchuganj CCPP-1 (Gas)",
       "installed_or_derated_mw": 97.0,
       "day_peak_mw": 70.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 43.0
     },
     {
       "serial": 2,
@@ -710,7 +710,7 @@
       "plant_name": "Shahjibazar 86 MW(Shahjibazar )",
       "installed_or_derated_mw": 86.0,
       "day_peak_mw": 86.0,
-      "evening_peak_mw": 83.0
+      "evening_peak_mw": 86.0
     },
     {
       "serial": 14,
@@ -738,7 +738,7 @@
       "plant_name": "Faridpur 50 MW Peaking PP",
       "installed_or_derated_mw": 54.0,
       "day_peak_mw": 54.0,
-      "evening_peak_mw": 30.0
+      "evening_peak_mw": 32.0
     },
     {
       "serial": 4,
@@ -829,7 +829,7 @@
       "plant_name": "Bhola 225 MW CCPP",
       "installed_or_derated_mw": 194.0,
       "day_peak_mw": 194.0,
-      "evening_peak_mw": 140.0
+      "evening_peak_mw": 157.0
     },
     {
       "serial": 4,
