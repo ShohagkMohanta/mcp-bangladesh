@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08 04:54:19 UTC",
+  "updated_at": "2026-12-08 17:58:56 UTC",
   "source": "Bangladesh Power Development Board (BPDB)",
   "sampled_plants_count": 192,
   "sampled_day_peak_mw": 30305.0,
-  "sampled_evening_peak_mw": 26203.2,
+  "sampled_evening_peak_mw": 26302.9,
   "plants": [
     {
       "serial": 1,
@@ -164,7 +164,7 @@
       "plant_name": "Kodda 150 MW Power Plant",
       "installed_or_derated_mw": 149.0,
       "day_peak_mw": 149.0,
-      "evening_peak_mw": 5.0
+      "evening_peak_mw": 54.0
     },
     {
       "serial": 24,
@@ -192,7 +192,7 @@
       "plant_name": "Nababgonj 55 MW PP (Southern) Power",
       "installed_or_derated_mw": 55.0,
       "day_peak_mw": 55.0,
-      "evening_peak_mw": 5.0
+      "evening_peak_mw": 55.0
     },
     {
       "serial": 28,
@@ -213,7 +213,7 @@
       "plant_name": "Manikgonj 162MW PP (MPGL)",
       "installed_or_derated_mw": 162.0,
       "day_peak_mw": 162.0,
-      "evening_peak_mw": 32.0
+      "evening_peak_mw": 30.0
     },
     {
       "serial": 31,
@@ -353,7 +353,7 @@
       "plant_name": "Hathazari 100 MW Peaking pp",
       "installed_or_derated_mw": 98.0,
       "day_peak_mw": 98.0,
-      "evening_peak_mw": 48.0
+      "evening_peak_mw": 24.0
     },
     {
       "serial": 14,
@@ -521,7 +521,7 @@
       "plant_name": "Comilla 25 MW PP Summit",
       "installed_or_derated_mw": 25.0,
       "day_peak_mw": 25.0,
-      "evening_peak_mw": 17.75
+      "evening_peak_mw": 24.5
     },
     {
       "serial": 15,
@@ -668,7 +668,7 @@
       "plant_name": "Sylhet  20MW GT",
       "installed_or_derated_mw": 20.0,
       "day_peak_mw": 20.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 20.0
     },
     {
       "serial": 8,

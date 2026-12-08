@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-08 04:53:59 UTC",
+  "updated_at": "2026-12-08 17:58:37 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "এসিআর সপ্তাহ-২০২৬ উদযাপন উপলক্ষ্যে অনলাইন আলোচনা সভার জুম আইডি ও পাসওয়ার্ড প্রসঙ্গে",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/bce3620b-a256-449c-9fce-1460956d9746.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "মহান বিজয়ের ৫৫ বছর পূর্তি উদ্‌যাপন উপলক্ষ্যে কর্মপরিকল্পনা প্রেরণ।",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7c117ec4-c52e-4e54-aea3-b7b3cecca185.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "ঢাকা মহানগরীর পরিষ্কার-পরিচ্ছন্নতা কার্যক্রম ত্বরান্বিতকরণে অঞ্চলভিত্তিক প্রতিষ্ঠান/স্থাপনার তালিকা প্রেরণ",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/a28278d6-f170-41ee-b567-d52d6a4346bc.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "৫৫তম শীতকালীন জাতীয় ক্রীড়া প্রতিযোগিতা ২০২৭ এর সময়সূচি।",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/23cacd41-3105-40d5-b6e4-9e46bf0f245a.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "৫১তম বি.সি.এস (বিশেষ) এর লিখিত পরীক্ষা (MCQ Type) অনুষ্ঠান সংক্রান্ত",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/90bee478-cc42-4d1d-a742-83140e9f3840.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "০৯ ডিসেম্বর, ২০২৬ বুধবার \"আন্তর্জাতিক দুর্নীতিবিরোধী দিবস-২০২৬\" উদযাপনের উপলক্ষ্যে দুর্নীতিবিরোধী অঙ্গীকার ক্যাম্পেইনের প্রচার",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/cf76ee76-62c0-4c12-8d8b-a7df149ffbf0.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -18,46 +60,25 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/85215a72-f988-45c5-b1e5-94d8ac94f0e9.pdf"
     },
     {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "২০২৭ শিক্ষাবর্ষে ২য় শ্রেণি হতে ৯ম শ্রেণি পর্যন্ত শিক্ষার্থীদের বয়সের জটিলতা নিরসন সংক্রান্ত।",
-      "published_date": "01-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b92802d1-1f27-44de-b005-1081ec8bfddd.pdf"
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "স্নাতক (পাস) ও ফাজিল পর্যায়ের শিক্ষার্থীদের উপবৃত্তির আবেদন এন্ট্রির বিজ্ঞপ্তি ২০২৬ সংশ্লিষ্ট প্রতিষ্ঠান/দপ্তরসমূহের ওয়েবসাইটে প্রকাশ প্রসঙ্গে",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/eb7268a2-26a6-4cb4-b918-f68d53899724.pdf"
     },
     {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "গ্রেড-৯ (নন-ক্যাডার) থেকে গ্রেড-২০ ভুক্ত পদের কর্মকর্তা-কর্মচারীদের সৃষ্ট পদ, কর্মরত পদ ও শূন্যপদের হালনাগাদ তথ্যাদি প্রেরণ সংক্রান্ত (শিক্ষক ব্যতীত)",
-      "published_date": "18-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/10/d8639c18-565f-46ce-ad95-03763c8ccb08.pdf"
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "কালেমা তাইয়্যেবা সংরক্ষণ ও প্রদর্শন",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/c01dda4f-f1d3-4f06-a632-68681c758b61.pdf"
     },
     {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের আওতাধীন অফিস-সরকারি শিক্ষা প্রতিষ্ঠানে রাজস্বখাতে কর্মরত সকল পর্যায়ের নন-ক্যাডার কর্মকর্তা-কর্মচারীদের (শিক্ষক ব্যতিত) পিডিএস/তথ্যাদি হালনাগাদকরণ সংক্রান্ত।",
-      "published_date": "17-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/10/89c8ea58-8965-4314-90e1-9dbc7ae1c9f7.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "রাজস্ব খাতভুক্ত বৃত্তির তথ্য এন্ট্রি ও সংশোধনের সময় বর্ধিতকরণ ও নির্দেশনা প্রসঙ্গে।",
-      "published_date": "17-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/10/30e2b7c8-9e41-4697-8c96-3d821da69ee3.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরাধীন শিক্ষা প্রতিষ্ঠানের এমপিওভুক্ত শিক্ষক-কর্মচারীদের নভেম্বর-২০২৬ মাসের এমপিও এর অর্থ EFT-তে প্রেরণের লক্ষ্যে প্রতিষ্ঠান প্রধান কর্তৃক বিল সাবমিট সংক্রান্ত।",
-      "published_date": "16-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/10/f07524a6-0c83-464f-8031-8a0102c6a713.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের অধীনস্থ ২০১৮ বিধিতে জাতীয়করণকৃত সকল সরকারি কলেজ ও স্কুল এন্ড কলেজসমূহের অধ্যক্ষ এবং উপাধ্যক্ষের কর্মরত/শূন্য পদের তথ্য প্রেরণ প্রসঙ্গে।",
-      "published_date": "16-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/10/7ca67f42-d7b8-486b-a2a4-652028d67482.pdf"
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "ঢাকার বাহিরে বদলি/পদায়নজনিত কারণে সরকারি বাসায় অবস্থানের বিষয়ে বাংলাদেশ বরাদ্দ বিধিমালা ১৯৮২ এর সংশ্লিষ্ট বিধি অনুসরণ এবং অননুমোদিত দখলের ক্ষেত্রে দ্বিগুণ হারে ভাড়া আদায় প্রসঙ্গে",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/b10094e4-de05-45b0-bfa2-233448dab7f7.pdf"
     },
     {
       "agency_code": "SHED",
@@ -95,25 +116,25 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/10/0d4868fc-e78e-4ff9-afe0-e10de48a3be8.pdf"
     },
     {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "সরকারি মাধ্যমিক বিদ্যালয়ের ৩৪৮ জন সহকারী শিক্ষককে সিনিয়র শিক্ষক পদে পদোন্নতি প্রদানপূর্বক পদায়ন",
-      "published_date": "25-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/10/c71d3b70-95af-47a5-9647-ffd1b729d317.pdf"
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
+      "title": "Md. Jenith Alom Mia Government Order (G.O) of Deputation.",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/d1500c8e-32a0-497c-8223-2c7890c0080e.pdf"
     },
     {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Call for Nominations-2027 UNESCO-Uzbekistan Beruniy Prize for Scientific Research on the Ethics of Artificial Intelligence (AI) এর মনোনয়ন সংক্রান্ত",
-      "published_date": "23-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/23e52f5a-5b49-416c-bef6-7b3e3d2d33b0.pdf"
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
+      "title": "৩৯তম “Fiscal Economics and Economic Management (FEEM)” শীর্ষক প্রশিক্ষণ কোর্সে অংশগ্রহণের জন্য কর্মকর্তা মনোনয়ন।",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/ca09fc79-10cb-4a92-802a-16abd84dd13a.pdf"
     },
     {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "সরকারি মাধ্যমিক বিদ্যালয়ে শিক্ষার্থী ভর্তির নীতিমালা-২০২৭ (সংশোধিত)",
-      "published_date": "12-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/10/bbc3030c-9c12-41fd-b636-d5e0222585dd.pdf"
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
+      "title": "মিজ্ রওশন আরা লাবনী উপসচিব-কে অর্থ বিভাগ হতে অবমুক্তকরণ প্রদান সংক্রান্ত।",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/e5c6f0f4-c468-4324-a6a1-7db98ab87509.pdf"
     },
     {
       "agency_code": "MOF",
@@ -121,13 +142,6 @@
       "title": "e-Tender Notice (OTM-Framework Agreement)",
       "published_date": "03-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/4efb6493-4bd2-4be4-a891-e3b214f29441.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "৩৯তম “Fiscal Economics and Economic Management (FEEM)” শীর্ষক প্রশিক্ষণ কোর্সে অংশগ্রহণের জন্য কর্মকর্তা মনোনয়ন।",
-      "published_date": "03-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/ca09fc79-10cb-4a92-802a-16abd84dd13a.pdf"
     },
     {
       "agency_code": "MOF",
@@ -156,20 +170,6 @@
       "title": "অর্থ বিভাগের কোটাভূক্ত সি-১ শ্রেণির বাসা বরাদ্দের বিজ্ঞপ্তি প্রকাশ।",
       "published_date": "03-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/aa4158b5-26d7-4770-a030-b10cd527c541.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "বেসরকারি আইনজীবী প্যানেল নিয়োগ বিজ্ঞপ্তি।",
-      "published_date": "03-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/625c4c1a-c3a7-4519-8480-49a8e1869a3b.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "২ (দুই) জন কর্মকর্তা, রক্ষণাবেক্ষণ প্রকৌশলী (মেইনটেইন্যান্স ইঞ্জিনিয়ার)পদে হিসাব মহানিয়ন্ত্রক (সিজিএ)-এর কার্যালয়ে, শিক্ষানবিশ হিসেবে অস্থায়ীভাবে নিয়োগ প্রদান সংক্রান্ত।",
-      "published_date": "02-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/ec91da51-81d1-41ea-8a63-6b69c356c31b.pdf"
     },
     {
       "agency_code": "BPSC",
@@ -230,6 +230,20 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "০৩ ডিসেম্বর ২০২৬ তারিখে অনুষ্ঠিত পর্যালোচনা সভার কার্যবিবরণী - পরিকল্পনা বিভাগ (৩৮৬)",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/bce7fca7-5579-40d6-891e-414aae59df51.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "কার্যক্রম বিভাগের সদস্য এর দায়িত্ব প্রদান সংক্রান্ত অফিস আদেশ (৬৭৬)",
+      "published_date": "08-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/baca74c5-2f9e-40ce-9459-2ac8cacbf0fb.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "পিইসি সভার সংশোধিত বিজ্ঞপ্তি - শিল্প ও শক্তি বিভাগ (১৬০)",
       "published_date": "07-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/cc631e56-5692-40f5-89be-0a32803d2017.pdf"
@@ -268,20 +282,6 @@
       "title": "Policy Analysis শীর্ষক প্রশিক্ষণ কোর্সের ৭ম ব্যাচে(সামগ্রিকভাবে ২৬তম ব্যাচ) কর্মকর্তা মনোনয়ন প্রসঙ্গে(৪৫৪/৩৬)",
       "published_date": "01-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/aa87f7cc-c3fe-4e7e-837e-46a9c167fc3c.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "সভার সংশোধিত নোটিশ(২৮৫)",
-      "published_date": "30-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/10/217c08e8-b25d-4aa7-bf48-77ffa6675a93.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "দক্ষতা নবায়ন প্রশিক্ষণ কোর্সের ৫ম ব্যাচে কর্মকর্তা/কর্মচারী মনোনয়ন (৩৩)",
-      "published_date": "29-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/9b78c1b1-ad20-422c-8240-2ee8ece81e30.pdf"
     },
     {
       "agency_code": "DPE",
