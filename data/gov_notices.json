@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 17:58:37 UTC",
+  "updated_at": "2026-12-09 03:36:57 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -174,13 +174,6 @@
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
-      "title": "জনাব মোঃ ওমর ফারুক ভূঁইয়া, কম্পিউটার অপারেটর পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত প্রার্থীর নিয়োগপত্র।",
-      "published_date": "17-10-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/9/9a529aff-7280-4d19-9c89-ebf42aec2a97.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
       "title": "(একই তারিখ ও স্মারকে প্রতিস্থাপিত) সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত ৩ (তিন) জন প্রার্থীর নিয়োগপত্র।",
       "published_date": "15-10-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/9/bfcf888a-0135-4858-9e64-ae1386ae74f6.pdf"
@@ -226,6 +219,13 @@
       "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের গাড়িচালক, অফিস সহায়ক, নিরাপত্তা প্রহরী ও পরিচ্ছন্নতা কর্মী পদের চূড়ান্ত ফলাফল",
       "published_date": "10-08-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/7/78ffdc1a-25ca-441d-9545-8b1a0478b65f.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "১৯৭২-২০২৪ সাল পর্যন্ত বাংলাদেশ সরকারী কর্ম কমিশনে দায়িত্ব পালনকারী সদস্যবৃন্দের নাম ও কার্যকাল",
+      "published_date": "30-10-2024",
+      "url": "https://bpsc.portal.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/notices/20124b4b_834a_4993_8166_ae658717ef54/Members1 (2).pdf"
     },
     {
       "agency_code": "PLANDIV",
