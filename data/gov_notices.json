@@ -1,8 +1,50 @@
 {
-  "updated_at": "2026-12-09 03:36:57 UTC",
+  "updated_at": "2026-12-09 17:46:18 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "সারাদেশে সকল মাধ্যমিক বিদ্যালয়ে বার্ষিক পরীক্ষার ফলাফল প্রকাশ ও ২০২৭ শিক্ষাবর্ষের বিনামুল্যে পাঠপুস্তক বিতরণ অনুষ্ঠান উদযাপন প্রসঙ্গে।",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/52027eb9-4312-4e05-994c-ec552f0a7d31.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "'০৫ বছরে ২৫ কোটি বৃক্ষরোপণ' কর্মসূচির আওতায় দেশব্যাপী বৃক্ষরোপণের তথ্য প্রেরণ",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/19412424-e468-4387-98ca-0049456ebde4.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "২০২৬ সালের সংস্কৃত ও পালি পরীক্ষার তত্ত্বাবধায়ক নিয়োগ সংক্রান্ত।",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/70b6238e-baeb-4115-820c-ea23deb6f714.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "সমাজকল্যাণ মন্ত্রণালয় কর্তৃক বাস্তবায়িত \"ফ্যামিলি কার্ড\" কর্মসূচির আওতায় দেশব্যাপী তথ্য সংগ্রহ কার্যক্রম পরিচালনায় প্রয়োজনীয় সহযোগিতা প্রদান।",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/a659b368-a07d-44a8-a9b7-8ccd8168ac2b.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "আর্ট বাংলাদেশ এর ব্যানারে ট্যালেন্ট স্পোর্টস লিমিটেড কর্তৃক পরিচালিত দেশব্যাপী আর্ট এক্সিবিশন মাধ্যমিক ও উচ্চমাধ্যমিক পর্যায়ে বাস্তবায়ন প্রসঙ্গে।",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b7a7bdf2-23b6-4a07-8a52-ebaffe4bb449.pdf"
+    },
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "কালেমা তাইয়্যেবা সংরক্ষণ ও প্রদর্শন",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5366f47d-9c98-4e12-bcec-b7a8e382c64c.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -18,46 +60,11 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7c117ec4-c52e-4e54-aea3-b7b3cecca185.pdf"
     },
     {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "ঢাকা মহানগরীর পরিষ্কার-পরিচ্ছন্নতা কার্যক্রম ত্বরান্বিতকরণে অঞ্চলভিত্তিক প্রতিষ্ঠান/স্থাপনার তালিকা প্রেরণ",
-      "published_date": "08-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/a28278d6-f170-41ee-b567-d52d6a4346bc.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "৫৫তম শীতকালীন জাতীয় ক্রীড়া প্রতিযোগিতা ২০২৭ এর সময়সূচি।",
-      "published_date": "08-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/23cacd41-3105-40d5-b6e4-9e46bf0f245a.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "৫১তম বি.সি.এস (বিশেষ) এর লিখিত পরীক্ষা (MCQ Type) অনুষ্ঠান সংক্রান্ত",
-      "published_date": "08-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/90bee478-cc42-4d1d-a742-83140e9f3840.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "০৯ ডিসেম্বর, ২০২৬ বুধবার \"আন্তর্জাতিক দুর্নীতিবিরোধী দিবস-২০২৬\" উদযাপনের উপলক্ষ্যে দুর্নীতিবিরোধী অঙ্গীকার ক্যাম্পেইনের প্রচার",
-      "published_date": "08-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/cf76ee76-62c0-4c12-8d8b-a7df149ffbf0.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "এসিআর সপ্তাহ-২০২৬ উদযাপন উপলক্ষ্যে জুম মিটিং প্রসঙ্গে",
-      "published_date": "08-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5c88a8a2-aafe-46e7-a80d-a5715df71ffd.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "২০২৭ শিক্ষাবর্ষে ১ম থেকে ৯ম শ্রেণিতে অন-লাইনে শিক্ষার্থী ভর্তির আবেদন ফরম পুরণের তারিখ পরিবর্তন প্রসঙ্গে।",
-      "published_date": "01-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/85215a72-f988-45c5-b1e5-94d8ac94f0e9.pdf"
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "স্নাতক (পাস) ও ফাজিল পর্যায়ের শিক্ষার্থীদের চলমান অনলাইন উপবৃত্তির আবেদন এন্ট্রি এবং শিক্ষা প্রতিষ্ঠান কর্তৃক Recommend করে forward করার সময় বৃদ্ধিকরণ বিজ্ঞপ্তি সংশ্লিষ্ট প্রতিষ্ঠান/দপ্তরসমূহের ওয়েবসাইটে প্রকাশ প্রসঙ্গে",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/587f3964-75d5-487d-bbae-ca25657789ba.pdf"
     },
     {
       "agency_code": "SHED",
@@ -107,13 +114,6 @@
       "title": "ব্যানবেইস-এর হিসাবরক্ষণ কর্মকর্তা পদে নিয়োগ প্রদান",
       "published_date": "26-11-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/10/7dcad324-96eb-442d-aedc-90b3282f08dd.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "ব্যানবেইস-এর সহকারী প্রোগ্রামার পদে নিয়োগ প্রদান",
-      "published_date": "26-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/10/0d4868fc-e78e-4ff9-afe0-e10de48a3be8.pdf"
     },
     {
       "agency_code": "MOF",
@@ -230,6 +230,20 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "“উন্নয়ন প্রকল্প পরিকল্পনা ও সরকারের দৃষ্টিভঙ্গি” বিষয়ক সেমিনারে অংশগ্রহণ সংক্রান্ত (৩৩৬)",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/096a2b79-26ed-4bf6-a7d7-e47678e80060.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "সভার সংশোধিত নোটিশ - আর্থ-সামাজিক অবকাঠামো বিভাগ (১৭৪)",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/0bd6b328-c537-432e-b187-81adce1e0643.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "০৩ ডিসেম্বর ২০২৬ তারিখে অনুষ্ঠিত পর্যালোচনা সভার কার্যবিবরণী - পরিকল্পনা বিভাগ (৩৮৬)",
       "published_date": "08-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/bce7fca7-5579-40d6-891e-414aae59df51.pdf"
@@ -270,18 +284,11 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/38391ac8-d286-4156-ab39-1ac8794c8109.pdf"
     },
     {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "সভার সংশোধিত নোটিশ (১৬৭)",
-      "published_date": "02-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/a9a408c0-79ec-4c7d-81a5-a33ad19d53ff.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "Policy Analysis শীর্ষক প্রশিক্ষণ কোর্সের ৭ম ব্যাচে(সামগ্রিকভাবে ২৬তম ব্যাচ) কর্মকর্তা মনোনয়ন প্রসঙ্গে(৪৫৪/৩৬)",
-      "published_date": "01-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/aa87f7cc-c3fe-4e7e-837e-46a9c167fc3c.pdf"
+      "agency_code": "DPE",
+      "agency_name": "Directorate of Primary Education",
+      "title": "সরকারি প্রাথমিক বিদ্যালয়ের প্রধান শিক্ষক ও সহকারী শিক্ষকগণের বদলি কার্যক্রম বন্ধ রাখা প্রসঙ্গে।",
+      "published_date": "09-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2026/11/98667222-8ac0-4117-828a-0f62d5a5f3cd.pdf"
     },
     {
       "agency_code": "DPE",
@@ -331,13 +338,6 @@
       "title": "প্রাথমিক শিক্ষা অধিদপ্তরের আওতাধীন হিসাব সহকারী পদের পরীক্ষা স্থগিত সংক্রান্ত",
       "published_date": "26-12-2025",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/04e40537e1574b6ca79c05ef5579fba4.pdf"
-    },
-    {
-      "agency_code": "DPE",
-      "agency_name": "Directorate of Primary Education",
-      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক ও হিসাব সহকারী পদে প্রাথমিক বাছাই পরীক্ষার সংক্রান্ত, তারিখঃ২২/১২/২০২৫।",
-      "published_date": "22/12/2025",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/79b94770f98b43fc974a77839ee3897d.pdf"
     }
   ]
 }
