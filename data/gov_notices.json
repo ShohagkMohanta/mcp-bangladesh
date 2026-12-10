@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:46:18 UTC",
+  "updated_at": "2026-12-10 07:29:37 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -230,6 +230,13 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "ডিজিটাল হাজিরা অ্যাটেনডেন্স নিশ্চিতকরণ (২০৩)",
+      "published_date": "10-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/2b8235c7-c40d-422b-95ac-04a4e26dc4ca.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "“উন্নয়ন প্রকল্প পরিকল্পনা ও সরকারের দৃষ্টিভঙ্গি” বিষয়ক সেমিনারে অংশগ্রহণ সংক্রান্ত (৩৩৬)",
       "published_date": "09-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/096a2b79-26ed-4bf6-a7d7-e47678e80060.pdf"
@@ -275,13 +282,6 @@
       "title": "দক্ষতা নবায়ন প্রশিক্ষণ কোর্সের ৬ষ্ঠ ব্যাচে কর্মকর্তা/কর্মচারী মনোনয়ন (৩৯)",
       "published_date": "03-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/647e9359-646c-4a3d-b9b5-dd326d9d053c.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "পরিকল্পনা বিভাগের ৩০ নভেম্বর ২০২৬ তারিখ অনুষ্ঠিত সমন্বয় সভার কার্যবিবরণী (৩৮১)",
-      "published_date": "03-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/38391ac8-d286-4156-ab39-1ac8794c8109.pdf"
     },
     {
       "agency_code": "DPE",
