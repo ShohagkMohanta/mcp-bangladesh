@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-10 07:29:37 UTC",
+  "updated_at": "2026-12-11 01:21:27 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "‘বাংলাদেশ মানে’ ক্যাম্পেইন উপলক্ষ্যে রচনা প্রতিযোগিতা আয়োজন।",
+      "published_date": "10-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/50081ece-47d3-489f-a447-aac02bcd5a5c.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -51,13 +58,6 @@
       "title": "এসিআর সপ্তাহ-২০২৬ উদযাপন উপলক্ষ্যে অনলাইন আলোচনা সভার জুম আইডি ও পাসওয়ার্ড প্রসঙ্গে",
       "published_date": "08-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/bce3620b-a256-449c-9fce-1460956d9746.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "মহান বিজয়ের ৫৫ বছর পূর্তি উদ্‌যাপন উপলক্ষ্যে কর্মপরিকল্পনা প্রেরণ।",
-      "published_date": "08-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7c117ec4-c52e-4e54-aea3-b7b3cecca185.pdf"
     },
     {
       "agency_code": "SHED",
@@ -118,6 +118,20 @@
     {
       "agency_code": "MOF",
       "agency_name": "Ministry of Finance",
+      "title": "Recruitment Circular (IPF).",
+      "published_date": "10-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/854dbb9e-f01c-4409-85e3-202470e94e98.pdf"
+    },
+    {
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
+      "title": "জাতীয় বেতনস্কেল, ২০২৬ এর গ্রেড-৬, (টা: ৭১০০০-১৩৪০০০) উচ্চতর গ্রেডে পদোন্নতি প্রদান সংক্রান্ত প্রজ্ঞাপন।",
+      "published_date": "10-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/447ba6ec-aa68-4a1e-9333-7c9024ade4e5.pdf"
+    },
+    {
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
       "title": "Md. Jenith Alom Mia Government Order (G.O) of Deputation.",
       "published_date": "08-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/d1500c8e-32a0-497c-8223-2c7890c0080e.pdf"
@@ -156,20 +170,6 @@
       "title": "Permission for Employment under lien of Mr. Zahirul Islam.",
       "published_date": "03-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/9e73c180-deb3-4d75-a92e-7afe6ba8e851.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "Permission for Employment under lien of Md. Tajnur Islam.",
-      "published_date": "03-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/a29ed9a0-9dd5-433a-b892-7b74fd7ed1d0.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "অর্থ বিভাগের কোটাভূক্ত সি-১ শ্রেণির বাসা বরাদ্দের বিজ্ঞপ্তি প্রকাশ।",
-      "published_date": "03-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/aa4158b5-26d7-4770-a030-b10cd527c541.pdf"
     },
     {
       "agency_code": "BPSC",
