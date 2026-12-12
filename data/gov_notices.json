@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 17:54:42 UTC",
+  "updated_at": "2026-12-12 09:18:51 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -300,13 +300,6 @@
     {
       "agency_code": "DPE",
       "agency_name": "Directorate of Primary Education",
-      "title": "বহিঃ: বাংলাদেশ ছুটিমঞ্জুর সংক্রান্ত, স্মারক: তারিখঃ ২৩.৩৯১/১(৯), তারিখ: ১১/১১/২০২৬খ্রিঃ।",
-      "published_date": "12-11-2026",
-      "url": "https://dpe.gov.bd/pages/notices/বহিঃ-বাংলাদেশ-ছুটিমঞ্জুর-সংক্রান্ত-স্মারক-তারিখঃ-২৩৩৯১১৯-তারিখ-১১১১২০২৬খ্রিঃ-ba485301-6af551e619c09459721ae668"
-    },
-    {
-      "agency_code": "DPE",
-      "agency_name": "Directorate of Primary Education",
       "title": "সাবেক প্রধানমন্ত্রী বেগম খালেদা জিয়া এঁর মৃত্যুতে রাষ্টীয়ভাবে শোক পালনের কর্মসূচী থাকার কারণে আগামী ০২জানুয়ারি ২০২৬ তারিখ অনষ্ঠেয় “সরকারি প্রাথমিক বিদ্যালয়ে সহকারী শিক্ষক নিয়োগ ২০২৫” এর লিখিত পরীক্ষা আগামী ০৯ জানুয়ারি ২০",
       "published_date": "30-12-2025",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/fc04bff9b3fe4c988dcad2733b7fd310.pdf"
@@ -338,6 +331,13 @@
       "title": "প্রাথমিক শিক্ষা অধিদপ্তরের আওতাধীন হিসাব সহকারী পদের পরীক্ষা স্থগিত সংক্রান্ত",
       "published_date": "26-12-2025",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/04e40537e1574b6ca79c05ef5579fba4.pdf"
+    },
+    {
+      "agency_code": "DPE",
+      "agency_name": "Directorate of Primary Education",
+      "title": "অফিস সহকারী কাম-কম্পিউটার মুদ্রাক্ষরিক ও হিসাব সহকারী পদে প্রাথমিক বাছাই পরীক্ষার সংক্রান্ত, তারিখঃ২২/১২/২০২৫।",
+      "published_date": "22/12/2025",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/79b94770f98b43fc974a77839ee3897d.pdf"
     }
   ]
 }
