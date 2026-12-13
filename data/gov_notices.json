@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-13 01:55:51 UTC",
+  "updated_at": "2026-12-13 15:48:42 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "icddr,b কর্তৃক নারায়ণগঞ্জ জেলার নির্বাচিত (রূপগঞ্জ, সোনারগাঁও ও বন্দর) তিনটি উপজেলায় একটি গবেষণা প্রকল্প বাস্তবায়ন সংক্রান্ত",
+      "published_date": "13-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ba9a40d3-86f1-4e21-9ca2-8dcccad54854.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -53,11 +60,11 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5366f47d-9c98-4e12-bcec-b7a8e382c64c.pdf"
     },
     {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "এসিআর সপ্তাহ-২০২৬ উদযাপন উপলক্ষ্যে অনলাইন আলোচনা সভার জুম আইডি ও পাসওয়ার্ড প্রসঙ্গে",
-      "published_date": "08-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/bce3620b-a256-449c-9fce-1460956d9746.pdf"
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "৪৬তম বি.সি.এস. পরীক্ষা, ২০২৩ এর সাধারণ শিক্ষা ক্যাডারের প্রবেশ পদে নিয়োগ প্রদান",
+      "published_date": "13-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/1508ff3c-3cb6-4b35-95be-81c8ab30cad1.pdf"
     },
     {
       "agency_code": "SHED",
@@ -109,16 +116,9 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/10/b9a0226c-0bb0-4b79-acee-7f94d16abf91.pdf"
     },
     {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "ব্যানবেইস-এর হিসাবরক্ষণ কর্মকর্তা পদে নিয়োগ প্রদান",
-      "published_date": "26-11-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/10/7dcad324-96eb-442d-aedc-90b3282f08dd.pdf"
-    },
-    {
       "agency_code": "MOF",
       "agency_name": "Ministry of Finance",
-      "title": "Recruitment Circular (IPF).",
+      "title": "অর্থ বিভাগের অধীন ইন্সটিটিউট অব পাবলিক ফাইন্যান্স বাংলাদেশ (আইপিএফ)-এর সাংগঠনিক কাঠামোভুক্ত সাপোর্ট স্টাফ পদসমূহের সম্পূর্ণ অস্থায়ী ভিত্তিতে নিয়োগ বিজ্ঞপ্তি।",
       "published_date": "10-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/854dbb9e-f01c-4409-85e3-202470e94e98.pdf"
     },
@@ -230,6 +230,27 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "দক্ষতা নবায়ন প্রশিক্ষণ কোর্সের ৭ম ব্যাচে কর্মকর্তা/কর্মচারী মনোনয়ন (৪০)",
+      "published_date": "13-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/41e11efd-6ba2-447c-85f0-2d614e7893c8.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "সভার সংশোধিত নোটিশ - আর্থ-সামাজিক অবকাঠামো বিভাগ (১৭৭)",
+      "published_date": "13-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/b4374847-681a-4821-ab0a-2ab27d0858bb.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "২০২৬-২৭ অর্থবছরের এডিপি পর্যালোচনা সভার নোটিশ (৪৭৯)",
+      "published_date": "13-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/c2e9b783-ab41-4399-ae7a-81cdfc9b1c79.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "ডিজিটাল হাজিরা অ্যাটেনডেন্স নিশ্চিতকরণ (২০৩)",
       "published_date": "10-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/2b8235c7-c40d-422b-95ac-04a4e26dc4ca.pdf"
@@ -261,27 +282,6 @@
       "title": "কার্যক্রম বিভাগের সদস্য এর দায়িত্ব প্রদান সংক্রান্ত অফিস আদেশ (৬৭৬)",
       "published_date": "08-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/baca74c5-2f9e-40ce-9459-2ac8cacbf0fb.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "পিইসি সভার সংশোধিত বিজ্ঞপ্তি - শিল্প ও শক্তি বিভাগ (১৬০)",
-      "published_date": "07-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/cc631e56-5692-40f5-89be-0a32803d2017.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "পরিকল্পনা বিভাগে ডাটা এন্ট্রি/কন্ট্রোল অপারেটর পদে কর্মরত কর্মচারীগণের খসড়া জ্যেষ্ঠতার তালিকা চূড়ান্তকরণ (৭৭৬)",
-      "published_date": "07-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/5eaa0069-fe07-4db2-90a8-703d68315f75.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "দক্ষতা নবায়ন প্রশিক্ষণ কোর্সের ৬ষ্ঠ ব্যাচে কর্মকর্তা/কর্মচারী মনোনয়ন (৩৯)",
-      "published_date": "03-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/647e9359-646c-4a3d-b9b5-dd326d9d053c.pdf"
     },
     {
       "agency_code": "DPE",
