@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 15:14:08 UTC",
+  "updated_at": "2026-12-16 22:58:47 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -62,6 +62,13 @@
     {
       "agency_code": "SHED",
       "agency_name": "Ministry of Education (SHED)",
+      "title": "Nadia Shams (17623), Passport No: E00111058, Associate Professor Economics), Naogaon Government College, Naogaon has been granted Ex-Bangladesh leave",
+      "published_date": "16-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f4680256-7c4d-47ab-bf7e-9008478695e1.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
       "title": "Md. Shamsuzzoha (9179), Passport No: E00256723, Professor (Economics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Rajshahi Government Mohila College, Rajshahi has been granted Ex-Bangladesh ",
       "published_date": "16-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/6890a4a1-9062-44de-b1d2-a481ea7b19f9.pdf"
@@ -107,13 +114,6 @@
       "title": "Rekha Rani (15438), Passport No: E00139356, Professor (Soil Science), Dhamrai Government College, Dhaka has been granted earned leave on half average pay (Ex-Bangladesh leave)",
       "published_date": "16-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/a53b25ed-32cf-4e9c-a066-7592c3a376e8.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Md. Didar Ali Joardar (12612), Passport No: E00011012, Professor (Economics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Government Titumir College, Dhaka has been granted Ex-Bangladesh leav",
-      "published_date": "16-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/2ee3bc2c-cd9e-4eb2-8475-dab124a6b4f2.pdf"
     },
     {
       "agency_code": "MOF",
