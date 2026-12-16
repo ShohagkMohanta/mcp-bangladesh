@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 04:48:34 UTC",
+  "updated_at": "2026-12-16 02:07:42 UTC",
   "source": "Bangladesh Power Development Board (BPDB)",
   "sampled_plants_count": 192,
   "sampled_day_peak_mw": 30305.0,
-  "sampled_evening_peak_mw": 26424.9,
+  "sampled_evening_peak_mw": 26192.4,
   "plants": [
     {
       "serial": 1,
@@ -360,7 +360,7 @@
       "plant_name": "Malancha, Ctg.EPZ (United)",
       "installed_or_derated_mw": 0.0,
       "day_peak_mw": 0.0,
-      "evening_peak_mw": 42.0
+      "evening_peak_mw": 30.0
     },
     {
       "serial": 15,
@@ -570,7 +570,7 @@
       "plant_name": "RPCL, 210 MW CCPP, Mymensingh",
       "installed_or_derated_mw": 210.0,
       "day_peak_mw": 210.0,
-      "evening_peak_mw": 210.0
+      "evening_peak_mw": 19.0
     },
     {
       "serial": 2,
@@ -605,7 +605,7 @@
       "plant_name": "Sutiakhali 50 MW Solar PP",
       "installed_or_derated_mw": 50.0,
       "day_peak_mw": 50.0,
-      "evening_peak_mw": 50.0
+      "evening_peak_mw": 48.5
     },
     {
       "serial": 7,
@@ -626,7 +626,7 @@
       "plant_name": "Fenchuganj CCPP-1 (Gas)",
       "installed_or_derated_mw": 97.0,
       "day_peak_mw": 70.0,
-      "evening_peak_mw": 30.0
+      "evening_peak_mw": 0.0
     },
     {
       "serial": 2,
@@ -661,7 +661,7 @@
       "plant_name": "Sylhet 225MW CCPP",
       "installed_or_derated_mw": 231.0,
       "day_peak_mw": 231.0,
-      "evening_peak_mw": 120.0
+      "evening_peak_mw": 122.0
     },
     {
       "serial": 7,
