@@ -1,10 +1,15 @@
 {
-  "updated_at": "2026-12-16 22:58:52 UTC",
+  "updated_at": "2026-12-17 05:25:07 UTC",
   "sources": [
     "Bangladesh Bank (bb.org.bd)",
     "Trading Corporation of Bangladesh (tcb.gov.bd)"
   ],
   "usd_bdt_reference_rates": [
+    {
+      "date": "15 December, 2026",
+      "rate_11am_bdt": "124.9306",
+      "rate_5pm_bdt": "124.8934"
+    },
     {
       "date": "14 December, 2026",
       "rate_11am_bdt": "124.6400",
@@ -24,11 +29,6 @@
       "date": "09 December, 2026",
       "rate_11am_bdt": "124.7178",
       "rate_5pm_bdt": "124.6896"
-    },
-    {
-      "date": "08 December, 2026",
-      "rate_11am_bdt": "124.8091",
-      "rate_5pm_bdt": "124.7781"
     }
   ],
   "cpi_inflation": [

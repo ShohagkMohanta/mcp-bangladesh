@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-16 22:58:47 UTC",
+  "updated_at": "2026-12-17 05:25:02 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "প্রফেসর মোহাঃ আতাউল হক খান চৌধুরী, বিশেষ ভারপ্রাপ্ত কর্মকর্তা, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর বাংলাদেশ, ঢাকা এর পিআরএল মঞ্জুরির আদেশ",
+      "published_date": "17-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6a013b5b-41ed-4247-b8af-3511898daa87.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -51,13 +58,6 @@
       "title": "'০৫ বছরে ২৫ কোটি বৃক্ষরোপণ' কর্মসূচির আওতায় দেশব্যাপী বৃক্ষরোপণের তথ্য প্রেরণ",
       "published_date": "09-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/19412424-e468-4387-98ca-0049456ebde4.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "২০২৬ সালের সংস্কৃত ও পালি পরীক্ষার তত্ত্বাবধায়ক নিয়োগ সংক্রান্ত।",
-      "published_date": "09-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/70b6238e-baeb-4115-820c-ea23deb6f714.pdf"
     },
     {
       "agency_code": "SHED",
@@ -174,16 +174,16 @@
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
-      "title": "স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য প্রকৌশল অধিদপ্তরের “সহকারী স্থপতি” (৯ম গ্রেড) পদের অনলাইনে আবেদনকারী প্রার্থীদের লিখিত পরীক্ষার কেন্দ্র, সময়সূচি, আসন ব্যবস্থা ও নির্দেশনাবলী",
+      "title": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য অধিদপ্তরাধীন এমআইএস এর সিনিয়র কম্পিউটার অপারেটর (৯ম গ্রেড) পদে সরাসরি পন্থায় নিয়োগের লক্ষ্যে প্রার্থীদের লিখিত পরীক্ষা গ্রহণ",
       "published_date": "15-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/9a8b0954-0f7c-4b69-a00f-5465d1b3b62a.pdf"
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/d6c7ba84-9b1b-4174-9c12-bce36544665e.pdf"
     },
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
-      "title": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য অধিদপ্তরাধীন এমআইএস এর সিনিয়র কম্পিউটার অপারেটর (৯ম গ্রেড) পদে সরাসরি পন্থায় নিয়োগের লক্ষ্যে প্রার্থীদের লিখিত পরীক্ষা গ্রহণ",
+      "title": "স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য প্রকৌশল অধিদপ্তরের “সহকারী স্থপতি” (৯ম গ্রেড) পদের অনলাইনে আবেদনকারী প্রার্থীদের লিখিত পরীক্ষার কেন্দ্র, সময়সূচি, আসন ব্যবস্থা ও নির্দেশনাবলী",
       "published_date": "15-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/e696a08a-b4c0-46ca-b78c-95fb46e811b1.pdf"
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/a029bb9b-67b6-4a81-99d1-58f92983b499.pdf"
     },
     {
       "agency_code": "BPSC",

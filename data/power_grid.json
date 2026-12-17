@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 22:58:55 UTC",
+  "updated_at": "2026-12-17 05:25:11 UTC",
   "source": "Bangladesh Power Development Board (BPDB)",
   "sampled_plants_count": 192,
   "sampled_day_peak_mw": 30305.0,
-  "sampled_evening_peak_mw": 26192.4,
+  "sampled_evening_peak_mw": 26369.0,
   "plants": [
     {
       "serial": 1,
@@ -213,7 +213,7 @@
       "plant_name": "Manikgonj 162MW PP (MPGL)",
       "installed_or_derated_mw": 162.0,
       "day_peak_mw": 162.0,
-      "evening_peak_mw": 28.0
+      "evening_peak_mw": 25.0
     },
     {
       "serial": 31,
@@ -353,7 +353,7 @@
       "plant_name": "Hathazari 100 MW Peaking pp",
       "installed_or_derated_mw": 98.0,
       "day_peak_mw": 98.0,
-      "evening_peak_mw": 48.0
+      "evening_peak_mw": 40.0
     },
     {
       "serial": 14,
@@ -570,7 +570,7 @@
       "plant_name": "RPCL, 210 MW CCPP, Mymensingh",
       "installed_or_derated_mw": 210.0,
       "day_peak_mw": 210.0,
-      "evening_peak_mw": 19.0
+      "evening_peak_mw": 210.0
     },
     {
       "serial": 2,
@@ -605,7 +605,7 @@
       "plant_name": "Sutiakhali 50 MW Solar PP",
       "installed_or_derated_mw": 50.0,
       "day_peak_mw": 50.0,
-      "evening_peak_mw": 48.5
+      "evening_peak_mw": 31.1
     },
     {
       "serial": 7,
@@ -661,14 +661,14 @@
       "plant_name": "Sylhet 225MW CCPP",
       "installed_or_derated_mw": 231.0,
       "day_peak_mw": 231.0,
-      "evening_peak_mw": 122.0
+      "evening_peak_mw": 120.0
     },
     {
       "serial": 7,
       "plant_name": "Sylhet  20MW GT",
       "installed_or_derated_mw": 20.0,
       "day_peak_mw": 20.0,
-      "evening_peak_mw": 0.0
+      "evening_peak_mw": 20.0
     },
     {
       "serial": 8,
@@ -710,7 +710,7 @@
       "plant_name": "Shahjibazar 86 MW(Shahjibazar )",
       "installed_or_derated_mw": 86.0,
       "day_peak_mw": 86.0,
-      "evening_peak_mw": 85.0
+      "evening_peak_mw": 82.0
     },
     {
       "serial": 14,
@@ -738,7 +738,7 @@
       "plant_name": "Faridpur 50 MW Peaking PP",
       "installed_or_derated_mw": 54.0,
       "day_peak_mw": 54.0,
-      "evening_peak_mw": 30.0
+      "evening_peak_mw": 32.0
     },
     {
       "serial": 4,
@@ -990,7 +990,7 @@
       "plant_name": "Sirajgonj 6.55 MW Solar Power Plant",
       "installed_or_derated_mw": 6.0,
       "day_peak_mw": 6.0,
-      "evening_peak_mw": 6.0
+      "evening_peak_mw": 3.0
     },
     {
       "serial": 18,
