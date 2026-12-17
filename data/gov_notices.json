@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-17 05:25:02 UTC",
+  "updated_at": "2026-12-17 12:44:20 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "সকল মন্ত্রণালয়/বিভাগের আওতাধীন দপ্তর/সংস্থা/প্রতিষ্ঠানে বৃক্ষরোপনযোগ্য জমির পরিমান (শতক) জরুরিভিত্তিতে নির্ধারণপূর্বক তথ্য প্রেরণ।",
+      "published_date": "17-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/44047547-9b38-42d7-99af-b4fde03de90c.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -53,11 +60,32 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/52027eb9-4312-4e05-994c-ec552f0a7d31.pdf"
     },
     {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "'০৫ বছরে ২৫ কোটি বৃক্ষরোপণ' কর্মসূচির আওতায় দেশব্যাপী বৃক্ষরোপণের তথ্য প্রেরণ",
-      "published_date": "09-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/19412424-e468-4387-98ca-0049456ebde4.pdf"
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "প্রজ্ঞাপন বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তাগণকে পুনরাদেশ না দেয়া পর্যন্ত নিজ বেতন ও বেতনক্রমে তার নামের পাশে বর্ণিত পদ ও কর্মস্থলে বদলি/পদায়ন করা হলো",
+      "published_date": "17-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/fe750a17-61c6-4457-bbc7-7272ee8d2ddd.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "জনাব হাছিনা আকতার, প্রধান শিক্ষক (ভারপ্রাপ্ত) মূলপদ: সহকারী প্রধান শিক্ষক ফরিদগঞ্জ আবিদুর রেজা পাইলট মডেল সরকারি উচ্চ বিদ্যালয, ফরিদঞ্জ, চাঁদপুর এর বহি:বাংলাদেশ ছুটি মঞ্জুর",
+      "published_date": "17-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/2d64b7e5-b983-4b6a-8d37-673ff4c6f061.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "Sajal Dhar (15732), Passport No: E00056088, Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Patiya Government College, Chattogram has been granted ExBangladesh leave",
+      "published_date": "17-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f484041d-0b05-498c-bb88-183eb6fc8ef4.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "Shyeda Shamima Sultana (17765), Passport No: E00267563, Associate Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Government Zaheda Safir Women’s College, Jamalpur Ex-Banglad",
+      "published_date": "17-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/7fb2a679-6eea-41cb-bd44-9266037a589f.pdf"
     },
     {
       "agency_code": "SHED",
@@ -86,34 +114,6 @@
       "title": "Lutfun Nahar (13565), Passport No: E00161863, Associate Professor (Political Science), OSD at the Directorate of Secondary and Higher Education, Dhaka; Attached: Sabujbagh Government College, Dhaka has been granted Ex-Ba",
       "published_date": "16-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/77da0598-8639-424d-9da9-b72b8e802041.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Tahmina Taslim (18502), Passport No: E00107421, Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Brindaban Government College, Habiganj has been granted Ex-Bangladesh leave",
-      "published_date": "16-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/96adda5c-5017-497f-ac23-b81c10c00ab7.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Mohammad Shiful Islam (16841), Passport No: E00224904, Associate Professor (Political Science), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Charbhadrasan Government College, Faridpur has been",
-      "published_date": "16-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/6488d99e-60d8-4da2-b5e1-f73a54c4a773.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Md. Abdur Razzak (16171), Passport No: E00269667, Associate Professor (Islamic Studies), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Satkhira Government College, Satkhira has been granted Ex-",
-      "published_date": "16-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/4f349d73-7aeb-4463-84a5-f22a0d467ba1.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Rekha Rani (15438), Passport No: E00139356, Professor (Soil Science), Dhamrai Government College, Dhaka has been granted earned leave on half average pay (Ex-Bangladesh leave)",
-      "published_date": "16-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/a53b25ed-32cf-4e9c-a066-7592c3a376e8.pdf"
     },
     {
       "agency_code": "MOF",
@@ -174,6 +174,13 @@
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
+      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৩ (তিন) ক্যাটাগরির পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত প্রার্থীদের ফলাফল প্রকাশ।",
+      "published_date": "17-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/e01785b3-4eb2-4b3c-b55d-4f7cf0839130.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
       "title": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য অধিদপ্তরাধীন এমআইএস এর সিনিয়র কম্পিউটার অপারেটর (৯ম গ্রেড) পদে সরাসরি পন্থায় নিয়োগের লক্ষ্যে প্রার্থীদের লিখিত পরীক্ষা গ্রহণ",
       "published_date": "15-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/d6c7ba84-9b1b-4174-9c12-bce36544665e.pdf"
@@ -221,11 +228,11 @@
       "url": "https://bpsc.portal.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/notices/20124b4b_834a_4993_8166_ae658717ef54/Members1 (2).pdf"
     },
     {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "বাংলাদেশ সরকারী কর্ম কমিশন এর ওয়েবসাইটের পাশাপাশি টেলিটক লি: এর ওয়েবসাইটে কর্ম কমিশনের ফলাফল প্রকাশ সংক্রান্ত সভার কার্যবিবরণী",
-      "published_date": "25-02-2020",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2024/12/cc55863e7f784630af6b98cc501db047.pdf"
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "প্রকল্প মূল্যায়ন কমিটি (পিইসি) সভার বিজ্ঞপ্তি - শিল্প ও শক্তি বিভাগ (৩৯০)",
+      "published_date": "17-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/8e288dc4-71ce-45cf-9086-a28731a569fa.pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -240,6 +247,13 @@
       "title": "দরপত্র বিজ্ঞপ্তি প্রকাশ সংক্রান্ত(১২৮৪)",
       "published_date": "15-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/f48234ae-579b-42e3-80df-434c3e7988df.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "সভার নোটিশ(৩৮)",
+      "published_date": "14-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/8a99beb5-70b3-422f-b66a-083def85d93e.pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -268,20 +282,6 @@
       "title": "২০২৬-২৭ অর্থবছরের এডিপি পর্যালোচনা সভার নোটিশ (৪৭৯)",
       "published_date": "13-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/c2e9b783-ab41-4399-ae7a-81cdfc9b1c79.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "ডিজিটাল হাজিরা অ্যাটেনডেন্স নিশ্চিতকরণ (২০৩)",
-      "published_date": "10-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/2b8235c7-c40d-422b-95ac-04a4e26dc4ca.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "“উন্নয়ন প্রকল্প পরিকল্পনা ও সরকারের দৃষ্টিভঙ্গি” বিষয়ক সেমিনারে অংশগ্রহণ সংক্রান্ত (৩৩৬)",
-      "published_date": "09-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/096a2b79-26ed-4bf6-a7d7-e47678e80060.pdf"
     },
     {
       "agency_code": "DPE",
