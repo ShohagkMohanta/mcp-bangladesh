@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 07:49:13 UTC",
+  "updated_at": "2026-12-20 14:13:42 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -174,6 +174,41 @@
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
+      "title": "নন-ক্যাডার নিয়োগ বিজ্ঞপ্তি নম্বর ১২৪-১৫৬-সমন্বিত",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/9136f29a-3329-4438-8a83-6f1903dc843b.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "নন-ক্যাডার নিয়োগ বিজ্ঞপ্তি নম্বর ৯৭-১২৩ উচ্চতর স্কেল",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/c6f86a4f-9fb5-4cb4-b47f-00fe478dd75a.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "নিয়োগপত্র (সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর)",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/8b12f42b-54a6-4d83-843f-ead725e74fe8.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "নিয়োগপত্র (অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক)",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/98a02b00-65be-48aa-a011-4eadbebaad52.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "নিয়োগপত্র (অফিস সহায়ক)",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/4f4bde33-c7c4-45f5-b3b2-f8760b21a29b.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
       "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৩ (তিন) ক্যাটাগরির পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত প্রার্থীদের ফলাফল প্রকাশ।",
       "published_date": "17-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/e01785b3-4eb2-4b3c-b55d-4f7cf0839130.pdf"
@@ -191,41 +226,6 @@
       "title": "স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য প্রকৌশল অধিদপ্তরের “সহকারী স্থপতি” (৯ম গ্রেড) পদের অনলাইনে আবেদনকারী প্রার্থীদের লিখিত পরীক্ষার কেন্দ্র, সময়সূচি, আসন ব্যবস্থা ও নির্দেশনাবলী",
       "published_date": "15-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/a029bb9b-67b6-4a81-99d1-58f92983b499.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "৫০ তম বিসিএস পরীক্ষার চূড়ান্ত ফলাফল",
-      "published_date": "15-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/1218a43f-5d21-48c4-87b2-5c5e850d25d8.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৯ (নয়) ক্যাটাগরি পদের যোগদান",
-      "published_date": "09-09-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/8/fa85d2e8-6b26-465f-af24-19542dc177a4.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের কম্পিউটার অপারেটর ও ডাটা এন্ট্রি অপারেটর পদের চূড়ান্ত ফলাফল প্রকাশ।",
-      "published_date": "30-08-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/7/45389327-f979-404a-ae4e-8e165ea55588.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের গাড়িচালক, অফিস সহায়ক, নিরাপত্তা প্রহরী ও পরিচ্ছন্নতা কর্মী পদের চূড়ান্ত ফলাফল",
-      "published_date": "10-08-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/7/78ffdc1a-25ca-441d-9545-8b1a0478b65f.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "১৯৭২-২০২৪ সাল পর্যন্ত বাংলাদেশ সরকারী কর্ম কমিশনে দায়িত্ব পালনকারী সদস্যবৃন্দের নাম ও কার্যকাল",
-      "published_date": "30-10-2024",
-      "url": "https://bpsc.portal.gov.bd/sites/default/files/files/bpsc.portal.gov.bd/notices/20124b4b_834a_4993_8166_ae658717ef54/Members1 (2).pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -286,6 +286,13 @@
     {
       "agency_code": "DPE",
       "agency_name": "Directorate of Primary Education",
+      "title": "‘বাংলাদেশ মানে’ ক্যাম্পেইন অ্যাপস",
+      "published_date": "20-12-2026",
+      "url": "https://dpe.gov.bd/pages/notices/বাংলাদেশ-মানে-ক্যাম্পেইন-অ্যাপস-ej3j7h-6b27acd42f9736b978a47b73"
+    },
+    {
+      "agency_code": "DPE",
+      "agency_name": "Directorate of Primary Education",
       "title": "মহান বিজয় দিবসের ৫৫ বছর পূর্তি উপলক্ষে ‘বাংলাদেশ মানে’ ক্যাম্পেইনের আওতায় প্রাথমিক বিদ্যালয়ের শিক্ষার্থী ও শিক্ষকদের অংশগ্রহণে গৃহীত কর্মসূচি বাস্তবায়ন সংক্রান্ত কমিটির সভার কার্যবিবরণী প্রেরণ।",
       "published_date": "15-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2026/11/67b2f36a-5f01-459b-bd17-8bc98352617a.pdf"
@@ -331,13 +338,6 @@
       "title": "সরকারি প্রাথমিক বিদ্যালয়ে \"সহকারী শিক্ষক নিয়োগ ২০২৫\" এর লিখিত পরীক্ষা গ্রহণ সংক্রান্ত সংবাদ বিজ্ঞপ্তি (সংশোধিত)",
       "published_date": "26-12-2025",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/44d9b277fd5b4ebda84e27de46ef9646.pdf"
-    },
-    {
-      "agency_code": "DPE",
-      "agency_name": "Directorate of Primary Education",
-      "title": "প্রাথমিক শিক্ষা অধিদপ্তরের আওতাধীন হিসাব সহকারী পদের পরীক্ষা স্থগিত সংক্রান্ত",
-      "published_date": "26-12-2025",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/04e40537e1574b6ca79c05ef5579fba4.pdf"
     }
   ]
 }
