@@ -1,14 +1,19 @@
 {
-  "updated_at": "2026-12-20 00:38:42 UTC",
+  "updated_at": "2026-12-20 07:49:18 UTC",
   "sources": [
     "Bangladesh Bank (bb.org.bd)",
     "Trading Corporation of Bangladesh (tcb.gov.bd)"
   ],
   "usd_bdt_reference_rates": [
     {
+      "date": "20 December, 2026",
+      "rate_11am_bdt": "124.8590",
+      "rate_5pm_bdt": ""
+    },
+    {
       "date": "17 December, 2026",
       "rate_11am_bdt": "124.9347",
-      "rate_5pm_bdt": ""
+      "rate_5pm_bdt": "124.9589"
     },
     {
       "date": "15 December, 2026",
@@ -24,11 +29,6 @@
       "date": "13 December, 2026",
       "rate_11am_bdt": "124.5505",
       "rate_5pm_bdt": "124.7169"
-    },
-    {
-      "date": "10 December, 2026",
-      "rate_11am_bdt": "124.7194",
-      "rate_5pm_bdt": "124.8393"
     }
   ],
   "cpi_inflation": [
@@ -49,29 +49,29 @@
   ],
   "tcb_daily_price_reports": [
     {
-      "date": "13-12-2026",
+      "date": "19-12-2026",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/bdc561ea-ba95-4c8b-84f2-346c56ed605b.pdf"
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/61b3070d-dc34-488e-8883-635a34e57dc7.pdf"
     },
     {
-      "date": "12-12-2026",
+      "date": "18-12-2026",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/081dc4c3-95ef-4a9a-b6a0-183d442ed071.pdf"
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/0886a62c-ea1e-455c-bfff-53916cff1059.pdf"
     },
     {
-      "date": "11-12-2026",
+      "date": "17-12-2026",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/4dbdd452-5417-425c-ad13-314ead80fdb9.pdf"
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/25c6d610-1d7e-48bf-9efd-9f1e3c499d9e.pdf"
     },
     {
-      "date": "10-12-2026",
+      "date": "15-12-2026",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/965b19ae-9cb8-48a4-8d1a-e08c44a70cc5.pdf"
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/0c4681a7-90f0-454e-ba3f-8da77736ea41.pdf"
     },
     {
-      "date": "09-12-2026",
+      "date": "14-12-2026",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/69106d81-8bca-4c6a-a29a-3e68de9746c5.pdf"
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/4f98bc0a-12fc-480d-894b-415375d0cb9a.pdf"
     }
   ]
 }

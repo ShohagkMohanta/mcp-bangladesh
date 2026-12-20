@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 00:38:37 UTC",
+  "updated_at": "2026-12-20 07:49:13 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -118,6 +118,13 @@
     {
       "agency_code": "MOF",
       "agency_name": "Ministry of Finance",
+      "title": "জনাব মোঃ আব্দুর রাজ্জাক জাতীয় বেতনস্কেল, ২০২৬ এর ৯ম গ্রেডে (৯ম গ্রেড, ৪৪০০০-১০৫৯০০) উচ্চতর গ্রেড প্রদান সংক্রান্ত প্রজ্ঞাপন।",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/b8c98a2e-4a9c-4059-b70f-70603a0e4f52.pdf"
+    },
+    {
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
       "title": "Emergency Return Passage সুবিধা সংক্রান্ত।",
       "published_date": "15-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/e6b725ec-3048-42f6-b07d-d3cb7253fae2.pdf"
@@ -163,13 +170,6 @@
       "title": "অর্থ বিভাগের অধীন ইন্সটিটিউট অব পাবলিক ফাইন্যান্স বাংলাদেশ (আইপিএফ)-এর সাংগঠনিক কাঠামোভুক্ত সাপোর্ট স্টাফ পদসমূহের সম্পূর্ণ অস্থায়ী ভিত্তিতে নিয়োগ বিজ্ঞপ্তি।",
       "published_date": "10-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/854dbb9e-f01c-4409-85e3-202470e94e98.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "জাতীয় বেতনস্কেল, ২০২৬ এর গ্রেড-৬, (টা: ৭১০০০-১৩৪০০০) উচ্চতর গ্রেডে পদোন্নতি প্রদান সংক্রান্ত প্রজ্ঞাপন।",
-      "published_date": "10-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/447ba6ec-aa68-4a1e-9333-7c9024ade4e5.pdf"
     },
     {
       "agency_code": "BPSC",
@@ -230,6 +230,34 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "দক্ষতা নবায়ন প্রশিক্ষণ কোর্সের ৮ম ব্যাচে কর্মকর্তা/কর্মচারী মনোনয়ন (৩৪০)",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/272f1d2a-15f2-4f67-8fed-92f17008dca7.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "“ড্রাফট্সম্যান” পদে পদোন্নতি সংক্রান্ত অফিস আদেশ (৭৯৯)",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/c29ec20d-6f59-4636-889a-ee33d73a6bc3.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "“অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক” পদে পদোন্নতি সংক্রান্ত অফিস আদেশ (৭৯৮)",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/faf125d8-867e-4f45-a73d-87ab54e6d682.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "ব্যক্তিগত কর্মকর্তা পদে পদোন্নতি সংক্রান্ত প্রজ্ঞাপন (৭৯৬)",
+      "published_date": "20-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/80957f39-75ef-4188-b4ca-aead499e7d5e.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "প্রকল্প মূল্যায়ন কমিটি (পিইসি) সভার বিজ্ঞপ্তি - শিল্প ও শক্তি বিভাগ (৩৯০)",
       "published_date": "17-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/8e288dc4-71ce-45cf-9086-a28731a569fa.pdf"
@@ -254,34 +282,6 @@
       "title": "সভার নোটিশ(৩৮)",
       "published_date": "14-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/8a99beb5-70b3-422f-b66a-083def85d93e.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "এসপিইসি সভার নোটিশ (১৫০)",
-      "published_date": "14-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/b00ade16-447e-4d7c-af19-be13c89ba20d.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "দক্ষতা নবায়ন প্রশিক্ষণ কোর্সের ৭ম ব্যাচে কর্মকর্তা/কর্মচারী মনোনয়ন (৪০)",
-      "published_date": "13-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/41e11efd-6ba2-447c-85f0-2d614e7893c8.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "সভার সংশোধিত নোটিশ - আর্থ-সামাজিক অবকাঠামো বিভাগ (১৭৭)",
-      "published_date": "13-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/b4374847-681a-4821-ab0a-2ab27d0858bb.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "২০২৬-২৭ অর্থবছরের এডিপি পর্যালোচনা সভার নোটিশ (৪৭৯)",
-      "published_date": "13-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/c2e9b783-ab41-4399-ae7a-81cdfc9b1c79.pdf"
     },
     {
       "agency_code": "DPE",
