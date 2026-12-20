@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 14:13:56 UTC",
+  "updated_at": "2026-12-20 19:54:17 UTC",
   "sources": [
     "Bangladesh Bank (bb.org.bd)",
     "Trading Corporation of Bangladesh (tcb.gov.bd)"
@@ -49,6 +49,11 @@
   ],
   "tcb_daily_price_reports": [
     {
+      "date": "20-12-2026",
+      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/a3aa785d-9681-4cd2-b365-46ca966e98b1.pdf"
+    },
+    {
       "date": "19-12-2026",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/61b3070d-dc34-488e-8883-635a34e57dc7.pdf"
@@ -67,11 +72,6 @@
       "date": "15-12-2026",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/0c4681a7-90f0-454e-ba3f-8da77736ea41.pdf"
-    },
-    {
-      "date": "14-12-2026",
-      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/4f98bc0a-12fc-480d-894b-415375d0cb9a.pdf"
     }
   ]
 }
