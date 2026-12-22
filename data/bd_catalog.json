@@ -1,5 +1,6 @@
 {
-  "updated_at": "2026-12-22 15:42:45 UTC",
+  "schema": 2,
+  "last_edited": "2026-12-22",
   "total_divisions": 8,
   "total_districts": 64,
   "divisions": {
