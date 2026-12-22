@@ -25,7 +25,7 @@ This repo runs Python scrapers on GitHub Actions several times a day, cleans the
 
 Every dataset except the catalog has `updated_at` (last successful fetch) and `stale` (true when a source could not be read and older data is being served).
 
-FFWC publishes river bulletins daily in the flood season and less often in winter, so check `recorded_at` on river levels. Its own site (old.ffwc.gov.bd) only answers from inside Bangladesh, so on GitHub Actions the scraper reads the bulletins that BAMIS republishes. Run `python scrapers/rivers.py` from a Bangladeshi connection to pull the latest levels directly.
+FFWC publishes river bulletins daily in the flood season and weekly in winter, so check `recorded_at` on river levels. The weekly one covers 17 stations. On GitHub Actions the scraper reads that bulletin from FFWC and the daily ones from BAMIS. FFWC's old site (old.ffwc.gov.bd) lists more stations but only answers from inside Bangladesh, so run `python scrapers/rivers.py` from a Bangladeshi connection to read it.
 
 ## MCP Setup
 
