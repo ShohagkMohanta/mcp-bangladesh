@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 22:54:33 UTC",
+  "updated_at": "2026-12-22 06:15:42 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
@@ -118,6 +118,13 @@
     {
       "agency_code": "MOF",
       "agency_name": "Ministry of Finance",
+      "title": "২০২৬-২৭ অর্থবছরে সমন্বিত রেট শিডিউল ২০২৬ জারিকরণ সংক্রান্ত।",
+      "published_date": "22-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/1aa951b8-87de-41b5-8701-90d14881386f.pdf"
+    },
+    {
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
       "title": "বাজেট পরিপত্র-১: মন্ত্রণালয়/বিভাগ ও অন্যান্য প্রতিষ্ঠানসমূহের মধ্যমেয়াদি বাজেট কাঠামো সংশোধন ও হালনাগাদকরণ।",
       "published_date": "21-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/c8326538-c125-4fb4-ab28-4b92c1e9e6dd.pdf"
@@ -163,13 +170,6 @@
       "title": "হিসাব মহানিয়ন্ত্রক এর কার্যালয়ের রাজস্বখাতভুক্ত ৪ জন কর্মকর্তাকে প্রোগ্রামার (গ্রেড-৬) পদে নিয়োগ প্রদান।",
       "published_date": "14-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/1418f7bc-c96d-4e49-aba7-747b3353f2ea.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "বিসিএস (নিরীক্ষা ও হিসাব) ক্যাডারের জনাব ফারাহ মেহনাজ, সহকারী মহা হিসাবরক্ষক কে চাকুরী হইতে বরখাস্তকরণ সূচক গুরুদণ্ড প্রদান।",
-      "published_date": "14-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/9d7b2e22-c827-439b-9c4a-34fee346cf13.pdf"
     },
     {
       "agency_code": "BPSC",
@@ -230,6 +230,13 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "বদলি/পদায়ন সংক্রান্ত অফিস আদেশ (২৮৪)",
+      "published_date": "21-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/cf6df4d7-81de-4ddb-9b1f-9a335382c3d4.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "সরকারি চাকরি থেকে অবসর প্রদান সংক্রান্ত অফিস আদেশ (২৮৩)",
       "published_date": "21-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/40dc3326-9d23-4927-9611-0e1c93509844.pdf"
@@ -275,13 +282,6 @@
       "title": "অভিযোগ প্রতিকার ব্যবস্থাপনা (GRS) সংক্রান্ত কর্মপরিকল্পনা বাস্তবায়ন এর জন্য জিআরএস সফটওয়্যার বিষয়ক সেমিনারে কর্মকর্তা মনোনয়ন(১০৩)",
       "published_date": "15-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/12c22ea8-724d-406c-b0bd-af1a654d83a3.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "দরপত্র বিজ্ঞপ্তি প্রকাশ সংক্রান্ত(১২৮৪)",
-      "published_date": "15-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/f48234ae-579b-42e3-80df-434c3e7988df.pdf"
     },
     {
       "agency_code": "DPE",
