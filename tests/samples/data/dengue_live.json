@@ -1,0 +1,815 @@
+{
+  "schema": 2,
+  "updated_at": "2026-12-22T18:21:00Z",
+  "checked_at": "2026-12-22T18:21:04Z",
+  "stale": false,
+  "error": null,
+  "source": "DGHS HEOC & Control Room",
+  "dengue": {
+    "report_date": "2026-12-21",
+    "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/11/c242a378-bb27-4206-be9e-2efede57007d.pdf",
+    "divisions": [
+      {
+        "division": "Dhaka",
+        "new_cases_24h": 176,
+        "new_deaths_24h": 1,
+        "total_admitted": 80281,
+        "total_deaths": 288,
+        "total_discharged": 79023,
+        "currently_admitted": 970
+      },
+      {
+        "division": "Mymensingh",
+        "new_cases_24h": 14,
+        "new_deaths_24h": 0,
+        "total_admitted": 9878,
+        "total_deaths": 45,
+        "total_discharged": 9756,
+        "currently_admitted": 77
+      },
+      {
+        "division": "Chattogram",
+        "new_cases_24h": 55,
+        "new_deaths_24h": 0,
+        "total_admitted": 28814,
+        "total_deaths": 59,
+        "total_discharged": 28640,
+        "currently_admitted": 115
+      },
+      {
+        "division": "Khulna",
+        "new_cases_24h": 53,
+        "new_deaths_24h": 0,
+        "total_admitted": 27697,
+        "total_deaths": 89,
+        "total_discharged": 27341,
+        "currently_admitted": 267
+      },
+      {
+        "division": "Rajshahi",
+        "new_cases_24h": 36,
+        "new_deaths_24h": 0,
+        "total_admitted": 15517,
+        "total_deaths": 31,
+        "total_discharged": 15345,
+        "currently_admitted": 141
+      },
+      {
+        "division": "Rangpur",
+        "new_cases_24h": 22,
+        "new_deaths_24h": 0,
+        "total_admitted": 7057,
+        "total_deaths": 9,
+        "total_discharged": 6970,
+        "currently_admitted": 78
+      },
+      {
+        "division": "Barishal",
+        "new_cases_24h": 39,
+        "new_deaths_24h": 0,
+        "total_admitted": 23801,
+        "total_deaths": 36,
+        "total_discharged": 23573,
+        "currently_admitted": 192
+      },
+      {
+        "division": "Sylhet",
+        "new_cases_24h": 3,
+        "new_deaths_24h": 0,
+        "total_admitted": 1260,
+        "total_deaths": 5,
+        "total_discharged": 1237,
+        "currently_admitted": 18
+      }
+    ],
+    "districts_report_date": "2026-12-21",
+    "dhaka_city": {
+      "new_cases_24h": 70,
+      "currently_admitted": 581,
+      "total_admitted": 40738,
+      "total_deaths": 250,
+      "total_discharged": 39907
+    },
+    "districts": [
+      {
+        "district": "Dhaka",
+        "division": "Dhaka",
+        "new_cases_24h": 19,
+        "currently_admitted": 91,
+        "total_admitted": 856,
+        "total_deaths": 1,
+        "total_discharged": 764
+      },
+      {
+        "district": "Faridpur",
+        "division": "Dhaka",
+        "new_cases_24h": 0,
+        "currently_admitted": 35,
+        "total_admitted": 3155,
+        "total_deaths": 14,
+        "total_discharged": 3106
+      },
+      {
+        "district": "Gazipur",
+        "division": "Dhaka",
+        "new_cases_24h": 21,
+        "currently_admitted": 43,
+        "total_admitted": 8916,
+        "total_deaths": 6,
+        "total_discharged": 8867
+      },
+      {
+        "district": "Gopalganj",
+        "division": "Dhaka",
+        "new_cases_24h": 1,
+        "currently_admitted": 18,
+        "total_admitted": 2339,
+        "total_deaths": 1,
+        "total_discharged": 2320
+      },
+      {
+        "district": "Kishoreganj",
+        "division": "Dhaka",
+        "new_cases_24h": 6,
+        "currently_admitted": 45,
+        "total_admitted": 3374,
+        "total_deaths": 0,
+        "total_discharged": 3329
+      },
+      {
+        "district": "Madaripur",
+        "division": "Dhaka",
+        "new_cases_24h": 4,
+        "currently_admitted": 19,
+        "total_admitted": 2462,
+        "total_deaths": 0,
+        "total_discharged": 2443
+      },
+      {
+        "district": "Manikganj",
+        "division": "Dhaka",
+        "new_cases_24h": 11,
+        "currently_admitted": 19,
+        "total_admitted": 2958,
+        "total_deaths": 1,
+        "total_discharged": 2938
+      },
+      {
+        "district": "Munshiganj",
+        "division": "Dhaka",
+        "new_cases_24h": 20,
+        "currently_admitted": 12,
+        "total_admitted": 2546,
+        "total_deaths": 0,
+        "total_discharged": 2534
+      },
+      {
+        "district": "Narayanganj",
+        "division": "Dhaka",
+        "new_cases_24h": 10,
+        "currently_admitted": 10,
+        "total_admitted": 4337,
+        "total_deaths": 0,
+        "total_discharged": 4327
+      },
+      {
+        "district": "Narsingdi",
+        "division": "Dhaka",
+        "new_cases_24h": 7,
+        "currently_admitted": 24,
+        "total_admitted": 3354,
+        "total_deaths": 2,
+        "total_discharged": 3328
+      },
+      {
+        "district": "Rajbari",
+        "division": "Dhaka",
+        "new_cases_24h": 2,
+        "currently_admitted": 2,
+        "total_admitted": 731,
+        "total_deaths": 0,
+        "total_discharged": 729
+      },
+      {
+        "district": "Shariatpur",
+        "division": "Dhaka",
+        "new_cases_24h": 0,
+        "currently_admitted": 10,
+        "total_admitted": 1091,
+        "total_deaths": 0,
+        "total_discharged": 1081
+      },
+      {
+        "district": "Tangail",
+        "division": "Dhaka",
+        "new_cases_24h": 5,
+        "currently_admitted": 61,
+        "total_admitted": 3424,
+        "total_deaths": 13,
+        "total_discharged": 3350
+      },
+      {
+        "district": "Mymensingh",
+        "division": "Mymensingh",
+        "new_cases_24h": 4,
+        "currently_admitted": 32,
+        "total_admitted": 6818,
+        "total_deaths": 44,
+        "total_discharged": 6742
+      },
+      {
+        "district": "Jamalpur",
+        "division": "Mymensingh",
+        "new_cases_24h": 7,
+        "currently_admitted": 15,
+        "total_admitted": 1065,
+        "total_deaths": 0,
+        "total_discharged": 1050
+      },
+      {
+        "district": "Sherpur",
+        "division": "Mymensingh",
+        "new_cases_24h": 2,
+        "currently_admitted": 16,
+        "total_admitted": 937,
+        "total_deaths": 1,
+        "total_discharged": 920
+      },
+      {
+        "district": "Netrokona",
+        "division": "Mymensingh",
+        "new_cases_24h": 1,
+        "currently_admitted": 14,
+        "total_admitted": 1058,
+        "total_deaths": 0,
+        "total_discharged": 1044
+      },
+      {
+        "district": "Chattogram",
+        "division": "Chattogram",
+        "new_cases_24h": 17,
+        "currently_admitted": 51,
+        "total_admitted": 9285,
+        "total_deaths": 50,
+        "total_discharged": 9184
+      },
+      {
+        "district": "Cox's Bazar",
+        "division": "Chattogram",
+        "new_cases_24h": 2,
+        "currently_admitted": 5,
+        "total_admitted": 3766,
+        "total_deaths": 3,
+        "total_discharged": 3758
+      },
+      {
+        "district": "Bandarban",
+        "division": "Chattogram",
+        "new_cases_24h": 0,
+        "currently_admitted": 0,
+        "total_admitted": 1667,
+        "total_deaths": 3,
+        "total_discharged": 1664
+      },
+      {
+        "district": "Rangamati",
+        "division": "Chattogram",
+        "new_cases_24h": 2,
+        "currently_admitted": 3,
+        "total_admitted": 745,
+        "total_deaths": 0,
+        "total_discharged": 742
+      },
+      {
+        "district": "Khagrachhari",
+        "division": "Chattogram",
+        "new_cases_24h": 3,
+        "currently_admitted": 6,
+        "total_admitted": 767,
+        "total_deaths": 1,
+        "total_discharged": 760
+      },
+      {
+        "district": "Feni",
+        "division": "Chattogram",
+        "new_cases_24h": 10,
+        "currently_admitted": 12,
+        "total_admitted": 1966,
+        "total_deaths": 0,
+        "total_discharged": 1954
+      },
+      {
+        "district": "Noakhali",
+        "division": "Chattogram",
+        "new_cases_24h": 6,
+        "currently_admitted": 9,
+        "total_admitted": 2564,
+        "total_deaths": 0,
+        "total_discharged": 2555
+      },
+      {
+        "district": "Cumilla",
+        "division": "Chattogram",
+        "new_cases_24h": 5,
+        "currently_admitted": 11,
+        "total_admitted": 3130,
+        "total_deaths": 1,
+        "total_discharged": 3118
+      },
+      {
+        "district": "Chandpur",
+        "division": "Chattogram",
+        "new_cases_24h": 6,
+        "currently_admitted": 10,
+        "total_admitted": 3097,
+        "total_deaths": 1,
+        "total_discharged": 3086
+      },
+      {
+        "district": "Lakshmipur",
+        "division": "Chattogram",
+        "new_cases_24h": 1,
+        "currently_admitted": 2,
+        "total_admitted": 765,
+        "total_deaths": 0,
+        "total_discharged": 763
+      },
+      {
+        "district": "Brahmanbaria",
+        "division": "Chattogram",
+        "new_cases_24h": 3,
+        "currently_admitted": 6,
+        "total_admitted": 1062,
+        "total_deaths": 0,
+        "total_discharged": 1056
+      },
+      {
+        "district": "Khulna",
+        "division": "Khulna",
+        "new_cases_24h": 30,
+        "currently_admitted": 110,
+        "total_admitted": 14535,
+        "total_deaths": 69,
+        "total_discharged": 14356
+      },
+      {
+        "district": "Bagerhat",
+        "division": "Khulna",
+        "new_cases_24h": 7,
+        "currently_admitted": 91,
+        "total_admitted": 3389,
+        "total_deaths": 7,
+        "total_discharged": 3291
+      },
+      {
+        "district": "Satkhira",
+        "division": "Khulna",
+        "new_cases_24h": 6,
+        "currently_admitted": 8,
+        "total_admitted": 1652,
+        "total_deaths": 3,
+        "total_discharged": 1641
+      },
+      {
+        "district": "Jashore",
+        "division": "Khulna",
+        "new_cases_24h": 0,
+        "currently_admitted": 18,
+        "total_admitted": 2795,
+        "total_deaths": 2,
+        "total_discharged": 2775
+      },
+      {
+        "district": "Jhenaidah",
+        "division": "Khulna",
+        "new_cases_24h": 0,
+        "currently_admitted": 5,
+        "total_admitted": 1053,
+        "total_deaths": 2,
+        "total_discharged": 1046
+      },
+      {
+        "district": "Magura",
+        "division": "Khulna",
+        "new_cases_24h": 3,
+        "currently_admitted": 4,
+        "total_admitted": 857,
+        "total_deaths": 0,
+        "total_discharged": 853
+      },
+      {
+        "district": "Narail",
+        "division": "Khulna",
+        "new_cases_24h": 0,
+        "currently_admitted": 4,
+        "total_admitted": 996,
+        "total_deaths": 0,
+        "total_discharged": 992
+      },
+      {
+        "district": "Kushtia",
+        "division": "Khulna",
+        "new_cases_24h": 4,
+        "currently_admitted": 16,
+        "total_admitted": 1207,
+        "total_deaths": 1,
+        "total_discharged": 1190
+      },
+      {
+        "district": "Chuadanga",
+        "division": "Khulna",
+        "new_cases_24h": 0,
+        "currently_admitted": 2,
+        "total_admitted": 386,
+        "total_deaths": 3,
+        "total_discharged": 381
+      },
+      {
+        "district": "Meherpur",
+        "division": "Khulna",
+        "new_cases_24h": 3,
+        "currently_admitted": 9,
+        "total_admitted": 827,
+        "total_deaths": 2,
+        "total_discharged": 816
+      },
+      {
+        "district": "Rajshahi",
+        "division": "Rajshahi",
+        "new_cases_24h": 11,
+        "currently_admitted": 21,
+        "total_admitted": 3396,
+        "total_deaths": 22,
+        "total_discharged": 3353
+      },
+      {
+        "district": "Chapainawabganj",
+        "division": "Rajshahi",
+        "new_cases_24h": 4,
+        "currently_admitted": 11,
+        "total_admitted": 3692,
+        "total_deaths": 3,
+        "total_discharged": 3678
+      },
+      {
+        "district": "Naogaon",
+        "division": "Rajshahi",
+        "new_cases_24h": 1,
+        "currently_admitted": 6,
+        "total_admitted": 753,
+        "total_deaths": 1,
+        "total_discharged": 746
+      },
+      {
+        "district": "Natore",
+        "division": "Rajshahi",
+        "new_cases_24h": 0,
+        "currently_admitted": 4,
+        "total_admitted": 515,
+        "total_deaths": 0,
+        "total_discharged": 511
+      },
+      {
+        "district": "Joypurhat",
+        "division": "Rajshahi",
+        "new_cases_24h": 0,
+        "currently_admitted": 2,
+        "total_admitted": 274,
+        "total_deaths": 0,
+        "total_discharged": 272
+      },
+      {
+        "district": "Bogura",
+        "division": "Rajshahi",
+        "new_cases_24h": 11,
+        "currently_admitted": 23,
+        "total_admitted": 2414,
+        "total_deaths": 3,
+        "total_discharged": 2388
+      },
+      {
+        "district": "Sirajganj",
+        "division": "Rajshahi",
+        "new_cases_24h": 6,
+        "currently_admitted": 35,
+        "total_admitted": 3340,
+        "total_deaths": 1,
+        "total_discharged": 3304
+      },
+      {
+        "district": "Pabna",
+        "division": "Rajshahi",
+        "new_cases_24h": 3,
+        "currently_admitted": 39,
+        "total_admitted": 1133,
+        "total_deaths": 1,
+        "total_discharged": 1093
+      },
+      {
+        "district": "Rangpur",
+        "division": "Rangpur",
+        "new_cases_24h": 9,
+        "currently_admitted": 17,
+        "total_admitted": 2430,
+        "total_deaths": 4,
+        "total_discharged": 2409
+      },
+      {
+        "district": "Lalmonirhat",
+        "division": "Rangpur",
+        "new_cases_24h": 0,
+        "currently_admitted": 9,
+        "total_admitted": 670,
+        "total_deaths": 0,
+        "total_discharged": 661
+      },
+      {
+        "district": "Kurigram",
+        "division": "Rangpur",
+        "new_cases_24h": 0,
+        "currently_admitted": 10,
+        "total_admitted": 529,
+        "total_deaths": 2,
+        "total_discharged": 517
+      },
+      {
+        "district": "Nilphamari",
+        "division": "Rangpur",
+        "new_cases_24h": 12,
+        "currently_admitted": 12,
+        "total_admitted": 690,
+        "total_deaths": 0,
+        "total_discharged": 678
+      },
+      {
+        "district": "Dinajpur",
+        "division": "Rangpur",
+        "new_cases_24h": 0,
+        "currently_admitted": 11,
+        "total_admitted": 957,
+        "total_deaths": 2,
+        "total_discharged": 944
+      },
+      {
+        "district": "Gaibandha",
+        "division": "Rangpur",
+        "new_cases_24h": 1,
+        "currently_admitted": 9,
+        "total_admitted": 919,
+        "total_deaths": 0,
+        "total_discharged": 910
+      },
+      {
+        "district": "Thakurgaon",
+        "division": "Rangpur",
+        "new_cases_24h": 0,
+        "currently_admitted": 7,
+        "total_admitted": 546,
+        "total_deaths": 1,
+        "total_discharged": 538
+      },
+      {
+        "district": "Panchagarh",
+        "division": "Rangpur",
+        "new_cases_24h": 0,
+        "currently_admitted": 3,
+        "total_admitted": 316,
+        "total_deaths": 0,
+        "total_discharged": 313
+      },
+      {
+        "district": "Barishal",
+        "division": "Barishal",
+        "new_cases_24h": 14,
+        "currently_admitted": 82,
+        "total_admitted": 5928,
+        "total_deaths": 32,
+        "total_discharged": 5814
+      },
+      {
+        "district": "Patuakhali",
+        "division": "Barishal",
+        "new_cases_24h": 11,
+        "currently_admitted": 43,
+        "total_admitted": 3914,
+        "total_deaths": 2,
+        "total_discharged": 3869
+      },
+      {
+        "district": "Bhola",
+        "division": "Barishal",
+        "new_cases_24h": 3,
+        "currently_admitted": 7,
+        "total_admitted": 1520,
+        "total_deaths": 0,
+        "total_discharged": 1513
+      },
+      {
+        "district": "Pirojpur",
+        "division": "Barishal",
+        "new_cases_24h": 6,
+        "currently_admitted": 29,
+        "total_admitted": 6114,
+        "total_deaths": 1,
+        "total_discharged": 6084
+      },
+      {
+        "district": "Barguna",
+        "division": "Barishal",
+        "new_cases_24h": 3,
+        "currently_admitted": 24,
+        "total_admitted": 3345,
+        "total_deaths": 0,
+        "total_discharged": 3321
+      },
+      {
+        "district": "Jhalokati",
+        "division": "Barishal",
+        "new_cases_24h": 2,
+        "currently_admitted": 7,
+        "total_admitted": 2980,
+        "total_deaths": 1,
+        "total_discharged": 2972
+      },
+      {
+        "district": "Sylhet",
+        "division": "Sylhet",
+        "new_cases_24h": 3,
+        "currently_admitted": 9,
+        "total_admitted": 610,
+        "total_deaths": 5,
+        "total_discharged": 596
+      },
+      {
+        "district": "Sunamganj",
+        "division": "Sylhet",
+        "new_cases_24h": 0,
+        "currently_admitted": 2,
+        "total_admitted": 190,
+        "total_deaths": 0,
+        "total_discharged": 188
+      },
+      {
+        "district": "Habiganj",
+        "division": "Sylhet",
+        "new_cases_24h": 0,
+        "currently_admitted": 6,
+        "total_admitted": 406,
+        "total_deaths": 0,
+        "total_discharged": 400
+      },
+      {
+        "district": "Moulvibazar",
+        "division": "Sylhet",
+        "new_cases_24h": 0,
+        "currently_admitted": 1,
+        "total_admitted": 54,
+        "total_deaths": 0,
+        "total_discharged": 53
+      }
+    ]
+  },
+  "measles": {
+    "report_date": "2026-12-21",
+    "pdf_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2026/11/8533f22d-9fc2-4cca-b091-454575340048.pdf",
+    "divisions": [
+      {
+        "division": "Dhaka",
+        "new_suspected_24h": 422,
+        "new_suspected_deaths_24h": 6,
+        "new_confirmed_24h": 8,
+        "new_confirmed_deaths_24h": 0,
+        "admitted_24h": 383,
+        "discharged_24h": 389,
+        "total_suspected": 119797,
+        "total_suspected_deaths": 615,
+        "total_confirmed": 17308,
+        "total_confirmed_deaths": 70,
+        "total_admitted": 95699,
+        "total_discharged": 93075
+      },
+      {
+        "division": "Mymensingh",
+        "new_suspected_24h": 68,
+        "new_suspected_deaths_24h": 0,
+        "new_confirmed_24h": 0,
+        "new_confirmed_deaths_24h": 0,
+        "admitted_24h": 102,
+        "discharged_24h": 68,
+        "total_suspected": 15929,
+        "total_suspected_deaths": 110,
+        "total_confirmed": 801,
+        "total_confirmed_deaths": 2,
+        "total_admitted": 15550,
+        "total_discharged": 14985
+      },
+      {
+        "division": "Chattogram",
+        "new_suspected_24h": 186,
+        "new_suspected_deaths_24h": 0,
+        "new_confirmed_24h": 0,
+        "new_confirmed_deaths_24h": 0,
+        "admitted_24h": 186,
+        "discharged_24h": 163,
+        "total_suspected": 56496,
+        "total_suspected_deaths": 146,
+        "total_confirmed": 3924,
+        "total_confirmed_deaths": 10,
+        "total_admitted": 56654,
+        "total_discharged": 52941
+      },
+      {
+        "division": "Khulna",
+        "new_suspected_24h": 48,
+        "new_suspected_deaths_24h": 0,
+        "new_confirmed_24h": 0,
+        "new_confirmed_deaths_24h": 0,
+        "admitted_24h": 48,
+        "discharged_24h": 69,
+        "total_suspected": 19811,
+        "total_suspected_deaths": 68,
+        "total_confirmed": 590,
+        "total_confirmed_deaths": 0,
+        "total_admitted": 19386,
+        "total_discharged": 18991
+      },
+      {
+        "division": "Rajshahi",
+        "new_suspected_24h": 30,
+        "new_suspected_deaths_24h": 0,
+        "new_confirmed_24h": 0,
+        "new_confirmed_deaths_24h": 0,
+        "admitted_24h": 36,
+        "discharged_24h": 36,
+        "total_suspected": 13303,
+        "total_suspected_deaths": 93,
+        "total_confirmed": 1428,
+        "total_confirmed_deaths": 3,
+        "total_admitted": 12179,
+        "total_discharged": 12173
+      },
+      {
+        "division": "Rangpur",
+        "new_suspected_24h": 22,
+        "new_suspected_deaths_24h": 0,
+        "new_confirmed_24h": 0,
+        "new_confirmed_deaths_24h": 0,
+        "admitted_24h": 22,
+        "discharged_24h": 31,
+        "total_suspected": 5726,
+        "total_suspected_deaths": 25,
+        "total_confirmed": 779,
+        "total_confirmed_deaths": 0,
+        "total_admitted": 4955,
+        "total_discharged": 4748
+      },
+      {
+        "division": "Barishal",
+        "new_suspected_24h": 91,
+        "new_suspected_deaths_24h": 0,
+        "new_confirmed_24h": 0,
+        "new_confirmed_deaths_24h": 0,
+        "admitted_24h": 91,
+        "discharged_24h": 88,
+        "total_suspected": 30259,
+        "total_suspected_deaths": 71,
+        "total_confirmed": 820,
+        "total_confirmed_deaths": 19,
+        "total_admitted": 29253,
+        "total_discharged": 28269
+      },
+      {
+        "division": "Sylhet",
+        "new_suspected_24h": 54,
+        "new_suspected_deaths_24h": 0,
+        "new_confirmed_24h": 0,
+        "new_confirmed_deaths_24h": 0,
+        "admitted_24h": 55,
+        "discharged_24h": 0,
+        "total_suspected": 26964,
+        "total_suspected_deaths": 245,
+        "total_confirmed": 2374,
+        "total_confirmed_deaths": 3,
+        "total_admitted": 25989,
+        "total_discharged": 25117
+      }
+    ]
+  },
+  "parts": {
+    "dengue": {
+      "updated_at": "2026-12-22T18:21:00Z",
+      "stale": false,
+      "error": null
+    },
+    "districts": {
+      "updated_at": "2026-12-22T18:21:00Z",
+      "stale": false,
+      "error": null
+    },
+    "measles": {
+      "updated_at": "2026-12-22T18:21:04Z",
+      "stale": false,
+      "error": null
+    }
+  }
+}

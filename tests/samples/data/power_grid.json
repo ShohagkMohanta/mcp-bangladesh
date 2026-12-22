@@ -1,0 +1,1637 @@
+{
+  "schema": 2,
+  "updated_at": "2026-12-22T16:00:00Z",
+  "checked_at": "2026-12-22T18:21:57Z",
+  "stale": true,
+  "error": "generation: misc.bpdb.gov.bd timed out",
+  "source": "Bangladesh Power Development Board (BPDB)",
+  "note": "day_peak_mw and evening_peak_mw are actual generation on report_date.",
+  "report_date": "2026-12-21",
+  "national": {
+    "installed_mw": 30793.0,
+    "derated_mw": 29993.0,
+    "day_peak_mw": 10745.0,
+    "evening_peak_mw": 12090.0
+  },
+  "total_plants": 157,
+  "plants": [
+    {
+      "plant_name": "Ghorashal Repowered CCPP Unit 3 (GT)",
+      "zone": "Dhaka",
+      "installed_mw": 260.0,
+      "derated_mw": 260.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Ghorasal Repowered CCPP UNIT-4",
+      "zone": "Dhaka",
+      "installed_mw": 210.0,
+      "derated_mw": 180.0,
+      "forecast_day_mw": 230.0,
+      "forecast_evening_mw": 230.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "b) Ghorasal TPP Unit 5",
+      "zone": "Dhaka",
+      "installed_mw": 210.0,
+      "derated_mw": 190.0,
+      "forecast_day_mw": 190.0,
+      "forecast_evening_mw": 190.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Ghorashal 365 MW CCPP Unit -7",
+      "zone": "Dhaka",
+      "installed_mw": 365.0,
+      "derated_mw": 365.0,
+      "forecast_day_mw": 260.0,
+      "forecast_evening_mw": 260.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Ghorashal 108 MW PP (Regent)",
+      "zone": "Dhaka",
+      "installed_mw": 108.0,
+      "derated_mw": 99.0,
+      "forecast_day_mw": 100.0,
+      "forecast_evening_mw": 100.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Tongi 80 MW GT PP",
+      "zone": "Dhaka",
+      "installed_mw": 105.0,
+      "derated_mw": 105.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Horipur GT PP",
+      "zone": "Dhaka",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Meghnaghat 450 MW CCPP (MPL)",
+      "zone": "Dhaka",
+      "installed_mw": 450.0,
+      "derated_mw": 450.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "210 MW Shiddirganj TPP",
+      "zone": "Dhaka",
+      "installed_mw": 210.0,
+      "derated_mw": 115.0,
+      "forecast_day_mw": 412.0,
+      "forecast_evening_mw": 412.0,
+      "day_peak_mw": 383.0,
+      "evening_peak_mw": 381.0
+    },
+    {
+      "plant_name": "Horipur 412 MW CCPP",
+      "zone": "Dhaka",
+      "installed_mw": 412.0,
+      "derated_mw": 412.0,
+      "forecast_day_mw": 210.0,
+      "forecast_evening_mw": 210.0,
+      "day_peak_mw": 99.0,
+      "evening_peak_mw": 38.0
+    },
+    {
+      "plant_name": "Siddhirgonj 2*120 MW GTPP",
+      "zone": "Dhaka",
+      "installed_mw": 210.0,
+      "derated_mw": 210.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Siddhirgonj CCPP 335 MW",
+      "zone": "Dhaka",
+      "installed_mw": 335.0,
+      "derated_mw": 335.0,
+      "forecast_day_mw": 335.0,
+      "forecast_evening_mw": 335.0,
+      "day_peak_mw": 147.0,
+      "evening_peak_mw": 125.0
+    },
+    {
+      "plant_name": "Meghnaghat 335 MWCCPP (Summit)",
+      "zone": "Dhaka",
+      "installed_mw": 335.0,
+      "derated_mw": 335.0,
+      "forecast_day_mw": 55.0,
+      "forecast_evening_mw": 55.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 15.0
+    },
+    {
+      "plant_name": "Madangonj-55 MW PP (Summit)",
+      "zone": "Dhaka",
+      "installed_mw": 55.0,
+      "derated_mw": 55.0,
+      "forecast_day_mw": 102.0,
+      "forecast_evening_mw": 102.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Gagnagar102 MW PP (Digital Power)",
+      "zone": "Dhaka",
+      "installed_mw": 102.0,
+      "derated_mw": 102.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Narshingdi 22 MW PP(Doreen)",
+      "zone": "Dhaka",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 33.0,
+      "forecast_evening_mw": 33.0,
+      "day_peak_mw": 16.0,
+      "evening_peak_mw": 14.5
+    },
+    {
+      "plant_name": "Summit Power ( Ashulia)",
+      "zone": "Dhaka",
+      "installed_mw": 45.0,
+      "derated_mw": 45.0,
+      "forecast_day_mw": 22.0,
+      "forecast_evening_mw": 22.0,
+      "day_peak_mw": 22.0,
+      "evening_peak_mw": 22.0
+    },
+    {
+      "plant_name": "Summit Power Madhabdi",
+      "zone": "Dhaka",
+      "installed_mw": 35.0,
+      "derated_mw": 35.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": null,
+      "evening_peak_mw": null
+    },
+    {
+      "plant_name": "Maona 33 MW PP(Summit)",
+      "zone": "Dhaka",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": null,
+      "evening_peak_mw": null
+    },
+    {
+      "plant_name": "Rupgonj 33 MW PP(Summit)",
+      "zone": "Dhaka",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 52.0,
+      "forecast_evening_mw": 52.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 43.0
+    },
+    {
+      "plant_name": "Gazipur 52 MW PP",
+      "zone": "Dhaka",
+      "installed_mw": 52.0,
+      "derated_mw": 52.0,
+      "forecast_day_mw": 105.0,
+      "forecast_evening_mw": 105.0,
+      "day_peak_mw": 25.0,
+      "evening_peak_mw": 50.0
+    },
+    {
+      "plant_name": "Gazipur 100 MW PP",
+      "zone": "Dhaka",
+      "installed_mw": 105.0,
+      "derated_mw": 105.0,
+      "forecast_day_mw": 149.0,
+      "forecast_evening_mw": 149.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 15.0
+    },
+    {
+      "plant_name": "Kodda 150 MW Power Plant",
+      "zone": "Dhaka",
+      "installed_mw": 149.0,
+      "derated_mw": 149.0,
+      "forecast_day_mw": 54.0,
+      "forecast_evening_mw": 54.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 17.0
+    },
+    {
+      "plant_name": "Kamalaghat 54 MW PP (Banco Energy)",
+      "zone": "Dhaka",
+      "installed_mw": 54.0,
+      "derated_mw": 54.0,
+      "forecast_day_mw": 300.0,
+      "forecast_evening_mw": 300.0,
+      "day_peak_mw": 45.0,
+      "evening_peak_mw": 15.0
+    },
+    {
+      "plant_name": "Kodda 300 MW PP Unit-2 (Summit)",
+      "zone": "Dhaka",
+      "installed_mw": 300.0,
+      "derated_mw": 300.0,
+      "forecast_day_mw": 149.0,
+      "forecast_evening_mw": 149.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 17.0
+    },
+    {
+      "plant_name": "Kodda 149 MW PP Unit-1(Summit)",
+      "zone": "Dhaka",
+      "installed_mw": 149.0,
+      "derated_mw": 149.0,
+      "forecast_day_mw": 55.0,
+      "forecast_evening_mw": 55.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 17.0
+    },
+    {
+      "plant_name": "Nababgonj 55 MW PP (Southern) Power",
+      "zone": "Dhaka",
+      "installed_mw": 55.0,
+      "derated_mw": 55.0,
+      "forecast_day_mw": 55.0,
+      "forecast_evening_mw": 55.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Manikgonj 55 MW PP (Northen)",
+      "zone": "Dhaka",
+      "installed_mw": 55.0,
+      "derated_mw": 55.0,
+      "forecast_day_mw": 104.0,
+      "forecast_evening_mw": 104.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Meghnaghat 104 MW PP (OPSL)",
+      "zone": "Dhaka",
+      "installed_mw": 104.0,
+      "derated_mw": 104.0,
+      "forecast_day_mw": 162.0,
+      "forecast_evening_mw": 162.0,
+      "day_peak_mw": 54.0,
+      "evening_peak_mw": 126.0
+    },
+    {
+      "plant_name": "Manikgonj 162MW PP (MPGL)",
+      "zone": "Dhaka",
+      "installed_mw": 162.0,
+      "derated_mw": 162.0,
+      "forecast_day_mw": 26.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 28.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Manikgonj 35 Mw Solar PP (Inspect)",
+      "zone": "Dhaka",
+      "installed_mw": 35.0,
+      "derated_mw": 35.0,
+      "forecast_day_mw": 55.0,
+      "forecast_evening_mw": 55.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 35.0
+    },
+    {
+      "plant_name": "Kanchan Purbachal Power Generation",
+      "zone": "Dhaka",
+      "installed_mw": 55.0,
+      "derated_mw": 55.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": null,
+      "evening_peak_mw": null
+    },
+    {
+      "plant_name": "Keranigonj 100 MW PP(Powerpac)",
+      "zone": "Dhaka",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 584.0,
+      "forecast_evening_mw": 584.0,
+      "day_peak_mw": 480.0,
+      "evening_peak_mw": 335.0
+    },
+    {
+      "plant_name": "Unique Meghnaghat 584MW CCPP",
+      "zone": "Dhaka",
+      "installed_mw": 584.0,
+      "derated_mw": 584.0,
+      "forecast_day_mw": 583.0,
+      "forecast_evening_mw": 583.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Meghnaghat 583 MW CCPP (Summit)",
+      "zone": "Dhaka",
+      "installed_mw": 583.0,
+      "derated_mw": 583.0,
+      "forecast_day_mw": 718.0,
+      "forecast_evening_mw": 718.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Meghnaghat (Jera) 718 MW CCPP",
+      "zone": "Dhaka",
+      "installed_mw": 718.0,
+      "derated_mw": 718.0,
+      "forecast_day_mw": 143.42,
+      "forecast_evening_mw": 143.42,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 34.0
+    },
+    {
+      "plant_name": "Sreepur150 MW",
+      "zone": "Dhaka",
+      "installed_mw": 160.0,
+      "derated_mw": 160.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": null,
+      "evening_peak_mw": null
+    },
+    {
+      "plant_name": "Karnaphuli Hydro PP Unit-1,2,3,4,5",
+      "zone": "Chittagong",
+      "installed_mw": 230.0,
+      "derated_mw": 230.0,
+      "forecast_day_mw": 46.0,
+      "forecast_evening_mw": 46.0,
+      "day_peak_mw": 46.0,
+      "evening_peak_mw": 46.0
+    },
+    {
+      "plant_name": "Chattogram Tpp",
+      "zone": "Chittagong",
+      "installed_mw": 420.0,
+      "derated_mw": 360.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Kaptai 7 MW Solar PP",
+      "zone": "Chittagong",
+      "installed_mw": 6.0,
+      "derated_mw": 6.0,
+      "forecast_day_mw": 3.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 3.15,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Raozan 25 MW PP",
+      "zone": "Chittagong",
+      "installed_mw": 25.0,
+      "derated_mw": 25.0,
+      "forecast_day_mw": 26.0,
+      "forecast_evening_mw": 26.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Teknaf 20 MW PP (Solartech)",
+      "zone": "Chittagong",
+      "installed_mw": 20.0,
+      "derated_mw": 20.0,
+      "forecast_day_mw": 17.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 18.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Patenga 50 MW PP(Baraka)",
+      "zone": "Chittagong",
+      "installed_mw": 50.0,
+      "derated_mw": 50.0,
+      "forecast_day_mw": 50.0,
+      "forecast_evening_mw": 50.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 10.0
+    },
+    {
+      "plant_name": "Shikalbaha 105 MW PP( Baraka Sikalbaha)",
+      "zone": "Chittagong",
+      "installed_mw": 105.0,
+      "derated_mw": 105.0,
+      "forecast_day_mw": 105.0,
+      "forecast_evening_mw": 105.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "b) Shikalbaha Peaking (GT)",
+      "zone": "Chittagong",
+      "installed_mw": 150.0,
+      "derated_mw": 150.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Shikalbaha 225 MW CCPP",
+      "zone": "Chittagong",
+      "installed_mw": 225.0,
+      "derated_mw": 225.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 151.0,
+      "evening_peak_mw": 154.0
+    },
+    {
+      "plant_name": "Anwara 300 MW PP (United)",
+      "zone": "Chittagong",
+      "installed_mw": 300.0,
+      "derated_mw": 300.0,
+      "forecast_day_mw": 300.0,
+      "forecast_evening_mw": 300.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Juldah 100 MW PP Unit-3(Acorn)",
+      "zone": "Chittagong",
+      "installed_mw": 100.0,
+      "derated_mw": 100.0,
+      "forecast_day_mw": 100.0,
+      "forecast_evening_mw": 100.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Dohazari Kalaish 100 MW PP",
+      "zone": "Chittagong",
+      "installed_mw": 102.0,
+      "derated_mw": 98.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 51.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Hathazari 100 MW Peaking pp",
+      "zone": "Chittagong",
+      "installed_mw": 98.0,
+      "derated_mw": 98.0,
+      "forecast_day_mw": 40.0,
+      "forecast_evening_mw": 54.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 30.0
+    },
+    {
+      "plant_name": "Malancha, Ctg.EPZ (United)",
+      "zone": "Chittagong",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 30.0,
+      "forecast_evening_mw": 30.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 2.0
+    },
+    {
+      "plant_name": "Chittagong 108 MW PP (ECPV)",
+      "zone": "Chittagong",
+      "installed_mw": 108.0,
+      "derated_mw": 108.0,
+      "forecast_day_mw": 95.1,
+      "forecast_evening_mw": 95.1,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 4.0
+    },
+    {
+      "plant_name": "Shikalbaha 54 MW Power Plant (Jodiac Power)",
+      "zone": "Chittagong",
+      "installed_mw": 54.0,
+      "derated_mw": 54.0,
+      "forecast_day_mw": 54.0,
+      "forecast_evening_mw": 54.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Karnaphuli Power Ltd.",
+      "zone": "Chittagong",
+      "installed_mw": 110.0,
+      "derated_mw": 110.0,
+      "forecast_day_mw": 110.0,
+      "forecast_evening_mw": 110.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 6.0
+    },
+    {
+      "plant_name": "Juldah Unit-2 (Acorn)",
+      "zone": "Chittagong",
+      "installed_mw": 100.0,
+      "derated_mw": 100.0,
+      "forecast_day_mw": 100.0,
+      "forecast_evening_mw": 100.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Chattogram 116MW PP (Anlima Energy Ltd.)",
+      "zone": "Chittagong",
+      "installed_mw": 116.0,
+      "derated_mw": 116.0,
+      "forecast_day_mw": 116.0,
+      "forecast_evening_mw": 116.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Mirsharai 150MW",
+      "zone": "Chittagong",
+      "installed_mw": 163.0,
+      "derated_mw": 163.0,
+      "forecast_day_mw": 163.0,
+      "forecast_evening_mw": 163.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 10.0
+    },
+    {
+      "plant_name": "Chattogram 2*612MW Coal Based PP (SS Power)",
+      "zone": "Chittagong",
+      "installed_mw": 1224.0,
+      "derated_mw": 1224.0,
+      "forecast_day_mw": 1224.0,
+      "forecast_evening_mw": 1224.0,
+      "day_peak_mw": 1000.0,
+      "evening_peak_mw": 1224.0
+    },
+    {
+      "plant_name": "Matarbari 2*600MW (CPGCL)",
+      "zone": "Chittagong",
+      "installed_mw": 1150.0,
+      "derated_mw": 1056.0,
+      "forecast_day_mw": 1150.0,
+      "forecast_evening_mw": 1150.0,
+      "day_peak_mw": 975.0,
+      "evening_peak_mw": 1095.0
+    },
+    {
+      "plant_name": "Cox's Bazar wind pp",
+      "zone": "Chittagong",
+      "installed_mw": 60.0,
+      "derated_mw": 60.0,
+      "forecast_day_mw": 2.0,
+      "forecast_evening_mw": 4.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 1.0
+    },
+    {
+      "plant_name": "ASHUGONJ 50 MW",
+      "zone": "Comilla",
+      "installed_mw": 53.0,
+      "derated_mw": 47.0,
+      "forecast_day_mw": 42.0,
+      "forecast_evening_mw": 42.0,
+      "day_peak_mw": 8.0,
+      "evening_peak_mw": 8.0
+    },
+    {
+      "plant_name": "Ashuganj CCPP-225MW",
+      "zone": "Comilla",
+      "installed_mw": 221.0,
+      "derated_mw": 221.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Asuganj 450 MW CCPP South",
+      "zone": "Comilla",
+      "installed_mw": 360.0,
+      "derated_mw": 319.0,
+      "forecast_day_mw": 342.01,
+      "forecast_evening_mw": 342.01,
+      "day_peak_mw": 342.0,
+      "evening_peak_mw": 342.0
+    },
+    {
+      "plant_name": "Asugonj 450 MW CCPP NORTH",
+      "zone": "Comilla",
+      "installed_mw": 360.0,
+      "derated_mw": 353.0,
+      "forecast_day_mw": 350.0,
+      "forecast_evening_mw": 350.0,
+      "day_peak_mw": 337.0,
+      "evening_peak_mw": 335.0
+    },
+    {
+      "plant_name": "Ashuganj 420 MW CCPP(East) GT",
+      "zone": "Comilla",
+      "installed_mw": 400.0,
+      "derated_mw": 393.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Asuganj 195 MW PP (APACL united)",
+      "zone": "Comilla",
+      "installed_mw": 195.0,
+      "derated_mw": 195.0,
+      "forecast_day_mw": 195.0,
+      "forecast_evening_mw": 195.0,
+      "day_peak_mw": 185.0,
+      "evening_peak_mw": 86.0
+    },
+    {
+      "plant_name": "Ashuganj 51 MW PP (Midland)",
+      "zone": "Comilla",
+      "installed_mw": 51.0,
+      "derated_mw": 51.0,
+      "forecast_day_mw": 51.0,
+      "forecast_evening_mw": 51.0,
+      "day_peak_mw": 51.0,
+      "evening_peak_mw": 51.0
+    },
+    {
+      "plant_name": "Ashuganj 150 MW PP midland",
+      "zone": "Comilla",
+      "installed_mw": 150.0,
+      "derated_mw": 150.0,
+      "forecast_day_mw": 150.0,
+      "forecast_evening_mw": 150.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 150.0
+    },
+    {
+      "plant_name": "Titas 50 MW PP (Dautkandi)",
+      "zone": "Comilla",
+      "installed_mw": 52.0,
+      "derated_mw": 52.0,
+      "forecast_day_mw": 30.0,
+      "forecast_evening_mw": 30.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 40.0
+    },
+    {
+      "plant_name": "Chandpur 150 MW CCPPP",
+      "zone": "Comilla",
+      "installed_mw": 163.0,
+      "derated_mw": 163.0,
+      "forecast_day_mw": 163.0,
+      "forecast_evening_mw": 163.0,
+      "day_peak_mw": 81.0,
+      "evening_peak_mw": 80.0
+    },
+    {
+      "plant_name": "Chandpur 200 MW Desh Energy",
+      "zone": "Comilla",
+      "installed_mw": 200.0,
+      "derated_mw": 200.0,
+      "forecast_day_mw": 200.0,
+      "forecast_evening_mw": 200.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 53.0
+    },
+    {
+      "plant_name": "Feni, 11 MW PP (Doreen)",
+      "zone": "Comilla",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Jangalia 52 MW PP (Lakdamavi)",
+      "zone": "Comilla",
+      "installed_mw": 52.0,
+      "derated_mw": 52.0,
+      "forecast_day_mw": 52.2,
+      "forecast_evening_mw": 52.2,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Comilla 25 MW PP Summit",
+      "zone": "Comilla",
+      "installed_mw": 25.0,
+      "derated_mw": 25.0,
+      "forecast_day_mw": 24.5,
+      "forecast_evening_mw": 24.5,
+      "day_peak_mw": 18.0,
+      "evening_peak_mw": 17.0
+    },
+    {
+      "plant_name": "Fani 114MW Power Plant(Lakdam)",
+      "zone": "Comilla",
+      "installed_mw": 114.0,
+      "derated_mw": 114.0,
+      "forecast_day_mw": 114.0,
+      "forecast_evening_mw": 114.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Chowmuhani 113MW",
+      "zone": "Comilla",
+      "installed_mw": 113.0,
+      "derated_mw": 113.0,
+      "forecast_day_mw": 113.0,
+      "forecast_evening_mw": 113.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 9.0
+    },
+    {
+      "plant_name": "Chandpur 115MW PP (Dorren)",
+      "zone": "Comilla",
+      "installed_mw": 115.0,
+      "derated_mw": 115.0,
+      "forecast_day_mw": 115.0,
+      "forecast_evening_mw": 115.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 97.0
+    },
+    {
+      "plant_name": "Ashuganj 55 MW (Precision)",
+      "zone": "Comilla",
+      "installed_mw": 55.0,
+      "derated_mw": 53.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Sonagazi 75MW Solar Power Plant",
+      "zone": "Comilla",
+      "installed_mw": 75.0,
+      "derated_mw": 75.0,
+      "forecast_day_mw": 55.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 45.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Import India(Tripura)",
+      "zone": "Comilla",
+      "installed_mw": 160.0,
+      "derated_mw": 160.0,
+      "forecast_day_mw": 84.0,
+      "forecast_evening_mw": 84.0,
+      "day_peak_mw": 108.0,
+      "evening_peak_mw": 100.0,
+      "import": true
+    },
+    {
+      "plant_name": "RPCL, 210 MW CCPP, Mymensingh",
+      "zone": "Mymensingh",
+      "installed_mw": 210.0,
+      "derated_mw": 210.0,
+      "forecast_day_mw": 210.0,
+      "forecast_evening_mw": 210.0,
+      "day_peak_mw": 5.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Jamalpur 115 MW PP (United)",
+      "zone": "Mymensingh",
+      "installed_mw": 115.0,
+      "derated_mw": 115.0,
+      "forecast_day_mw": 115.0,
+      "forecast_evening_mw": 115.0,
+      "day_peak_mw": 65.0,
+      "evening_peak_mw": 89.0
+    },
+    {
+      "plant_name": "Mymenshingh 200 mwpp (United)",
+      "zone": "Mymensingh",
+      "installed_mw": 200.0,
+      "derated_mw": 200.0,
+      "forecast_day_mw": 200.0,
+      "forecast_evening_mw": 200.0,
+      "day_peak_mw": 35.0,
+      "evening_peak_mw": 55.0
+    },
+    {
+      "plant_name": "Muktagacha Solartech Energy Ltd",
+      "zone": "Mymensingh",
+      "installed_mw": 20.0,
+      "derated_mw": 20.0,
+      "forecast_day_mw": 20.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 19.02,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Sarishabari 3 MW Solar Plant",
+      "zone": "Mymensingh",
+      "installed_mw": 3.0,
+      "derated_mw": 3.0,
+      "forecast_day_mw": 2.1,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 1.9,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Sutiakhali 50 MW Solar PP",
+      "zone": "Mymensingh",
+      "installed_mw": 50.0,
+      "derated_mw": 50.0,
+      "forecast_day_mw": 45.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 47.56,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Bhairob 54MW PP",
+      "zone": "Mymensingh",
+      "installed_mw": 54.0,
+      "derated_mw": 54.0,
+      "forecast_day_mw": 54.5,
+      "forecast_evening_mw": 54.5,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Tangail 22 MW PP )Palli Power Gen)",
+      "zone": "Mymensingh",
+      "installed_mw": 22.0,
+      "derated_mw": 22.0,
+      "forecast_day_mw": 22.0,
+      "forecast_evening_mw": 22.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 24.0
+    },
+    {
+      "plant_name": "Fenchuganj CCPP-1 (Gas)",
+      "zone": "Sylhet",
+      "installed_mw": 97.0,
+      "derated_mw": 70.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Fenchuganj CCPP-2(New)",
+      "zone": "Sylhet",
+      "installed_mw": 104.0,
+      "derated_mw": 90.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Kushiara 163 MW CCPP (KP)",
+      "zone": "Sylhet",
+      "installed_mw": 163.0,
+      "derated_mw": 163.0,
+      "forecast_day_mw": 163.0,
+      "forecast_evening_mw": 163.0,
+      "day_peak_mw": 162.0,
+      "evening_peak_mw": 157.0
+    },
+    {
+      "plant_name": "Shajibazar GT Unit-8, 9",
+      "zone": "Sylhet",
+      "installed_mw": 70.0,
+      "derated_mw": 66.0,
+      "forecast_day_mw": 30.0,
+      "forecast_evening_mw": 30.0,
+      "day_peak_mw": 30.0,
+      "evening_peak_mw": 30.0
+    },
+    {
+      "plant_name": "Shahjibazar 330 MW",
+      "zone": "Sylhet",
+      "installed_mw": 330.0,
+      "derated_mw": 330.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Sylhet 225MW CCPP",
+      "zone": "Sylhet",
+      "installed_mw": 231.0,
+      "derated_mw": 231.0,
+      "forecast_day_mw": 160.0,
+      "forecast_evening_mw": 160.0,
+      "day_peak_mw": 160.0,
+      "evening_peak_mw": 156.0
+    },
+    {
+      "plant_name": "Sylhet 20MW GT",
+      "zone": "Sylhet",
+      "installed_mw": 20.0,
+      "derated_mw": 20.0,
+      "forecast_day_mw": 20.0,
+      "forecast_evening_mw": 20.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Shahjahanulla 25mw",
+      "zone": "Sylhet",
+      "installed_mw": 25.0,
+      "derated_mw": 25.0,
+      "forecast_day_mw": 16.0,
+      "forecast_evening_mw": 16.0,
+      "day_peak_mw": 15.0,
+      "evening_peak_mw": 16.0
+    },
+    {
+      "plant_name": "Bibiana 341 MW CCPP(Summit)",
+      "zone": "Sylhet",
+      "installed_mw": 341.0,
+      "derated_mw": 341.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Bibiana-3 CCPP 400 MW",
+      "zone": "Sylhet",
+      "installed_mw": 400.0,
+      "derated_mw": 400.0,
+      "forecast_day_mw": 400.0,
+      "forecast_evening_mw": 400.0,
+      "day_peak_mw": 392.0,
+      "evening_peak_mw": 358.0
+    },
+    {
+      "plant_name": "Bibiyana South 383MW CCPP",
+      "zone": "Sylhet",
+      "installed_mw": 383.0,
+      "derated_mw": 383.0,
+      "forecast_day_mw": 383.0,
+      "forecast_evening_mw": 383.0,
+      "day_peak_mw": 400.0,
+      "evening_peak_mw": 350.0
+    },
+    {
+      "plant_name": "Shahjibazar 100 MW GTPP",
+      "zone": "Sylhet",
+      "installed_mw": 100.0,
+      "derated_mw": 100.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Shahjibazar 86 MW(Shahjibazar )",
+      "zone": "Sylhet",
+      "installed_mw": 86.0,
+      "derated_mw": 86.0,
+      "forecast_day_mw": 83.0,
+      "forecast_evening_mw": 83.0,
+      "day_peak_mw": 11.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Moulvibazar 10 MW Solar Power Plant",
+      "zone": "Sylhet",
+      "installed_mw": 10.0,
+      "derated_mw": 10.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 10.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Bheramara GTPP (Unit-3)",
+      "zone": "Khulna",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Bherama 410 MW CCPP",
+      "zone": "Khulna",
+      "installed_mw": 410.0,
+      "derated_mw": 410.0,
+      "forecast_day_mw": 410.0,
+      "forecast_evening_mw": 410.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Faridpur 50 MW Peaking PP",
+      "zone": "Khulna",
+      "installed_mw": 54.0,
+      "derated_mw": 54.0,
+      "forecast_day_mw": 30.0,
+      "forecast_evening_mw": 30.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Gopalganj 100 MW Peaking PP",
+      "zone": "Khulna",
+      "installed_mw": 109.0,
+      "derated_mw": 109.0,
+      "forecast_day_mw": 50.0,
+      "forecast_evening_mw": 50.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Khulna 225 MW CCPP",
+      "zone": "Khulna",
+      "installed_mw": 230.0,
+      "derated_mw": 230.0,
+      "forecast_day_mw": 230.0,
+      "forecast_evening_mw": 230.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Rupsha 105 MWPP (Orion rupsha)",
+      "zone": "Khulna",
+      "installed_mw": 105.0,
+      "derated_mw": 105.0,
+      "forecast_day_mw": 105.0,
+      "forecast_evening_mw": 105.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Modhumati 100mw Power Plant",
+      "zone": "Khulna",
+      "installed_mw": 105.0,
+      "derated_mw": 105.0,
+      "forecast_day_mw": 105.0,
+      "forecast_evening_mw": 105.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Mongla Orion 100 MW Solar PP",
+      "zone": "Khulna",
+      "installed_mw": 100.0,
+      "derated_mw": 100.0,
+      "forecast_day_mw": 76.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 74.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Maitree Super Thermal 1320 MW PP (Unit-1)",
+      "zone": "Khulna",
+      "installed_mw": 1234.0,
+      "derated_mw": 1148.0,
+      "forecast_day_mw": 1234.2,
+      "forecast_evening_mw": 1234.2,
+      "day_peak_mw": 876.0,
+      "evening_peak_mw": 1225.0
+    },
+    {
+      "plant_name": "Khulna 330 MW CCPP",
+      "zone": "Khulna",
+      "installed_mw": 336.0,
+      "derated_mw": 336.0,
+      "forecast_day_mw": 330.0,
+      "forecast_evening_mw": 330.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Rupsha 800 MW CCPP",
+      "zone": "Khulna",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 197.0,
+      "evening_peak_mw": 241.0
+    },
+    {
+      "plant_name": "Bheramara HVDC Interconnector",
+      "zone": "Khulna",
+      "installed_mw": 1000.0,
+      "derated_mw": 1000.0,
+      "forecast_day_mw": 1000.0,
+      "forecast_evening_mw": 1000.0,
+      "day_peak_mw": 866.0,
+      "evening_peak_mw": 866.0,
+      "import": true
+    },
+    {
+      "plant_name": "Nepal",
+      "zone": "Khulna",
+      "installed_mw": 40.0,
+      "derated_mw": 40.0,
+      "forecast_day_mw": 40.0,
+      "forecast_evening_mw": 40.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0,
+      "import": true
+    },
+    {
+      "plant_name": "Barisal 110MWPP (Summit)",
+      "zone": "Barisal",
+      "installed_mw": 110.0,
+      "derated_mw": 110.0,
+      "forecast_day_mw": 110.0,
+      "forecast_evening_mw": 110.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Bhola 33MW PP Venture",
+      "zone": "Barisal",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Bhola 225 MW CCPP",
+      "zone": "Barisal",
+      "installed_mw": 194.0,
+      "derated_mw": 194.0,
+      "forecast_day_mw": 140.0,
+      "forecast_evening_mw": 140.0,
+      "day_peak_mw": 130.0,
+      "evening_peak_mw": 130.0
+    },
+    {
+      "plant_name": "PAYRA 1320 MW TPP",
+      "zone": "Barisal",
+      "installed_mw": 1244.0,
+      "derated_mw": 1086.0,
+      "forecast_day_mw": 1163.05,
+      "forecast_evening_mw": 1163.05,
+      "day_peak_mw": 790.0,
+      "evening_peak_mw": 1120.0
+    },
+    {
+      "plant_name": "Potuakhali 150MW PP (UPPL)",
+      "zone": "Barisal",
+      "installed_mw": 150.0,
+      "derated_mw": 150.0,
+      "forecast_day_mw": 150.0,
+      "forecast_evening_mw": 150.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Barishal Electric 307 MW",
+      "zone": "Barisal",
+      "installed_mw": 307.0,
+      "derated_mw": 307.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Barisal 1 MW Solar PP",
+      "zone": "Barisal",
+      "installed_mw": 1.0,
+      "derated_mw": 1.0,
+      "forecast_day_mw": 1.0,
+      "forecast_evening_mw": 1.0,
+      "day_peak_mw": 0.3,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Bhola 220 MW CCPP (Nutan Biddut BD Ltd)",
+      "zone": "Barisal",
+      "installed_mw": 220.0,
+      "derated_mw": 220.0,
+      "forecast_day_mw": 220.0,
+      "forecast_evening_mw": 220.0,
+      "day_peak_mw": 220.0,
+      "evening_peak_mw": 223.0
+    },
+    {
+      "plant_name": "Patuakhali 1320 MW (RNPL)",
+      "zone": "Barisal",
+      "installed_mw": 1244.0,
+      "derated_mw": 1244.0,
+      "forecast_day_mw": 1170.6,
+      "forecast_evening_mw": 1170.6,
+      "day_peak_mw": 912.0,
+      "evening_peak_mw": 1160.0
+    },
+    {
+      "plant_name": "a)Baghabari 71 MWGTPP",
+      "zone": "Rajshahi",
+      "installed_mw": 71.0,
+      "derated_mw": 71.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "a)Baghabari 100 MWGTPP",
+      "zone": "Rajshahi",
+      "installed_mw": 100.0,
+      "derated_mw": 100.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Baghabari 50 MWPP Peaking",
+      "zone": "Rajshahi",
+      "installed_mw": 52.0,
+      "derated_mw": 52.0,
+      "forecast_day_mw": 47.0,
+      "forecast_evening_mw": 47.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Bera 70 MW Peaking",
+      "zone": "Rajshahi",
+      "installed_mw": 71.0,
+      "derated_mw": 71.0,
+      "forecast_day_mw": 32.0,
+      "forecast_evening_mw": 32.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Chapainawabgonj 100 MW Peaking PP",
+      "zone": "Rajshahi",
+      "installed_mw": 104.0,
+      "derated_mw": 104.0,
+      "forecast_day_mw": 100.0,
+      "forecast_evening_mw": 100.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 52.0
+    },
+    {
+      "plant_name": "Katakhali 50 MW (Peaking)PP",
+      "zone": "Rajshahi",
+      "installed_mw": 50.0,
+      "derated_mw": 50.0,
+      "forecast_day_mw": 40.0,
+      "forecast_evening_mw": 40.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 39.0
+    },
+    {
+      "plant_name": "Santahar 50 MW PP Peaking",
+      "zone": "Rajshahi",
+      "installed_mw": 50.0,
+      "derated_mw": 50.0,
+      "forecast_day_mw": 34.0,
+      "forecast_evening_mw": 34.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 10.0
+    },
+    {
+      "plant_name": "Sirajganj 225 MW CCPP Unit-1",
+      "zone": "Rajshahi",
+      "installed_mw": 210.0,
+      "derated_mw": 214.0,
+      "forecast_day_mw": 214.0,
+      "forecast_evening_mw": 214.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Sirajganj , 225MW PP Unit-2",
+      "zone": "Rajshahi",
+      "installed_mw": 220.0,
+      "derated_mw": 220.0,
+      "forecast_day_mw": 220.0,
+      "forecast_evening_mw": 220.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Sirajganj , 225MW PP Unit-3",
+      "zone": "Rajshahi",
+      "installed_mw": 220.0,
+      "derated_mw": 220.0,
+      "forecast_day_mw": 220.0,
+      "forecast_evening_mw": 220.0,
+      "day_peak_mw": 204.0,
+      "evening_peak_mw": 197.0
+    },
+    {
+      "plant_name": "Sirajgonj-400 MW CCPP Unit4",
+      "zone": "Rajshahi",
+      "installed_mw": 414.0,
+      "derated_mw": 414.0,
+      "forecast_day_mw": 413.79,
+      "forecast_evening_mw": 413.79,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Ullapara 11 MW PP (Summit)",
+      "zone": "Rajshahi",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": null,
+      "evening_peak_mw": null
+    },
+    {
+      "plant_name": "Natore 52 MW PP (Rajlanka)",
+      "zone": "Rajshahi",
+      "installed_mw": 52.0,
+      "derated_mw": 52.0,
+      "forecast_day_mw": 52.2,
+      "forecast_evening_mw": 52.2,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Bagura 113 MW PP (Confidence) Unit-1",
+      "zone": "Rajshahi",
+      "installed_mw": 113.0,
+      "derated_mw": 113.0,
+      "forecast_day_mw": 113.0,
+      "forecast_evening_mw": 113.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 113.0
+    },
+    {
+      "plant_name": "Bogra 113MW PP(Confedence)-2",
+      "zone": "Rajshahi",
+      "installed_mw": 113.0,
+      "derated_mw": 113.0,
+      "forecast_day_mw": 113.0,
+      "forecast_evening_mw": 113.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 70.0
+    },
+    {
+      "plant_name": "Amnura 50 MW PP (Sinha)",
+      "zone": "Rajshahi",
+      "installed_mw": 0.0,
+      "derated_mw": 0.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": null,
+      "evening_peak_mw": null
+    },
+    {
+      "plant_name": "Sirajgonj 6.55 MW Solar Power Plant",
+      "zone": "Rajshahi",
+      "installed_mw": 6.0,
+      "derated_mw": 6.0,
+      "forecast_day_mw": 6.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 4.95,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Sirajganj 68 MW Solar Park",
+      "zone": "Rajshahi",
+      "installed_mw": 68.0,
+      "derated_mw": 68.0,
+      "forecast_day_mw": 55.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 58.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Pabna Solar IPP 100MW",
+      "zone": "Rajshahi",
+      "installed_mw": 100.0,
+      "derated_mw": 100.0,
+      "forecast_day_mw": 100.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 95.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Sirajgonj 2 MW Wind Power Plant",
+      "zone": "Rajshahi",
+      "installed_mw": 2.0,
+      "derated_mw": 2.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Pabna 64 MW Solar Plant",
+      "zone": "Rajshahi",
+      "installed_mw": 65.0,
+      "derated_mw": 65.0,
+      "forecast_day_mw": 54.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 52.18,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Rooppur Nuclear Power Plan",
+      "zone": "Rajshahi",
+      "installed_mw": 1200.0,
+      "derated_mw": 1200.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Adani Power Jharkhanda Ltd",
+      "zone": "Rajshahi",
+      "installed_mw": 1496.0,
+      "derated_mw": 1436.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0,
+      "import": true
+    },
+    {
+      "plant_name": "Barupukuria TPP Unit-1 & 2",
+      "zone": "Rangpur",
+      "installed_mw": 250.0,
+      "derated_mw": 170.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Barapukuria 275 MW TPP Unit-3",
+      "zone": "Rangpur",
+      "installed_mw": 274.0,
+      "derated_mw": 274.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Rangpur 20 MW GTPP",
+      "zone": "Rangpur",
+      "installed_mw": 20.0,
+      "derated_mw": 20.0,
+      "forecast_day_mw": 20.0,
+      "forecast_evening_mw": 20.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Rangpur 113 MW PP(Confidence)Rangpur",
+      "zone": "Rangpur",
+      "installed_mw": 113.0,
+      "derated_mw": 113.0,
+      "forecast_day_mw": 113.0,
+      "forecast_evening_mw": 113.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 109.0
+    },
+    {
+      "plant_name": "Saidpur 20 MW GTPP",
+      "zone": "Rangpur",
+      "installed_mw": 20.0,
+      "derated_mw": 20.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Majhipara Tetulia 8 Mw Solar pp (Sympa))",
+      "zone": "Rangpur",
+      "installed_mw": 8.0,
+      "derated_mw": 8.0,
+      "forecast_day_mw": 4.8,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 5.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Thakurgaon 115 MW PP (Energypac)",
+      "zone": "Rangpur",
+      "installed_mw": 115.0,
+      "derated_mw": 115.0,
+      "forecast_day_mw": 115.0,
+      "forecast_evening_mw": 115.0,
+      "day_peak_mw": 50.0,
+      "evening_peak_mw": 50.0
+    },
+    {
+      "plant_name": "Lalmonirhat 30 MW Solar (Intraco)",
+      "zone": "Rangpur",
+      "installed_mw": 30.0,
+      "derated_mw": 30.0,
+      "forecast_day_mw": 30.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 29.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Teesta Solar Limited",
+      "zone": "Rangpur",
+      "installed_mw": 200.0,
+      "derated_mw": 200.0,
+      "forecast_day_mw": 150.54,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 161.0,
+      "evening_peak_mw": 0.0
+    },
+    {
+      "plant_name": "Saidpur 150 MW Simple Cycle Power Plant",
+      "zone": "Rangpur",
+      "installed_mw": 162.0,
+      "derated_mw": 162.0,
+      "forecast_day_mw": 0.0,
+      "forecast_evening_mw": 0.0,
+      "day_peak_mw": 0.0,
+      "evening_peak_mw": 0.0
+    }
+  ],
+  "under_maintenance": [
+    "Ghorashal 78.5 MW PP (MAX)",
+    "Horippur 360 MW CCPP (HPL)",
+    "Pagla (DPA)",
+    "Keranigonj 300 MW PP (ARP)",
+    "Bramhangoan 100MW PP (Aggreko)",
+    "Aurahati 100 mw PP (Agreeko)",
+    "Bosila 108 Mw PP(CLC)",
+    "Meghnaghat 100 MW (IEL)",
+    "Katpotty 52 MW PP (Sinha)",
+    "Siddhirganj 100 PP (Dutch Bangla)",
+    "Meghnaghat (reliance) 718MW CCPP",
+    "Chattogram Tpp:Unit-2",
+    "Barabkunda 22 MW PP (Regent)",
+    "Juldah 100 MW Unit-1 (Acorn)",
+    "Ashuganj (Aggreko)",
+    "Ashuganj TPP Unit-3",
+    "Ashugonj TPP Unit-4",
+    "Ashugonj TPP Unit-5",
+    "B.Baria 68 MW",
+    "Feni 22 MW (Doreen)",
+    "Jangalia 33 MW PP (Summit)",
+    "Tangail 22 MW pp (Doreen)",
+    "Jamalpur 95 MW PP(Powerpac)",
+    "Fenchuganj 51 MW (Barakatullah)",
+    "Fenchugonj 51 MW PP (Barkatullah)",
+    "Hobiganj 11 MW (Confidence-E)",
+    "Sylhet 10 MW (Desh)",
+    "Sylhet 50 MW EPL",
+    "Fenchuganj 44 MW (Energyprima)",
+    "Noapara 40 MWPP (KhanjahanAli)",
+    "Khulna 115 PP MW (KPCL-2)",
+    "Baghabari 200 MWPP Peaking (Paramount)",
+    "Bogra 22 MW PP GBB",
+    "Bogra 20 MW PP (Energyprima)",
+    "Barapukuria TPP Unit-2"
+  ],
+  "parts": {
+    "generation": {
+      "updated_at": "2026-12-22T16:00:00Z",
+      "stale": true,
+      "error": "misc.bpdb.gov.bd timed out"
+    }
+  }
+}
