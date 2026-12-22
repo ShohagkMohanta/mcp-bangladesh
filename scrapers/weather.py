@@ -1,10 +1,12 @@
-import json
-import os
+import io
+import re
 import sys
-from datetime import datetime, timezone
-import requests
+from datetime import datetime, timedelta
+import pdfplumber
+from catalog import DIVISIONS_AND_DISTRICTS
+from common import DHAKA_TZ, Dataset, ScrapeError, get, iso_date, number
 
-sys.stdout.reconfigure(line_buffering=True)
+BMD_URL = "https://www.bamis.gov.bd/res/public/weather_table/pdf/{}.pdf"
 
 LOCATIONS = [
     {"district": "Dhaka", "division": "Dhaka", "lat": 23.8103, "lon": 90.4125},
@@ -24,8 +26,18 @@ LOCATIONS = [
     {"district": "Cox's Bazar", "division": "Chattogram", "lat": 21.4272, "lon": 92.0058}
 ]
 
+BMD_STATION_DISTRICTS = {
+    "Gopalgonj": "Gopalganj", "Nikli": "Kishoreganj", "Aricha": "Manikganj", "Ishurdi": "Pabna",
+    "Badalgachhi": "Naogaon", "Tarash": "Sirajganj", "Baghabari": "Sirajganj", "Sayedpur": "Nilphamari",
+    "Dimla": "Nilphamari", "Tetulia": "Panchagarh", "Rajarhat": "Kurigram", "Srimangal": "Moulvibazar",
+    "M.Court": "Noakhali", "Hatiya": "Noakhali", "Sandwip": "Chattogram", "Sitakunda": "Chattogram",
+    "Ambagan": "Chattogram", "Kutubdia": "Cox's Bazar", "Teknaf": "Cox's Bazar", "Ramgati": "Lakshmipur",
+    "Mongla": "Bagerhat", "Kumarkhali": "Kushtia", "Koyra": "Khulna", "Khepupara": "Patuakhali"
+}
+
+DIVISION_OF = {d: division for division, districts in DIVISIONS_AND_DISTRICTS.items() for d in districts}
+
 def fetch_weather():
-    results = []
     lats = ",".join(str(loc["lat"]) for loc in LOCATIONS)
     lons = ",".join(str(loc["lon"]) for loc in LOCATIONS)
 
@@ -37,56 +49,69 @@ def fetch_weather():
         f"&timezone=Asia%2FDhaka&forecast_days=1"
     )
 
-    try:
-        r = requests.get(url, timeout=15)
-        r.raise_for_status()
-        payload = r.json()
+    payload = get(url).json()
+    if len(payload) != len(LOCATIONS):
+        raise ScrapeError(f"open-meteo returned {len(payload)} of {len(LOCATIONS)} districts")
 
-        for idx, loc in enumerate(LOCATIONS):
-            item = payload[idx] if isinstance(payload, list) else payload
-            curr = item.get("current", {})
-            daily = item.get("daily", {})
+    results = []
+    for loc, item in zip(LOCATIONS, payload):
+        curr = item["current"]
+        daily = item["daily"]
+        results.append({
+            "district": loc["district"],
+            "division": loc["division"],
+            "temp_c": curr["temperature_2m"],
+            "humidity_pct": curr["relative_humidity_2m"],
+            "current_rain_mm": curr["rain"],
+            "wind_kmh": curr["wind_speed_10m"],
+            "today_max_c": daily["temperature_2m_max"][0],
+            "today_min_c": daily["temperature_2m_min"][0],
+            "today_rain_sum_mm": daily["precipitation_sum"][0]
+        })
+    return {"observed_at": payload[0]["current"]["time"] + "+06:00", "districts": results}
 
-            results.append({
-                "district": loc["district"],
-                "division": loc["division"],
-                "temp_c": curr.get("temperature_2m"),
-                "humidity_pct": curr.get("relative_humidity_2m"),
-                "current_rain_mm": curr.get("rain"),
-                "wind_kmh": curr.get("wind_speed_10m"),
-                "today_max_c": (daily.get("temperature_2m_max") or [None])[0],
-                "today_min_c": (daily.get("temperature_2m_min") or [None])[0],
-                "today_rain_sum_mm": (daily.get("precipitation_sum") or [None])[0]
+def parse_bmd(pdf_bytes):
+    with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
+        day = re.search(r"Date: ?(\S+)", pdf.pages[0].extract_text())
+        row = pdf.pages[1].extract_tables()[0][1]
+
+    stations = []
+    for block in (row[1:5], row[6:10]):
+        cols = [cell.split("\n") for cell in block]
+        if len({len(c) for c in cols}) != 1:
+            raise ScrapeError("bmd table columns do not line up")
+        for name, rain, high, low in zip(*cols):
+            name = name.strip().replace("’", "'")
+            district = BMD_STATION_DISTRICTS.get(name, name)
+            stations.append({
+                "station": name,
+                "district": district,
+                "division": DIVISION_OF.get(district),
+                "rain_24h_mm": 0 if rain.strip().lower() == "trace" else number(rain),
+                "max_c_yesterday": number(high),
+                "min_c_today": number(low)
             })
-    except Exception as e:
-        print(f"weather fetch error -> {e}")
+    if len(stations) < 30:
+        raise ScrapeError(f"only {len(stations)} bmd stations found")
+    return {"bmd_report_date": iso_date(day[1]) if day else None, "bmd_stations": stations}
 
-    return results
+def fetch_bmd():
+    today = datetime.now(DHAKA_TZ).date()
+    for day in (today, today - timedelta(days=1)):
+        pdf_bytes = get(BMD_URL.format(day)).content
+        if pdf_bytes.startswith(b"%PDF"):
+            return parse_bmd(pdf_bytes)
+    raise ScrapeError("no bmd station table for today or yesterday")
 
 def main():
-    os.makedirs("data", exist_ok=True)
-    out_path = "data/weather_live.json"
-
-    existing = {}
-    if os.path.exists(out_path):
-        try:
-            with open(out_path, "r", encoding="utf-8") as f:
-                existing = json.load(f)
-        except Exception:
-            existing = {}
-
-    records = fetch_weather() or existing.get("districts", [])
-
-    out = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
-        "total_districts": len(records),
-        "districts": records
-    }
-
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-
-    print(f"saved weather for {len(records)} districts")
+    ds = Dataset(
+        "weather_live.json",
+        source="Open-Meteo (districts), Bangladesh Meteorological Department (bmd_stations)",
+        note="BMD rain is for the 24 hours up to 6 AM on bmd_report_date."
+    )
+    weather = ds.part("open_meteo", fetch_weather, lambda old: {k: old.get(k) for k in ("observed_at", "districts")})
+    bmd = ds.part("bmd", fetch_bmd, lambda old: {k: old.get(k) for k in ("bmd_report_date", "bmd_stations")})
+    return ds.save(total_districts=len(weather["districts"] or []), **weather, **bmd)
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
