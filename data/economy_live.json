@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-22T18:27:43Z",
-  "checked_at": "2026-12-22T18:56:29Z",
+  "updated_at": "2026-12-22T18:56:29Z",
+  "checked_at": "2026-12-22T19:40:01Z",
   "stale": true,
-  "error": "usd_bdt_reference_rates: www.bb.org.bd timed out; cpi_inflation: www.bb.org.bd timed out",
+  "error": "tcb_daily_price_reports: tcb.gov.bd timed out",
   "sources": [
     "Bangladesh Bank (bb.org.bd)",
     "Trading Corporation of Bangladesh (tcb.gov.bd)"
@@ -80,19 +80,19 @@
   ],
   "parts": {
     "usd_bdt_reference_rates": {
-      "updated_at": "2026-12-22T18:27:43Z",
-      "stale": true,
-      "error": "www.bb.org.bd timed out"
+      "updated_at": "2026-12-22T19:39:25Z",
+      "stale": false,
+      "error": null
     },
     "cpi_inflation": {
-      "updated_at": "2026-12-22T18:27:43Z",
-      "stale": true,
-      "error": "www.bb.org.bd timed out"
+      "updated_at": "2026-12-22T19:39:26Z",
+      "stale": false,
+      "error": null
     },
     "tcb_daily_price_reports": {
       "updated_at": "2026-12-22T18:56:29Z",
-      "stale": false,
-      "error": null
+      "stale": true,
+      "error": "tcb.gov.bd timed out"
     }
   }
 }
