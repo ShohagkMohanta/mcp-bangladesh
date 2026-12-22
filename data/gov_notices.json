@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-22 06:15:42 UTC",
+  "updated_at": "2026-12-22 15:42:57 UTC",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "সরকারি কলেজসমূহের আরবি/ ইসলাম শিক্ষা বিষয়ের পদ সৃজনের লক্ষ্যে তথ্য প্রেরণ সংক্রান্ত",
+      "published_date": "22-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/3e1d8a45-2d4c-4039-a5d1-1196a21afaba.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -53,13 +60,6 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/50081ece-47d3-489f-a447-aac02bcd5a5c.pdf"
     },
     {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "সারাদেশে সকল মাধ্যমিক বিদ্যালয়ে বার্ষিক পরীক্ষার ফলাফল প্রকাশ ও ২০২৭ শিক্ষাবর্ষের বিনামুল্যে পাঠপুস্তক বিতরণ অনুষ্ঠান উদযাপন প্রসঙ্গে।",
-      "published_date": "09-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/52027eb9-4312-4e05-994c-ec552f0a7d31.pdf"
-    },
-    {
       "agency_code": "SHED",
       "agency_name": "Ministry of Education (SHED)",
       "title": "Md. Shoriful Islam (13459), Passport No. [removed], Associate Professor (English), Rajshahi Government City College, Rajshahi has been granted Ex-Bangladesh leave",
@@ -79,13 +79,6 @@
       "title": "Nazmoon Ara (6993), Passport No: [removed], Professor (Chemistry), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Tongi Government College, Gazipur has been granted Ex-Bangladesh leave",
       "published_date": "21-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/86c2f4f0-f0ed-43f8-a486-09551275efb0.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "সরকারি/বেসরকারি নিম্নমাধ্যমিক, মাধ্যমিক, উচ্চ মাধ্যমিক এবং স্নাতক/স্নাতকোত্তর পর্যায়ের শিক্ষা প্রতিষ্ঠানসমূহের ২০২৭ শিক্ষাবর্ষের ছুটির তালিকা",
-      "published_date": "21-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/30910fb7-b2a6-4831-a8ae-45c3a2083fff.pdf"
     },
     {
       "agency_code": "SHED",
@@ -116,6 +109,27 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/7fb2a679-6eea-41cb-bd44-9266037a589f.pdf"
     },
     {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "Nadia Shams (17623), Passport No: [removed], Associate Professor Economics), Naogaon Government College, Naogaon has been granted Ex-Bangladesh leave",
+      "published_date": "16-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f4680256-7c4d-47ab-bf7e-9008478695e1.pdf"
+    },
+    {
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
+      "title": "এনটিআর নীতিমালা -২০২৬ (খসড়া)।",
+      "published_date": "22-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/d9a2b211-7a71-4751-b6b7-8e7bba9fc8e9.pdf"
+    },
+    {
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
+      "title": "জনাব মোঃ আব্দুর রাজ্জাক জাতীয় বেতনস্কেল, ২০২৬ এর ৯ম গ্রেডে (৯ম গ্রেড, ৪৪০০০-১০৫৯০০) উচ্চতর গ্রেড প্রদান সংক্রান্ত প্রজ্ঞাপন।",
+      "published_date": "22-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/8bdb201a-2ae7-48c6-8ff4-a65f372ecc62.pdf"
+    },
+    {
       "agency_code": "MOF",
       "agency_name": "Ministry of Finance",
       "title": "২০২৬-২৭ অর্থবছরে সমন্বিত রেট শিডিউল ২০২৬ জারিকরণ সংক্রান্ত।",
@@ -139,13 +153,6 @@
     {
       "agency_code": "MOF",
       "agency_name": "Ministry of Finance",
-      "title": "জনাব মোঃ আব্দুর রাজ্জাক জাতীয় বেতনস্কেল, ২০২৬ এর ৯ম গ্রেডে (৯ম গ্রেড, ৪৪০০০-১০৫৯০০) উচ্চতর গ্রেড প্রদান সংক্রান্ত প্রজ্ঞাপন।",
-      "published_date": "20-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/b8c98a2e-4a9c-4059-b70f-70603a0e4f52.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
       "title": "Emergency Return Passage সুবিধা সংক্রান্ত।",
       "published_date": "15-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/e6b725ec-3048-42f6-b07d-d3cb7253fae2.pdf"
@@ -165,11 +172,11 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/eacf2fc2-25c9-4e29-b3b2-83055096c105.pdf"
     },
     {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "হিসাব মহানিয়ন্ত্রক এর কার্যালয়ের রাজস্বখাতভুক্ত ৪ জন কর্মকর্তাকে প্রোগ্রামার (গ্রেড-৬) পদে নিয়োগ প্রদান।",
-      "published_date": "14-12-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/1418f7bc-c96d-4e49-aba7-747b3353f2ea.pdf"
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "স্বরাষ্ট্র মন্ত্রণালয়ের অধীন ন্যাশনাল টেলিকমিউনিকেশন মনিটরিং সেন্টার এর জুনিয়র ইঞ্জিনিয়ার ট্রান্সমিশন (গ্রেড-৯) পদের লিখিত পরীক্ষায় উত্তীর্ণ প্রার্থীদের ফলাফল প্রকাশ",
+      "published_date": "22-12-2026",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/c71a7188-b383-4548-9cd0-9b00468f4871.pdf"
     },
     {
       "agency_code": "BPSC",
@@ -219,13 +226,6 @@
       "title": "৫০ তম বিসিএস পরীক্ষার চূড়ান্ত ফলাফল",
       "published_date": "15-12-2026",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/1218a43f-5d21-48c4-87b2-5c5e850d25d8.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৯ (নয়) ক্যাটাগরি পদের যোগদান",
-      "published_date": "09-09-2026",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/8/fa85d2e8-6b26-465f-af24-19542dc177a4.pdf"
     },
     {
       "agency_code": "PLANDIV",
