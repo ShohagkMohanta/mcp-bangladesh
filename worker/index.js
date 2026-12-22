@@ -798,8 +798,8 @@ async function handleMessage(msg, headers, env) {
   const isNew = method === "server/discover" || (method !== "initialize" && versions.some(v => v && !OLD_VERSIONS.includes(v)));
   try {
     if (isNew) checkHeaders(method, params, headers);
-    let result = await runMethod(method, params, env, isNew);
-    if (isNew) result = { resultType: "complete", ...result, _meta: { [`${META}serverInfo`]: SERVER_INFO } };
+    const answer = await runMethod(method, params, env, isNew);
+    const result = isNew ? { resultType: "complete", ...answer, _meta: { [`${META}serverInfo`]: SERVER_INFO } } : answer;
     return { status: 200, body: { jsonrpc: "2.0", id, result } };
   } catch (e) {
     if (e instanceof RpcError) return fail(id, e.code, e.message, e.status, e.data);
