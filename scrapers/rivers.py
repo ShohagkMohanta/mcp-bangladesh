@@ -10,7 +10,8 @@ from bs4 import BeautifulSoup
 from common import DHAKA_TZ, HEADERS, Dataset, ScrapeError, get, number, short_error
 
 SITE_URL = "http://old.ffwc.gov.bd/"
-BULLETIN_URL = "https://www.bamis.gov.bd/res/public/ffwc/{}.pdf"
+DRY_SEASON_URL = "https://api.ffwc.gov.bd/assets/uploads/fdry.pdf"
+BAMIS_URL = "https://www.bamis.gov.bd/res/public/ffwc/{}.pdf"
 
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "river_stations.json"), "r", encoding="utf-8") as f:
     STATIONS = json.load(f)
@@ -98,19 +99,25 @@ def fetch_readings():
     except requests.exceptions.RequestException as e:
         print(f"ffwc site skipped -> {short_error(e)}")
     bulletins = []
-    for name, read in (("fbull", read_bulletin), ("ffb", read_bulletin), ("ffc5", read_forecast)):
+    for url, read in (
+        (DRY_SEASON_URL, read_bulletin),
+        (BAMIS_URL.format("fbull"), read_bulletin),
+        (BAMIS_URL.format("ffb"), read_bulletin),
+        (BAMIS_URL.format("ffc5"), read_forecast)
+    ):
+        name = url.split("/")[-1]
         try:
-            bulletins.append(read(get(BULLETIN_URL.format(name)).content))
-            print(f"{name}.pdf: {len(bulletins[-1])} stations")
+            bulletins.append(read(get(url).content))
+            print(f"{name}: {len(bulletins[-1])} stations")
         except Exception as e:
-            print(f"{name}.pdf skipped -> {short_error(e)}")
+            print(f"{name} skipped -> {short_error(e)}")
     return bulletins
 
 def build(station, last, now):
     level = last.get("water_level_m")
     danger = last.get("danger_level_m") or station["danger_level_m"]
     margin = round(danger - level, 2) if danger is not None and level is not None else None
-    # ffwc bulletins are daily from april to october, weekly at best in winter
+    # ffwc bulletins are daily from april to october, weekly in winter
     max_days = 2 if 4 <= now.month <= 10 else 8
     if level is None:
         status = "NO_DATA"
@@ -140,7 +147,7 @@ def main():
         "rivers_live.json",
         source="FFWC / BWDB",
         live_page="https://ffwc.gov.bd/app/observed-water-level",
-        note="Levels are from FFWC's public bulletins, so check recorded_at. FFWC publishes daily in the flood season and less often in winter."
+        note="Levels are from FFWC's public bulletins, so check recorded_at. FFWC publishes daily in the flood season and weekly in winter."
     )
     last = {s["station"]: s for s in ds.old.get("stations", []) if s["recorded_at"]}
 
