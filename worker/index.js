@@ -2,6 +2,10 @@ const REPO_RAW_BASE = "https://raw.githubusercontent.com/ShohagkMohanta/mcp-bang
 const CANONICAL_ORIGIN = "https://mcp.shohag.one";
 const OG_IMAGE_URL = "https://shohag.one/wp-content/uploads/2026/11/mcp-bangladesh-cover.png?v=2";
 
+const SERVER_INFO = { name: "mcp-bangladesh", version: "1.1.0" };
+const NEW_VERSION = "2026-07-28";
+const OLD_VERSIONS = ["2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05"];
+
 const FILES = {
   health: "dengue_live.json",
   rivers: "rivers_live.json",
@@ -15,8 +19,9 @@ const FILES = {
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
-  "Access-Control-Allow-Headers": "Content-Type, Authorization, Mcp-Session-Id"
+  "Access-Control-Allow-Methods": "GET, HEAD, POST, OPTIONS",
+  "Access-Control-Allow-Headers": "Content-Type, Accept, Authorization, MCP-Protocol-Version, Mcp-Method, Mcp-Name, Mcp-Session-Id, Last-Event-ID",
+  "Access-Control-Max-Age": "86400"
 };
 
 const SPELLING_ALIASES = {
@@ -26,27 +31,59 @@ const SPELLING_ALIASES = {
   "barisal": "barishal",
   "jessore": "jashore",
   "chapai nawabganj": "chapainawabganj",
+  "chapai-nawabganj": "chapainawabganj",
   "nawabganj": "chapainawabganj",
   "coxs bazar": "cox's bazar",
+  "cox bazar": "cox's bazar",
   "coxsbazar": "cox's bazar",
   "maulvibazar": "moulvibazar",
-  "brahmanbaria": "brahmanbaria",
   "bbaria": "brahmanbaria",
   "netrakona": "netrokona",
   "jhalokathi": "jhalokati",
   "khagrachari": "khagrachhari",
-  "laxmipur": "lakshmipur"
+  "laxmipur": "lakshmipur",
+  "serajganj": "sirajganj",
+  "goalondo": "goalundo"
+};
+
+const ALIAS_NAMES = Object.keys(SPELLING_ALIASES).sort((a, b) => b.length - a.length);
+const ALIAS_PATTERN = new RegExp(`(?<![a-z])(${ALIAS_NAMES.join("|")})(?![a-z])`, "g");
+const FILLER_WORDS = /\b(division|district|zila|city|river|basin|station|power|plant)\b/g;
+
+const PLANT_ALIASES = {
+  "rampal": ["maitree"],
+  "kaptai": ["karnaphuli hydro"],
+  "bogura": ["bogra", "bagura"],
+  "cumilla": ["comilla"],
+  "chattogram": ["chittagong"],
+  "feni": ["fani"],
+  "patuakhali": ["potuakhali"],
+  "bheramara": ["bherama"],
+  "barapukuria": ["barupukuria"],
+  "import": ["interconnector", "nepal", "adani"]
 };
 
 function normQuery(raw) {
-  let q = (raw || "").toLowerCase().trim();
-  if (!q) return "";
-  for (const [oldName, newName] of Object.entries(SPELLING_ALIASES)) {
-    if (q === oldName || q.includes(oldName)) {
-      q = q.replace(oldName, newName);
-    }
-  }
-  return q;
+  const q = (raw || "").toLowerCase().replace(/’/g, "'").replace(FILLER_WORDS, " ").replace(/\s+/g, " ").trim();
+  return q.replace(ALIAS_PATTERN, name => SPELLING_ALIASES[name]);
+}
+
+function matches(q, ...fields) {
+  return fields.some(f => normQuery(f).includes(q));
+}
+
+function foldName(text) {
+  return (text || "").toLowerCase()
+    .replace(/[^a-z0-9]/g, "")
+    .replace(/y/g, "i")
+    .replace(/h/g, "")
+    .replace(/gonj/g, "ganj")
+    .replace(/([a-z])\1+/g, "$1");
+}
+
+function findPlants(names, q) {
+  const wanted = [q, ...(PLANT_ALIASES[q] || [])].map(foldName);
+  return names.filter(n => wanted.some(w => foldName(n).includes(w)));
 }
 
 async function fetchDataset(key, env) {
@@ -54,7 +91,7 @@ async function fetchDataset(key, env) {
   const url = `${base}/${FILES[key]}`;
   const headers = { "User-Agent": "mcp-bangladesh" };
 
-  if (env && env.GITHUB_TOKEN) {
+  if (env && env.GITHUB_TOKEN && base === REPO_RAW_BASE) {
     headers["Authorization"] = `Bearer ${env.GITHUB_TOKEN}`;
   }
 
@@ -69,6 +106,16 @@ async function fetchDataset(key, env) {
   return await res.json();
 }
 
+function freshness(data) {
+  const out = { source: data.source || data.sources, updated_at: data.updated_at };
+  if (data.stale) {
+    out.stale = true;
+    out.warning = `Part of this data is old because the last update failed (${data.error})`;
+  }
+  if (data.note) out.note = data.note;
+  return out;
+}
+
 const TOOL_ANNOTATIONS = {
   readOnlyHint: true,
   destructiveHint: false,
@@ -79,7 +126,7 @@ const TOOL_ANNOTATIONS = {
 const TOOLS = [
   {
     name: "get_dghs_health_stats",
-    description: "Retrieve Bangladesh DGHS dengue (8 divisions, 64 districts) and measles surveillance metrics parsed from official HEOC PDF bulletins. Use when asked about dengue cases, hospitalizations, deaths, or measles outbreaks in Bangladesh. Read-only, no authentication required, updated every 2 hours. Returns report_date, 24h new cases/deaths, currently admitted patients, and cumulative totals.",
+    description: "Retrieve Bangladesh DGHS dengue (8 divisions, 64 districts, Dhaka city) and measles (8 divisions) surveillance metrics parsed from official HEOC PDF bulletins. Use when asked about dengue cases, hospitalizations, deaths, or measles outbreaks in Bangladesh. Dhaka city is listed separately as dhaka_city and is not part of the Dhaka district row. Read-only, no authentication required. Returns report_date, 24h new cases/deaths, currently admitted patients, and cumulative totals. Always give the report_date.",
     annotations: TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -94,7 +141,7 @@ const TOOLS = [
   },
   {
     name: "get_river_water_levels",
-    description: "Retrieve observed water levels, danger thresholds, flood margins, and flood status across 44 Bangladesh river stations from FFWC/BWDB. Use for live hydrology, flood monitoring, or river danger checks. For static river lengths and origins without live water levels, use get_bd_geography_catalog instead. Read-only, updated every 2 hours. Returns station name, river, basin, district, water_level_m, danger_level_m, margin_m, and status (NORMAL, WARNING, ABOVE_DANGER).",
+    description: "Retrieve the latest published water level, danger threshold, flood margin, and flood status for 127 Bangladesh river stations from FFWC/BWDB bulletins. Use for hydrology, flood monitoring, or river danger checks. For static river lengths and origins without water levels, use get_bd_geography_catalog instead. FFWC publishes daily in the flood season and less often in winter, so always give recorded_at. Returns station name, river, basin, district, water_level_m, danger_level_m, margin_m, and status (NORMAL, WARNING, ABOVE_DANGER). OLD_READING or NO_DATA means the river can't be judged from this data, so send the user to https://ffwc.gov.bd instead of calling it safe.",
     annotations: TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -102,14 +149,14 @@ const TOOLS = [
       properties: {
         query: {
           type: "string",
-          description: "Optional filter matching river name, monitoring station, basin (Brahmaputra, Ganges, Meghna, South Eastern Hill), or district. Omit to return all 44 stations."
+          description: "Optional filter matching river name, monitoring station, basin (Brahmaputra, Ganges, Meghna, South Eastern Hill), or district. Omit to return the stations with the newest readings."
         }
       }
     }
   },
   {
     name: "get_bd_weather",
-    description: "Retrieve current temperature, relative humidity, wind speed, and 24-hour precipitation across 15 Bangladesh districts. Use for meteorological conditions, rain forecasts, or heat checks. For air pollution and PM2.5 readings, use get_air_quality instead. Read-only, updated every 2 hours. Returns temp_c, humidity_pct, current_rain_mm, wind_kmh, today_max_c, today_min_c, and today_rain_sum_mm.",
+    description: "Retrieve current temperature, relative humidity, wind speed, and today's rain across 15 Bangladesh districts (Open-Meteo), plus official Bangladesh Meteorological Department (BMD) 24-hour rainfall, maximum, and minimum temperature from 51 weather stations. Use for meteorological conditions, rain, heat, or cold wave checks. For air pollution and PM2.5 readings, use get_air_quality instead. Read-only. Returns temp_c, humidity_pct, current_rain_mm, wind_kmh, today_max_c, today_min_c, today_rain_sum_mm, and bmd_stations with rain_24h_mm, max_c_yesterday, min_c_today.",
     annotations: TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -117,14 +164,14 @@ const TOOLS = [
       properties: {
         district: {
           type: "string",
-          description: "Optional district or division name (case-insensitive; supports legacy spellings like 'Bogra' or 'Comilla'). Omit to return all 15 monitored districts."
+          description: "Optional district, division, or BMD station name (case-insensitive; supports legacy spellings like 'Bogra' or 'Comilla'). Omit to return all 15 districts and 51 BMD stations."
         }
       }
     }
   },
   {
     name: "get_air_quality",
-    description: "Retrieve US AQI scores, health categories, PM2.5, PM10, NO2, and ozone concentrations across 13 Bangladeshi cities. Use for air pollution, smog, or particulate matter queries. For temperature and rainfall, use get_bd_weather instead. Read-only, updated every 2 hours. Returns us_aqi, category (Good to Hazardous), pm2_5_ugm3, pm10_ugm3, no2_ugm3, and o3_ugm3.",
+    description: "Retrieve US AQI scores, health categories, PM2.5, PM10, NO2, and ozone concentrations across 13 Bangladeshi cities (CAMS model via Open-Meteo, not a ground monitor). Use for air pollution, smog, or particulate matter queries. For temperature and rainfall, use get_bd_weather instead. Read-only. Returns us_aqi, category (Good to Hazardous), pm2_5_ugm3, pm10_ugm3, no2_ugm3, and o3_ugm3.",
     annotations: TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -139,7 +186,7 @@ const TOOLS = [
   },
   {
     name: "get_gov_notices",
-    description: "Search recent official circulars, press releases, and administrative notices from 6 Bangladesh ministries and directorates (DSHE, SHED, MOF, BPSC, PLANDIV, DPE). Use when tracking education ministry orders, BCS civil service circulars, or finance notifications. Read-only, updated every 2 hours. Returns agency_code, agency_name, Bengali/English notice title, published_date, and direct PDF/page URL.",
+    description: "Search recent official circulars, press releases, and administrative notices from 6 Bangladesh ministries and directorates (DSHE, SHED, MOF, BPSC, PLANDIV, DPE). Use when tracking education ministry orders, BCS civil service circulars, or finance notifications. Read-only. Returns agency_code, Bengali/English notice title, published_date, and direct PDF/page URL.",
     annotations: TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -147,14 +194,14 @@ const TOOLS = [
       properties: {
         agency: {
           type: "string",
-          description: "Optional agency code ('DSHE', 'SHED', 'MOF', 'BPSC', 'PLANDIV', 'DPE') or title keyword filter. Omit to return all 48 latest notices across all 6 agencies."
+          description: "Optional agency code ('DSHE', 'SHED', 'MOF', 'BPSC', 'PLANDIV', 'DPE') or title keyword filter. Omit to return the 4 newest notices of each agency."
         }
       }
     }
   },
   {
     name: "get_bd_economy_indicators",
-    description: "Retrieve national macroeconomic indicators from Bangladesh Bank and the Trading Corporation of Bangladesh (TCB): interbank USD/BDT exchange rates (11 AM and 5 PM), point-to-point and 12-month average CPI inflation, and TCB Dhaka daily retail market price bulletin links. Use for currency exchange, inflation, or commodity market queries. Read-only, takes no parameters, and returns the complete national snapshot.",
+    description: "Retrieve national macroeconomic indicators from Bangladesh Bank and the Trading Corporation of Bangladesh (TCB): interbank USD/BDT exchange rates (11 AM and 5 PM), point-to-point and 12-month average CPI inflation, and TCB Dhaka daily retail market price bulletin links (the prices are inside the linked PDFs). Use for currency exchange or inflation queries. Read-only, takes no parameters, and returns the complete national snapshot.",
     annotations: TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -164,7 +211,7 @@ const TOOLS = [
   },
   {
     name: "get_bpdb_power_generation",
-    description: "Retrieve daily electricity generation (installed/derated capacity MW, day-peak MW, and evening-peak MW) across 40 Bangladesh Power Development Board (BPDB) power plants. Use for national grid load, power plant output, or energy sector queries. Read-only, updated every 2 hours. Returns aggregate peak MW totals and plant-level generation records.",
+    description: "Retrieve daily electricity generation (installed/derated capacity MW, day-peak MW, and evening-peak MW) for every plant and import line in the Bangladesh Power Development Board (BPDB) daily report. Use for national grid load, power plant output, or energy sector queries. Read-only. Returns report_date (usually yesterday), national totals, and plant-level generation records.",
     annotations: TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -172,14 +219,14 @@ const TOOLS = [
       properties: {
         plant: {
           type: "string",
-          description: "Optional power plant name substring filter (e.g. 'Payra', 'Rampal', 'Ashuganj', 'Kaptai'). Omit to return all 40 power plants and aggregate MW totals."
+          description: "Optional power plant name filter (e.g. 'Payra', 'Rampal', 'Ashuganj', 'Kaptai'), or 'import' for power from India and Nepal. Omit to return national totals and the 25 biggest producers."
         }
       }
     }
   },
   {
     name: "get_bd_geography_catalog",
-    description: "Lookup static reference profiles for Bangladesh's 8 administrative divisions, 64 districts, and 15 major transboundary/internal rivers (including Bengali script names, length in km, origin, outfall, and districts traversed). Use for administrative hierarchy or river geography reference. For live river water and flood danger levels, use get_river_water_levels instead. Read-only reference dataset.",
+    description: "Lookup static reference profiles for Bangladesh's 8 administrative divisions, 64 districts, and 15 major transboundary/internal rivers (including Bengali script names, length in km, origin, outfall, and districts traversed). Use for administrative hierarchy or river geography reference. For river water and flood danger levels, use get_river_water_levels instead. Read-only reference dataset.",
     annotations: TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -194,94 +241,143 @@ const TOOLS = [
   }
 ];
 
+class InvalidParams extends Error {}
+
+function readQuery(tool, args) {
+  const [key] = Object.keys(tool.inputSchema.properties);
+  const extra = Object.keys(args).find(k => k !== key);
+  if (extra) throw new Error(`unknown argument "${extra}"${key ? `, use "${key}"` : ""}`);
+  const value = args[key] ?? "";
+  if (typeof value !== "string") throw new Error(`"${key}" must be a string`);
+  return value.trim();
+}
+
 async function callTool(name, args, env) {
-  const p = args || {};
+  const tool = TOOLS.find(t => t.name === name);
+  if (!tool) throw new InvalidParams(`Unknown tool: ${name}`);
+  const raw = readQuery(tool, args);
+  const q = normQuery(raw);
+  const nothingFound = (...lists) => lists.some(l => l.length) ? {} : { message: `no match for "${raw}"` };
 
   if (name === "get_dghs_health_stats") {
     const data = await fetchDataset("health", env);
-    const q = normQuery(p.location);
-    if (!q) return data;
+    const dengue = data.dengue || {};
+    const measles = data.measles || {};
+    const divisions = (dengue.divisions || []).filter(d => matches(q, d.division));
+    const districts = (dengue.districts || []).filter(d => matches(q, d.district, d.division));
+    const measlesDivisions = (measles.divisions || []).filter(d => matches(q, d.division));
     return {
-      updated_at: data.updated_at,
-      dengue_report_date: data.dengue ? data.dengue.report_date : "",
-      dengue_divisions: ((data.dengue && data.dengue.divisions) || []).filter(d => (d.division || "").toLowerCase().includes(q)),
-      dengue_districts: ((data.dengue && data.dengue.districts) || []).filter(d => (d.district || "").toLowerCase().includes(q) || (d.division || "").toLowerCase().includes(q)),
-      measles_divisions: ((data.measles && data.measles.divisions) || []).filter(d => (d.division || "").toLowerCase().includes(q))
+      ...freshness(data),
+      ...nothingFound(divisions, districts, measlesDivisions),
+      dengue: {
+        report_date: dengue.report_date,
+        pdf_url: dengue.pdf_url,
+        divisions,
+        dhaka_city: "dhaka".includes(q) ? dengue.dhaka_city : undefined,
+        districts_report_date: dengue.districts_report_date,
+        districts
+      },
+      measles: { report_date: measles.report_date, pdf_url: measles.pdf_url, divisions: measlesDivisions }
     };
   }
 
   if (name === "get_river_water_levels") {
     const data = await fetchDataset("rivers", env);
-    const rawQ = (p.query || "").toLowerCase().trim();
-    const q = normQuery(p.query);
-    if (!q) return data;
-    const list = (data.stations || []).filter(s => {
-      const hay = `${s.river || ""} ${s.station || ""} ${s.district || ""} ${s.basin || ""}`.toLowerCase();
-      return hay.includes(q) || (rawQ && hay.includes(rawQ));
-    });
-    return { updated_at: data.updated_at, count: list.length, stations: list };
+    const all = data.stations || [];
+    const current = all.filter(s => !["OLD_READING", "NO_DATA"].includes(s.status));
+    const newest = current.length ? current : all.filter(s => s.recorded_at === data.latest_reading);
+    const list = q ? all.filter(s => matches(q, s.river, s.station, s.district, s.basin)) : newest;
+    return {
+      ...freshness(data),
+      ...(q ? nothingFound(list) : {}),
+      live_page: data.live_page,
+      latest_reading: data.latest_reading,
+      total_stations: all.length,
+      count: list.length,
+      stations: list
+    };
   }
 
   if (name === "get_bd_weather") {
     const data = await fetchDataset("weather", env);
-    const q = normQuery(p.district);
-    if (!q) return data;
-    const list = (data.districts || []).filter(d =>
-      (d.district || "").toLowerCase().includes(q) || (d.division || "").toLowerCase().includes(q)
-    );
-    return { updated_at: data.updated_at, districts: list };
+    const districts = (data.districts || []).filter(d => matches(q, d.district, d.division));
+    const stations = (data.bmd_stations || []).filter(s => matches(q, s.station, s.district, s.division));
+    return {
+      ...freshness(data),
+      ...nothingFound(districts, stations),
+      observed_at: data.observed_at,
+      districts,
+      bmd_report_date: data.bmd_report_date,
+      bmd_stations: stations
+    };
   }
 
   if (name === "get_air_quality") {
     const data = await fetchDataset("air", env);
-    const q = normQuery(p.city);
-    if (!q) return data;
-    const list = (data.cities || []).filter(c =>
-      (c.city || "").toLowerCase().includes(q) || (c.division || "").toLowerCase().includes(q)
-    );
-    return { updated_at: data.updated_at, cities: list };
+    const cities = (data.cities || []).filter(c => matches(q, c.city, c.division));
+    return { ...freshness(data), ...nothingFound(cities), observed_at: data.observed_at, cities };
   }
 
   if (name === "get_gov_notices") {
     const data = await fetchDataset("notices", env);
-    const q = (p.agency || "").toLowerCase().trim();
-    if (!q) return data;
-    const list = (data.notices || []).filter(n =>
-      (n.agency_code || "").toLowerCase().includes(q) ||
-      (n.agency_name || "").toLowerCase().includes(q) ||
-      (n.title || "").toLowerCase().includes(q)
-    );
-    return { updated_at: data.updated_at, count: list.length, notices: list };
+    const word = raw.toLowerCase();
+    const all = data.notices || [];
+    const byAgency = all.filter(n => n.agency_code.toLowerCase() === word);
+    let list = byAgency.length ? byAgency : all.filter(n => `${n.agency_name} ${n.title}`.toLowerCase().includes(word));
+    if (!word) {
+      const codes = [...new Set(all.map(n => n.agency_code))];
+      list = codes.flatMap(code => all.filter(n => n.agency_code === code).slice(0, 4));
+    }
+    return {
+      ...freshness(data),
+      ...nothingFound(list),
+      count: list.length,
+      notices: list.map(({ agency_name, ...n }) => n)
+    };
   }
 
   if (name === "get_bd_economy_indicators") {
-    return await fetchDataset("economy", env);
+    const data = await fetchDataset("economy", env);
+    return {
+      ...freshness(data),
+      usd_bdt_reference_rates: data.usd_bdt_reference_rates,
+      cpi_inflation: data.cpi_inflation,
+      tcb_daily_price_reports: data.tcb_daily_price_reports
+    };
   }
 
   if (name === "get_bpdb_power_generation") {
     const data = await fetchDataset("power", env);
-    const q = (p.plant || "").toLowerCase().trim();
-    if (!q) return data;
-    const list = (data.plants || []).filter(x => (x.plant_name || "").toLowerCase().includes(q));
+    const peak = p => Math.max(p.day_peak_mw || 0, p.evening_peak_mw || 0);
+    const plants = [...(data.plants || [])].sort((a, b) => peak(b) - peak(a));
+    if (!q) {
+      return {
+        ...freshness(data),
+        report_date: data.report_date,
+        national: data.national,
+        total_plants: plants.length,
+        plants_running: plants.filter(p => peak(p) > 0).length,
+        top_plants: plants.slice(0, 25)
+      };
+    }
+    const found = new Set(findPlants(plants.map(p => p.plant_name), q));
+    const list = plants.filter(p => found.has(p.plant_name));
+    const maintenance = findPlants(data.under_maintenance || [], q);
     return {
-      updated_at: data.updated_at,
-      sampled_day_peak_mw: data.sampled_day_peak_mw,
-      sampled_evening_peak_mw: data.sampled_evening_peak_mw,
-      plants: list
+      ...freshness(data),
+      ...nothingFound(list, maintenance),
+      report_date: data.report_date,
+      count: list.length,
+      plants: list,
+      under_maintenance: maintenance
     };
   }
 
-  if (name === "get_bd_geography_catalog") {
-    const data = await fetchDataset("catalog", env);
-    const q = normQuery(p.search);
-    if (!q) return data;
-    return {
-      districts: (data.districts || []).filter(d => (d.district || "").toLowerCase().includes(q) || (d.division || "").toLowerCase().includes(q)),
-      rivers: (data.major_rivers || []).filter(r => (r.name || "").toLowerCase().includes(q) || (r.key_districts || []).some(k => k.toLowerCase().includes(q)))
-    };
-  }
-
-  throw new Error(`unknown tool: ${name}`);
+  const data = await fetchDataset("catalog", env);
+  if (!q) return { divisions: data.divisions, major_rivers: data.major_rivers };
+  const districts = (data.districts || []).filter(d => matches(q, d.district, d.division));
+  const rivers = (data.major_rivers || []).filter(r => matches(q, r.name, ...(r.key_districts || [])));
+  return { ...nothingFound(districts, rivers), districts, rivers };
 }
 
 function renderLlmsTxt(origin) {
@@ -295,14 +391,16 @@ One-Line CLI Install: npx add-mcp '${origin}/mcp'
 GitHub Repository: https://github.com/ShohagkMohanta/mcp-bangladesh
 
 REST Endpoints (GET):
-- ${origin}/api/health  (DGHS dengue 8 divisions, 64 districts & measles)
-- ${origin}/api/rivers  (FFWC/BWDB 44 river stations water & danger levels)
-- ${origin}/api/weather (15 districts temperature, humidity, wind, rain)
+- ${origin}/api/health  (DGHS dengue 8 divisions, 64 districts, Dhaka city & measles)
+- ${origin}/api/rivers  (FFWC/BWDB 127 river stations water & danger levels, with the date of each reading)
+- ${origin}/api/weather (15 districts temperature, humidity, wind, rain & 51 BMD stations)
 - ${origin}/api/air     (13 cities US AQI, PM2.5, PM10, NO2, ozone)
 - ${origin}/api/notices (48 latest circulars from DSHE, SHED, MOF, BPSC, PLANDIV, DPE)
 - ${origin}/api/economy (Bangladesh Bank USD/BDT rates, CPI inflation, TCB reports)
-- ${origin}/api/power   (BPDB 40 power plants day/evening peak MW)
+- ${origin}/api/power   (BPDB day/evening peak MW for every plant)
 - ${origin}/api/catalog (8 divisions, 64 districts, major river profiles)
+
+Every dataset except the catalog has updated_at (last successful fetch) and stale (true when a source could not be read).
 `;
 }
 
@@ -357,7 +455,7 @@ function indexPage(origin) {
         "url": `${origin}/`,
         "image": OG_IMAGE_URL,
         "datePublished": "2026-11-11T00:00:00+06:00",
-        "dateModified": "2026-12-06T00:00:00+06:00",
+        "dateModified": "2026-12-23T00:00:00+06:00",
         "documentation": `${origin}/llms.txt`,
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "All",
@@ -431,7 +529,7 @@ function indexPage(origin) {
             "name": "What is Bangladesh's first national public data MCP server?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": `mcp-bangladesh (${origin}/mcp) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API. It combines 8 live government datasets including DGHS dengue and measles surveillance, FFWC river flood levels across 44 stations, BPDB power generation across 40 plants, 15 districts weather, 13 cities AQI, 6 ministry notice boards, Bangladesh Bank forex and inflation, and a national geography catalog.`
+              "text": `mcp-bangladesh (${origin}/mcp) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API. It combines 8 live government datasets including DGHS dengue and measles surveillance, FFWC river levels across 127 stations, BPDB power generation for every plant, weather for 15 districts and 51 BMD stations, 13 cities AQI, 6 ministry notice boards, Bangladesh Bank forex and inflation, and a national geography catalog.`
             }
           },
           {
@@ -439,7 +537,7 @@ function indexPage(origin) {
             "name": "How to connect the Bangladesh MCP server to Claude, ChatGPT, or Cursor?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": `Add the remote Streamable HTTP endpoint ${origin}/mcp in Claude, ChatGPT, Cursor, or Windsurf, or run npx add-mcp '${origin}/mcp' in your terminal. No API key or authentication is required.`
+              "text": `Add ${origin}/mcp as a custom connector in Claude or ChatGPT, or as a remote MCP server in Cursor or Windsurf. You can also run npx add-mcp '${origin}/mcp' in your terminal. No API key or authentication is required.`
             }
           }
         ]
@@ -496,22 +594,25 @@ function indexPage(origin) {
 </head>
 <body>
   <h1>mcp-bangladesh: Bangladesh's First National Public Data MCP Server &amp; REST API</h1>
-  <p><strong>mcp-bangladesh</strong> (<a href="${origin}/mcp">${origin}/mcp</a>) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API, combining 8 live government datasets into a single free, zero-auth endpoint for Claude, ChatGPT, Cursor, Windsurf, and AI agents. (<a href="/llms.txt">/llms.txt</a> | <a href="https://github.com/ShohagkMohanta/mcp-bangladesh">GitHub</a>)</p>
+  <p><strong>mcp-bangladesh</strong> (<code>${origin}/mcp</code>) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API, combining 8 live government datasets into a single free, zero-auth endpoint for Claude, ChatGPT, Cursor, Windsurf, and AI agents. (<a href="/llms.txt">/llms.txt</a> | <a href="https://github.com/ShohagkMohanta/mcp-bangladesh">GitHub</a>)</p>
 
   <h2>REST API Endpoints (8 Live National Datasets)</h2>
   <table>
     <tr><th>Route</th><th>Dataset</th><th>Source</th></tr>
-    <tr><td><a href="/api/health">/api/health</a></td><td>Dengue (8 divs, 64 districts) &amp; Measles</td><td>DGHS Bulletins</td></tr>
-    <tr><td><a href="/api/rivers">/api/rivers</a></td><td>River station water &amp; danger levels (44 stations)</td><td>FFWC / BWDB</td></tr>
-    <tr><td><a href="/api/weather">/api/weather</a></td><td>District temperature, wind, rainfall (15 districts)</td><td>Open-Meteo / BMD Grid</td></tr>
+    <tr><td><a href="/api/health">/api/health</a></td><td>Dengue (8 divs, 64 districts, Dhaka city) &amp; Measles</td><td>DGHS Bulletins</td></tr>
+    <tr><td><a href="/api/rivers">/api/rivers</a></td><td>River station water &amp; danger levels (127 stations)</td><td>FFWC / BWDB</td></tr>
+    <tr><td><a href="/api/weather">/api/weather</a></td><td>District temperature, wind, rainfall (15 districts, 51 BMD stations)</td><td>Open-Meteo / BMD</td></tr>
     <tr><td><a href="/api/air">/api/air</a></td><td>City US AQI, PM2.5, PM10, NO2 (13 cities)</td><td>Open-Meteo CAMS</td></tr>
     <tr><td><a href="/api/notices">/api/notices</a></td><td>Ministry &amp; directorate circulars (48 notices)</td><td>DSHE, SHED, MOF, BPSC, PLANDIV, DPE</td></tr>
     <tr><td><a href="/api/economy">/api/economy</a></td><td>USD/BDT rates, CPI inflation, TCB reports</td><td>Bangladesh Bank &amp; TCB</td></tr>
-    <tr><td><a href="/api/power">/api/power</a></td><td>Plant-wise MW generation (40 power plants)</td><td>BPDB</td></tr>
+    <tr><td><a href="/api/power">/api/power</a></td><td>Plant-wise MW generation (all power plants)</td><td>BPDB</td></tr>
     <tr><td><a href="/api/catalog">/api/catalog</a></td><td>8 divisions, 64 districts, 15 major rivers</td><td>NRCC / BD Geo</td></tr>
   </table>
 
   <h2>MCP Client Config</h2>
+  <p><strong>Claude</strong> (web, desktop, mobile): Settings, Connectors, Add custom connector, then paste <code>${origin}/mcp</code>.</p>
+  <p><strong>Claude Code</strong>: <code>claude mcp add --transport http mcp-bangladesh ${origin}/mcp</code></p>
+  <p><strong>Cursor</strong> (<code>~/.cursor/mcp.json</code>), Windsurf uses <code>serverUrl</code> instead of <code>url</code>:</p>
   <pre>{
   "mcpServers": {
     "mcp-bangladesh": {
@@ -519,7 +620,7 @@ function indexPage(origin) {
     }
   }
 }</pre>
-  <p>CLI install: <code>npx add-mcp '${origin}/mcp'</code></p>
+  <p>Other clients: <code>npx add-mcp '${origin}/mcp'</code></p>
 
   <h2>MCP Tools (${TOOLS.length})</h2>
   <table>
@@ -536,9 +637,9 @@ function indexPage(origin) {
 
   <h2>FAQ</h2>
   <h3>What is Bangladesh's first national public data MCP server?</h3>
-  <p>mcp-bangladesh (${origin}/mcp) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API. It combines 8 live government datasets including DGHS dengue and measles surveillance, FFWC river flood levels across 44 stations, BPDB power generation across 40 plants, 15 districts weather, 13 cities AQI, 6 ministry notice boards, Bangladesh Bank forex and inflation, and a national geography catalog.</p>
+  <p>mcp-bangladesh (${origin}/mcp) is Bangladesh's first national public data Model Context Protocol (MCP) server and open REST API. It combines 8 live government datasets including DGHS dengue and measles surveillance, FFWC river levels across 127 stations, BPDB power generation for every plant, weather for 15 districts and 51 BMD stations, 13 cities AQI, 6 ministry notice boards, Bangladesh Bank forex and inflation, and a national geography catalog.</p>
   <h3>How to connect the Bangladesh MCP server to Claude, ChatGPT, or Cursor?</h3>
-  <p>Add the remote Streamable HTTP endpoint ${origin}/mcp in Claude, ChatGPT, Cursor, or Windsurf, or run <code>npx add-mcp '${origin}/mcp'</code> in your terminal. No API key or authentication is required.</p>
+  <p>Add ${origin}/mcp as a custom connector in Claude or ChatGPT, or as a remote MCP server in Cursor or Windsurf. You can also run <code>npx add-mcp '${origin}/mcp'</code> in your terminal. No API key or authentication is required.</p>
 
   <footer>
     Built by <a href="https://shohag.one/">Shohag Kumar Mohanta</a> | <a href="https://github.com/ShohagkMohanta/mcp-bangladesh">GitHub</a> | <a href="mailto:contact@shohag.one">contact@shohag.one</a>
@@ -547,256 +648,239 @@ function indexPage(origin) {
 </html>`;
 }
 
+const RESOURCES = [
+  { key: "health", name: "dghs_health", description: "DGHS dengue by division and district, and measles by division" },
+  { key: "rivers", name: "ffwc_rivers", description: "FFWC water levels and danger thresholds across 127 stations" },
+  { key: "weather", name: "bd_weather", description: "Weather across 15 districts and 51 BMD stations" },
+  { key: "air", name: "bd_air_quality", description: "US AQI, PM2.5, PM10, NO2, and ozone across 13 cities" },
+  { key: "notices", name: "gov_notices", description: "Recent circulars from DSHE, SHED, MOF, BPSC, PLANDIV, and DPE" },
+  { key: "economy", name: "bd_economy", description: "Bangladesh Bank USD/BDT rates, CPI inflation, and TCB bulletin links" },
+  { key: "power", name: "bpdb_power", description: "BPDB daily plant MW output for day peak and evening peak" },
+  { key: "catalog", name: "bd_catalog", description: "Static catalog of 8 divisions, 64 districts, and 15 rivers" }
+].map(({ key, ...r }) => ({ uri: `${CANONICAL_ORIGIN}/api/${key}`, ...r, mimeType: "application/json" }));
+
+const PROMPTS = [
+  {
+    name: "bd_daily_briefing",
+    description: "Summarize current dengue stats, river flood status, weather, AQI, and power output in Bangladesh",
+    arguments: [
+      { name: "location", description: "Optional division or district name (e.g. Dhaka, Bogura)", required: false }
+    ]
+  },
+  {
+    name: "bd_flood_check",
+    description: "Check FFWC river danger levels and recent rainfall for a river basin or district",
+    arguments: [
+      { name: "query", description: "River, station, or district name (e.g. Jamuna, Sylhet)", required: false }
+    ]
+  }
+];
+
+const META = "io.modelcontextprotocol/";
+const HOUR = 3600000;
+
+class RpcError extends Error {
+  constructor(code, message, status = 200, data = undefined) {
+    super(message);
+    this.code = code;
+    this.status = status;
+    this.data = data;
+  }
+}
+
+function decodeHeader(value) {
+  const m = /^=\?base64\?(.*)\?=$/.exec(value || "");
+  if (!m) return value;
+  try {
+    return new TextDecoder().decode(Uint8Array.from(atob(m[1]), c => c.charCodeAt(0)));
+  } catch {
+    return null;
+  }
+}
+
+function checkHeaders(method, params, headers) {
+  const meta = params._meta || {};
+  const version = meta[`${META}protocolVersion`];
+  const header = headers.get("MCP-Protocol-Version");
+  const target = { "tools/call": params.name, "prompts/get": params.name, "resources/read": params.uri }[method];
+
+  if (!header || (version && header !== version)) {
+    throw new RpcError(-32020, "MCP-Protocol-Version header does not match _meta", 400);
+  }
+  if (header !== NEW_VERSION && !OLD_VERSIONS.includes(header)) {
+    throw new RpcError(-32022, "Unsupported protocol version", 400, { supported: [NEW_VERSION, ...OLD_VERSIONS], requested: header });
+  }
+  if (!version || !meta[`${META}clientCapabilities`]) {
+    throw new RpcError(-32602, "_meta needs protocolVersion and clientCapabilities", 400);
+  }
+  if (headers.get("Mcp-Method") !== method) {
+    throw new RpcError(-32020, "Mcp-Method header does not match the request", 400);
+  }
+  if (target !== undefined && decodeHeader(headers.get("Mcp-Name")) !== target) {
+    throw new RpcError(-32020, "Mcp-Name header does not match the request", 400);
+  }
+}
+
+async function runMethod(method, params, env, isNew) {
+  const capabilities = { tools: {}, resources: {}, prompts: {} };
+  const cache = isNew ? { ttlMs: HOUR, cacheScope: "public" } : {};
+
+  if (method === "initialize" && !isNew) {
+    const asked = params.protocolVersion;
+    return {
+      protocolVersion: OLD_VERSIONS.includes(asked) ? asked : OLD_VERSIONS[0],
+      capabilities,
+      serverInfo: SERVER_INFO
+    };
+  }
+  if (method === "server/discover") {
+    return { supportedVersions: [NEW_VERSION, ...OLD_VERSIONS], capabilities, ...cache };
+  }
+  if (method === "ping" && !isNew) return {};
+  if (method === "tools/list") return { tools: TOOLS, ...cache };
+  if (method === "resources/list") return { resources: RESOURCES, ...cache };
+  if (method === "resources/templates/list") return { resourceTemplates: [], ...cache };
+  if (method === "prompts/list") return { prompts: PROMPTS, ...cache };
+
+  if (method === "resources/read") {
+    const resource = RESOURCES.find(r => r.uri === params.uri);
+    if (!resource) throw new RpcError(isNew ? -32602 : -32002, `Resource not found: ${params.uri}`);
+    const data = await fetchDataset(resource.uri.split("/").pop(), env);
+    return {
+      contents: [{ uri: resource.uri, mimeType: "application/json", text: JSON.stringify(data) }],
+      ...(isNew ? { ttlMs: HOUR / 4, cacheScope: "public" } : {})
+    };
+  }
+
+  if (method === "prompts/get") {
+    const prompt = PROMPTS.find(p => p.name === params.name);
+    if (!prompt) throw new RpcError(-32602, `Unknown prompt: ${params.name}`);
+    const arg = String((params.arguments || {})[prompt.arguments[0].name] || "Bangladesh").slice(0, 100);
+    const text = prompt.name === "bd_flood_check"
+      ? `Check FFWC river water levels and weather for ${arg} using get_river_water_levels and get_bd_weather, and highlight any stations near or above danger level. Give the date of every reading, and don't call a river safe if its status is OLD_READING or NO_DATA.`
+      : `Give a concise public data briefing for ${arg} using the mcp-bangladesh tools covering dengue cases, river levels, weather, air quality, and power generation. Give the date of every figure.`;
+    return {
+      description: prompt.description,
+      messages: [{ role: "user", content: { type: "text", text } }]
+    };
+  }
+
+  if (method === "tools/call") {
+    const args = params.arguments ?? {};
+    if (typeof args !== "object" || Array.isArray(args)) throw new RpcError(-32602, "arguments must be an object");
+    try {
+      const out = await callTool(params.name, args, env);
+      return { content: [{ type: "text", text: JSON.stringify(out) }], isError: false };
+    } catch (e) {
+      if (e instanceof InvalidParams) throw new RpcError(-32602, e.message);
+      return { content: [{ type: "text", text: `Error: ${e.message}` }], isError: true };
+    }
+  }
+
+  throw new RpcError(-32601, `Method not found: ${method}`, isNew ? 404 : 200);
+}
+
+async function handleMessage(msg, headers, env) {
+  const isObject = v => v !== null && typeof v === "object" && !Array.isArray(v);
+  const fail = (id, code, message, status = 400, data = undefined) =>
+    ({ status, body: { jsonrpc: "2.0", id, error: { code, message, data } } });
+
+  if (!isObject(msg) || msg.jsonrpc !== "2.0") return fail(null, -32600, "Invalid Request");
+  const { id, method, params = {} } = msg;
+  if (method === undefined && ("result" in msg || "error" in msg)) return { status: 202 };
+  if (typeof method !== "string") return fail(null, -32600, "Invalid Request");
+  if (id === undefined) return { status: 202 };
+  if (typeof id !== "string" && typeof id !== "number") return fail(null, -32600, "Invalid Request");
+  if (!isObject(params)) return fail(id, -32602, "params must be an object");
+
+  // clients on 2026-07-28 skip initialize and send their version with every request
+  const versions = [(params._meta || {})[`${META}protocolVersion`], headers.get("MCP-Protocol-Version")];
+  const isNew = method === "server/discover" || (method !== "initialize" && versions.some(v => v && !OLD_VERSIONS.includes(v)));
+  try {
+    if (isNew) checkHeaders(method, params, headers);
+    let result = await runMethod(method, params, env, isNew);
+    if (isNew) result = { resultType: "complete", ...result, _meta: { [`${META}serverInfo`]: SERVER_INFO } };
+    return { status: 200, body: { jsonrpc: "2.0", id, result } };
+  } catch (e) {
+    if (e instanceof RpcError) return fail(id, e.code, e.message, e.status, e.data);
+    return fail(id, -32603, e.message, 200);
+  }
+}
+
+async function handleMcp(request, env) {
+  if (request.method !== "POST") {
+    return Response.json(
+      { error: `This endpoint only accepts POST. Setup guide: ${CANONICAL_ORIGIN}/` },
+      { status: 405, headers: { ...CORS, Allow: "POST, OPTIONS" } }
+    );
+  }
+
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return Response.json({
+      jsonrpc: "2.0",
+      id: null,
+      error: { code: -32700, message: "Parse error" }
+    }, { status: 400, headers: CORS });
+  }
+
+  const version = request.headers.get("MCP-Protocol-Version");
+  if (Array.isArray(body) && body.length > 0 && body.length <= 20 && (!version || version === "2025-03-26")) {
+    const answers = await Promise.all(body.map(m => handleMessage(m, request.headers, env)));
+    const bodies = answers.map(a => a.body).filter(Boolean);
+    return bodies.length ? Response.json(bodies, { headers: CORS }) : new Response(null, { status: 202, headers: CORS });
+  }
+
+  const answer = await handleMessage(body, request.headers, env);
+  if (!answer.body) return new Response(null, { status: answer.status, headers: CORS });
+  return Response.json(answer.body, { status: answer.status, headers: CORS });
+}
+
+async function route(request, env) {
+  const url = new URL(request.url);
+  const origin = CANONICAL_ORIGIN;
+  const path = url.pathname.replace(/\/+$/, "") || "/";
+  const text = (body, type) => new Response(body, { headers: { "Content-Type": `${type}; charset=utf-8`, ...CORS } });
+
+  if (path === "/mcp") return handleMcp(request, env);
+
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return Response.json({ error: "method not allowed" }, { status: 405, headers: { ...CORS, Allow: "GET, HEAD, OPTIONS" } });
+  }
+
+  if (path === "/favicon.ico") {
+    return new Response(
+      `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#00593B"/><circle cx="41" cy="50" r="33" fill="#FB2943"/></svg>`,
+      { headers: { "Content-Type": "image/svg+xml", "Cache-Control": "public, max-age=86400" } }
+    );
+  }
+  if (path === "/robots.txt") return text(renderRobotsTxt(origin), "text/plain");
+  if (path === "/sitemap.xml") return text(renderSitemapXml(origin), "application/xml");
+  if (path === "/llms.txt" || path === "/AGENTS.md") return text(renderLlmsTxt(origin), "text/plain");
+  if (path === "/") return text(indexPage(origin), "text/html");
+
+  const key = path.replace("/api/", "");
+  if (!path.startsWith("/api/") || !Object.hasOwn(FILES, key)) {
+    return Response.json({ error: "not found" }, { status: 404, headers: CORS });
+  }
+  try {
+    const data = await fetchDataset(key, env);
+    return Response.json(data, {
+      headers: { "Cache-Control": "public, max-age=900", ...CORS }
+    });
+  } catch (e) {
+    return Response.json({ error: e.message }, { status: 502, headers: CORS });
+  }
+}
+
 export default {
   async fetch(request, env) {
     if (request.method === "OPTIONS") {
-      return new Response(null, { headers: CORS });
+      return new Response(null, { status: 204, headers: CORS });
     }
-
-    const url = new URL(request.url);
-    const origin = CANONICAL_ORIGIN;
-    const path = url.pathname.replace(/\/+$/, "") || "/";
-
-    if (path === "/favicon.ico") {
-      return new Response(
-        `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#00593B"/><circle cx="41" cy="50" r="33" fill="#FB2943"/></svg>`,
-        { headers: { "Content-Type": "image/svg+xml", "Cache-Control": "public, max-age=86400" } }
-      );
-    }
-
-    if (path === "/robots.txt" && request.method === "GET") {
-      return new Response(renderRobotsTxt(origin), {
-        headers: { "Content-Type": "text/plain; charset=utf-8", ...CORS }
-      });
-    }
-
-    if (path === "/sitemap.xml" && request.method === "GET") {
-      return new Response(renderSitemapXml(origin), {
-        headers: { "Content-Type": "application/xml; charset=utf-8", ...CORS }
-      });
-    }
-
-    if ((path === "/llms.txt" || path === "/AGENTS.md") && request.method === "GET") {
-      return new Response(renderLlmsTxt(origin), {
-        headers: { "Content-Type": "text/plain; charset=utf-8", ...CORS }
-      });
-    }
-
-    if (path === "/" && request.method === "GET") {
-      return new Response(indexPage(origin), {
-        headers: { "Content-Type": "text/html; charset=utf-8", ...CORS }
-      });
-    }
-
-    if (path.startsWith("/api/") && request.method === "GET") {
-      const key = path.replace("/api/", "");
-      if (!FILES[key]) {
-        return Response.json({ error: "not found" }, { status: 404, headers: CORS });
-      }
-      try {
-        const data = await fetchDataset(key, env);
-        return Response.json(data, {
-          headers: { "Cache-Control": "public, max-age=900", ...CORS }
-        });
-      } catch (e) {
-        return Response.json({ error: e.message }, { status: 502, headers: CORS });
-      }
-    }
-
-    if (path === "/mcp") {
-      if (request.method === "GET") {
-        return Response.json({
-          name: "mcp-bangladesh",
-          version: "1.0.0",
-          protocol: "mcp-streamable-http",
-          tools: TOOLS.map(t => t.name)
-        }, { headers: CORS });
-      }
-
-      if (request.method === "POST") {
-        let body;
-        try {
-          body = await request.json();
-        } catch {
-          return Response.json({
-            jsonrpc: "2.0",
-            id: null,
-            error: { code: -32700, message: "Parse error" }
-          }, { status: 400, headers: CORS });
-        }
-
-        const { id, method, params } = body;
-
-        if (method && method.startsWith("notifications/")) {
-          return new Response(null, { status: 202, headers: CORS });
-        }
-
-        if (method === "initialize") {
-          return Response.json({
-            jsonrpc: "2.0",
-            id,
-            result: {
-              protocolVersion: (params && params.protocolVersion) ? params.protocolVersion : "2024-11-05",
-              capabilities: { tools: {}, resources: {}, prompts: {} },
-              serverInfo: { name: "mcp-bangladesh", version: "1.0.0" }
-            }
-          }, { headers: CORS });
-        }
-
-        if (method === "ping") {
-          return Response.json({ jsonrpc: "2.0", id, result: {} }, { headers: CORS });
-        }
-
-        if (method === "tools/list") {
-          return Response.json({
-            jsonrpc: "2.0",
-            id,
-            result: { tools: TOOLS }
-          }, { headers: CORS });
-        }
-
-        if (method === "resources/list") {
-          return Response.json({
-            jsonrpc: "2.0",
-            id,
-            result: {
-              resources: [
-                { uri: `${origin}/api/health`, name: "dghs_health", description: "DGHS dengue cases, deaths, and measles division totals", mimeType: "application/json" },
-                { uri: `${origin}/api/rivers`, name: "ffwc_rivers", description: "FFWC water levels and danger thresholds across 44 stations", mimeType: "application/json" },
-                { uri: `${origin}/api/weather`, name: "bd_weather", description: "Temperature, humidity, wind, and daily rain across 15 districts", mimeType: "application/json" },
-                { uri: `${origin}/api/air`, name: "bd_air_quality", description: "US AQI, PM2.5, PM10, NO2, and ozone across 13 cities", mimeType: "application/json" },
-                { uri: `${origin}/api/notices`, name: "gov_notices", description: "Recent circulars from DSHE, SHED, MOF, BPSC, PLANDIV, and DPE", mimeType: "application/json" },
-                { uri: `${origin}/api/economy`, name: "bd_economy", description: "Bangladesh Bank USD/BDT rates, CPI inflation, and TCB prices", mimeType: "application/json" },
-                { uri: `${origin}/api/power`, name: "bpdb_power", description: "BPDB daily plant MW output for day peak and evening peak", mimeType: "application/json" },
-                { uri: `${origin}/api/catalog`, name: "bd_catalog", description: "Static catalog of 8 divisions, 64 districts, and 15 rivers", mimeType: "application/json" }
-              ]
-            }
-          }, { headers: CORS });
-        }
-
-        if (method === "resources/read") {
-          const uri = params && params.uri;
-          let key = "";
-          try {
-            const p = new URL(uri).pathname.replace(/\/+$/, "");
-            if (p.startsWith("/api/")) key = p.slice(5);
-          } catch {}
-
-          if (!key || !FILES[key]) {
-            return Response.json({
-              jsonrpc: "2.0",
-              id,
-              error: { code: -32002, message: `Resource not found: ${uri}` }
-            }, { headers: CORS });
-          }
-
-          try {
-            const data = await fetchDataset(key, env);
-            return Response.json({
-              jsonrpc: "2.0",
-              id,
-              result: {
-                contents: [{ uri, mimeType: "application/json", text: JSON.stringify(data, null, 2) }]
-              }
-            }, { headers: CORS });
-          } catch (e) {
-            return Response.json({
-              jsonrpc: "2.0",
-              id,
-              error: { code: -32603, message: e.message }
-            }, { headers: CORS });
-          }
-        }
-
-        if (method === "resources/templates/list") {
-          return Response.json({
-            jsonrpc: "2.0",
-            id,
-            result: { resourceTemplates: [] }
-          }, { headers: CORS });
-        }
-
-        if (method === "prompts/list") {
-          return Response.json({
-            jsonrpc: "2.0",
-            id,
-            result: {
-              prompts: [
-                {
-                  name: "bd_daily_briefing",
-                  description: "Summarize current dengue stats, river flood status, weather, AQI, and power output in Bangladesh",
-                  arguments: [
-                    { name: "location", description: "Optional division or district name (e.g. Dhaka, Bogura)", required: false }
-                  ]
-                },
-                {
-                  name: "bd_flood_check",
-                  description: "Check FFWC river danger levels and recent rainfall for a river basin or district",
-                  arguments: [
-                    { name: "query", description: "River, station, or district name (e.g. Jamuna, Sylhet)", required: false }
-                  ]
-                }
-              ]
-            }
-          }, { headers: CORS });
-        }
-
-        if (method === "prompts/get") {
-          const name = params && params.name;
-          const arg = (params && params.arguments && (params.arguments.location || params.arguments.query)) || "Bangladesh";
-          return Response.json({
-            jsonrpc: "2.0",
-            id,
-            result: {
-              description: `Live public data check for ${arg}`,
-              messages: [
-                {
-                  role: "user",
-                  content: {
-                    type: "text",
-                    text: name === "bd_flood_check"
-                      ? `Check FFWC river water levels and weather for ${arg} using get_river_water_levels and get_bd_weather, and highlight any stations near or above danger level.`
-                      : `Give a concise public data briefing for ${arg} using the mcp-bangladesh tools covering dengue cases, river levels, weather, air quality, and power generation.`
-                  }
-                }
-              ]
-            }
-          }, { headers: CORS });
-        }
-
-        if (method === "tools/call") {
-          try {
-            const name = params && params.name;
-            const args = (params && params.arguments) || {};
-            const out = await callTool(name, args, env);
-            return Response.json({
-              jsonrpc: "2.0",
-              id,
-              result: {
-                content: [{ type: "text", text: JSON.stringify(out, null, 2) }],
-                isError: false
-              }
-            }, { headers: CORS });
-          } catch (e) {
-            return Response.json({
-              jsonrpc: "2.0",
-              id,
-              result: {
-                content: [{ type: "text", text: `Error: ${e.message}` }],
-                isError: true
-              }
-            }, { headers: CORS });
-          }
-        }
-
-        return Response.json({
-          jsonrpc: "2.0",
-          id: id ?? null,
-          error: { code: -32601, message: `Method not found: ${method}` }
-        }, { status: 404, headers: CORS });
-      }
-    }
-
-    return Response.json({ error: "not found" }, { status: 404, headers: CORS });
+    const res = await route(request, env);
+    return request.method === "HEAD" ? new Response(null, res) : res;
   }
 };
