@@ -54,7 +54,7 @@ def read_bulletin(pdf_bytes):
     time = datetime.strptime(f"{issued[1]} {issued[2]}", "%d-%m-%Y %H:%M").replace(tzinfo=DHAKA_TZ)
 
     readings = {}
-    for line in re.split(r"RAINFALL SITUATION AS ON|DAILY RAINFALL", text)[0].split("\n"):
+    for line in re.split(r"RAINFALL SITUATION (?:FOR .+ )?AS ON|DAILY RAINFALL", text)[0].split("\n"):
         weekly = re.match(r"\d+\. (.+?) ((?:(?:-|-?\d+\.\d+) ){7})", line)
         if weekly:
             station = find_station(weekly[1])

@@ -1,6 +1,7 @@
 import json
 import os
 import sys
+from contextlib import nullcontext
 from datetime import datetime
 from types import SimpleNamespace
 import pytest
@@ -185,6 +186,17 @@ def test_river_bulletins():
     assert daily["Sylhet"] == {"recorded_at": "2026-06-02T09:00+06:00", "water_level_m": 6.79, "danger_level_m": 10.8}
     assert weekly["Sylhet"]["water_level_m"] == 1.92
     assert weekly["Sheola"]["recorded_at"] == "2026-11-21T09:00+06:00"
+
+def test_rain_is_not_read_as_river_level(monkeypatch):
+    text = "\n".join([
+        "RIVER SITUATION FOR MEGHNA BASIN AS ON 12-05-2027 AT 09:00 HOURS",
+        "81 SURMA SUNAMGANJ 9.00 7.80 3.29 3.37 + 8 -443",
+        "RAINFALL SITUATION FOR MEGHNA BASIN AS ON 12-05-2027 (IN MM)",
+        "40 SUNAMGANJ 2465.7 1084.7 0.0 17.0 5 22"
+    ])
+    pdf = SimpleNamespace(pages=[SimpleNamespace(extract_text=lambda: text)])
+    monkeypatch.setattr(rivers.pdfplumber, "open", lambda f: nullcontext(pdf))
+    assert rivers.read_bulletin(b"")["Sunamganj"]["water_level_m"] == 3.37
 
 def test_river_forecast_sheet():
     readings = rivers.read_forecast(sample("ffwc_forecast.pdf"))
