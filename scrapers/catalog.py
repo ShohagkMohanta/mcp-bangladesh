@@ -1,6 +1,6 @@
-import json
-import os
-from datetime import datetime, timezone
+from common import SCHEMA, write_json
+
+LAST_EDITED = "2026-12-22"
 
 DIVISIONS_AND_DISTRICTS = {
     "Dhaka": ["Dhaka", "Faridpur", "Gazipur", "Gopalganj", "Kishoreganj", "Madaripur", "Manikganj", "Munshiganj", "Narayanganj", "Narsingdi", "Rajbari", "Shariatpur", "Tangail"],
@@ -32,24 +32,16 @@ MAJOR_RIVERS = [
 ]
 
 def main():
-    os.makedirs("data", exist_ok=True)
-    districts_flat = []
-    for div, dists in DIVISIONS_AND_DISTRICTS.items():
-        for d in dists:
-            districts_flat.append({"district": d, "division": div})
-            
-    out = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
+    districts_flat = [{"district": d, "division": div} for div, dists in DIVISIONS_AND_DISTRICTS.items() for d in dists]
+    write_json("bd_catalog.json", {
+        "schema": SCHEMA,
+        "last_edited": LAST_EDITED,
         "total_divisions": len(DIVISIONS_AND_DISTRICTS),
         "total_districts": len(districts_flat),
         "divisions": DIVISIONS_AND_DISTRICTS,
         "districts": districts_flat,
         "major_rivers": MAJOR_RIVERS
-    }
-    
-    with open("data/bd_catalog.json", "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-        
+    })
     print(f"saved catalog with {len(districts_flat)} districts and {len(MAJOR_RIVERS)} river profiles")
 
 if __name__ == "__main__":

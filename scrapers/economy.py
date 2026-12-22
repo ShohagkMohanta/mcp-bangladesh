@@ -1,126 +1,69 @@
-import json
-import os
 import re
 import sys
-from datetime import datetime, timezone
 from urllib.parse import urljoin
-import requests
-import urllib3
 from bs4 import BeautifulSoup
+from common import Dataset, get, iso_date, number
 
-sys.stdout.reconfigure(line_buffering=True)
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+FX_URL = "https://www.bb.org.bd/en/index.php/econdata/rfrexrate"
+INFLATION_URL = "https://www.bb.org.bd/en/index.php/econdata/inflation"
+TCB_URL = "https://tcb.gov.bd/pages/daily-rmps"
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-}
+def rows(html, tag="td"):
+    for tr in BeautifulSoup(html, "html.parser").find_all("tr"):
+        yield tr, [c.get_text(" ", strip=True) for c in tr.find_all(tag)]
 
-DIGIT_MAP = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
-
-def scrape_bb_fx():
-    url = "https://www.bb.org.bd/en/index.php/econdata/rfrexrate"
+def parse_fx(html):
     rates = []
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=15, verify=False)
-        if r.status_code == 200:
-            soup = BeautifulSoup(r.text, "html.parser")
-            for tr in soup.find_all("tr"):
-                cols = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
-                if len(cols) >= 3 and re.search(r"202\d", cols[0]):
-                    rates.append({
-                        "date": cols[0],
-                        "rate_11am_bdt": cols[1],
-                        "rate_5pm_bdt": cols[2]
-                    })
-                    if len(rates) >= 5:
-                        break
-    except Exception as e:
-        print(f"bb fx error -> {e}")
-    return rates
+    for _, cols in rows(html):
+        if len(cols) >= 3 and iso_date(cols[0]) and number(cols[1]):
+            rates.append({
+                "date": iso_date(cols[0]),
+                "rate_11am_bdt": number(cols[1]),
+                "rate_5pm_bdt": number(cols[2])
+            })
+    return rates[:5]
 
-def scrape_bb_inflation():
-    url = "https://www.bb.org.bd/en/index.php/econdata/inflation"
+def parse_inflation(html):
+    months = next((cols for _, cols in rows(html, "th") if len(cols) >= 3), [])
     metrics = []
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=15, verify=False)
-        if r.status_code == 200:
-            soup = BeautifulSoup(r.text, "html.parser")
-            headers = []
-            for tr in soup.find_all("tr"):
-                ths = [c.get_text(" ", strip=True) for c in tr.find_all("th")]
-                if len(ths) >= 3:
-                    headers = ths
-                tds = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
-                if len(tds) >= 3 and ("Point" in tds[0] or "Average" in tds[0]):
-                    metrics.append({
-                        "metric": tds[0],
-                        "latest_month": headers[1] if len(headers) > 1 else "Latest",
-                        "latest_value": tds[1],
-                        "previous_month": headers[2] if len(headers) > 2 else "Previous",
-                        "previous_value": tds[2]
-                    })
-    except Exception as e:
-        print(f"bb inflation error -> {e}")
+    for _, cols in rows(html):
+        if len(cols) >= 3 and re.search("Point|Average", cols[0]) and number(cols[1]) is not None:
+            metrics.append({
+                "metric": cols[0],
+                "latest_month": months[1] if len(months) > 1 else None,
+                "latest_pct": number(cols[1]),
+                "previous_month": months[2] if len(months) > 2 else None,
+                "previous_pct": number(cols[2])
+            })
     return metrics
 
-def scrape_tcb_bulletins():
-    url = "https://tcb.gov.bd/pages/daily-rmps"
+def parse_tcb(html):
     reports = []
-    try:
-        r = requests.get(url, headers=HEADERS, timeout=10, verify=False)
-        if r.status_code == 200:
-            soup = BeautifulSoup(r.text, "html.parser")
-            for tr in soup.find_all("tr"):
-                cols = [c.get_text(" ", strip=True) for c in tr.find_all("td")]
-                if len(cols) >= 2:
-                    raw = " ".join(cols).translate(DIGIT_MAP)
-                    m = re.search(r"\b(\d{1,2})[-/.](\d{1,2})[-/.](\d{2,4})\b", raw)
-                    if not m:
-                        continue
-                    link = url
-                    for a in tr.find_all("a", href=True):
-                        if not a["href"].startswith("javascript"):
-                            link = urljoin(url, a["href"].strip())
-                            break
-                    reports.append({
-                        "date": m.group(0),
-                        "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-                        "url": link
-                    })
-                    if len(reports) >= 5:
-                        break
-    except Exception as e:
-        print(f"tcb skipped -> {e}")
-    return reports
+    for tr, cols in rows(html):
+        day = iso_date(" ".join(cols)) if len(cols) >= 2 else None
+        if not day:
+            continue
+        links = [a["href"].strip() for a in tr.find_all("a", href=True) if not a["href"].startswith("javascript")]
+        reports.append({
+            "date": day,
+            "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
+            "url": urljoin(TCB_URL, links[0]) if links else TCB_URL
+        })
+    return reports[:5]
 
 def main():
-    os.makedirs("data", exist_ok=True)
-    out_path = "data/economy_live.json"
-
-    existing = {}
-    if os.path.exists(out_path):
-        try:
-            with open(out_path, "r", encoding="utf-8") as f:
-                existing = json.load(f)
-        except Exception:
-            existing = {}
-
-    fx = scrape_bb_fx() or existing.get("usd_bdt_reference_rates", [])
-    inf = scrape_bb_inflation() or existing.get("cpi_inflation", [])
-    tcb = scrape_tcb_bulletins() or existing.get("tcb_daily_price_reports", [])
-
-    out = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
-        "sources": ["Bangladesh Bank (bb.org.bd)", "Trading Corporation of Bangladesh (tcb.gov.bd)"],
-        "usd_bdt_reference_rates": fx,
-        "cpi_inflation": inf,
-        "tcb_daily_price_reports": tcb
-    }
-
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-
-    print(f"saved economy data: {len(fx)} fx rows, {len(inf)} inflation rows, {len(tcb)} tcb reports")
+    ds = Dataset(
+        "economy_live.json",
+        sources=["Bangladesh Bank (bb.org.bd)", "Trading Corporation of Bangladesh (tcb.gov.bd)"]
+    )
+    fields = {}
+    for name, url, parse in [
+        ("usd_bdt_reference_rates", FX_URL, parse_fx),
+        ("cpi_inflation", INFLATION_URL, parse_inflation),
+        ("tcb_daily_price_reports", TCB_URL, parse_tcb)
+    ]:
+        fields[name] = ds.part(name, lambda: parse(get(url).text), lambda old: old.get(name, []))
+    return ds.save(**fields)
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

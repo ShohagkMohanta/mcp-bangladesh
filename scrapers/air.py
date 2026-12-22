@@ -1,10 +1,5 @@
-import json
-import os
 import sys
-from datetime import datetime, timezone
-import requests
-
-sys.stdout.reconfigure(line_buffering=True)
+from common import Dataset, ScrapeError, get
 
 CITIES = [
     {"city": "Dhaka", "division": "Dhaka", "lat": 23.8103, "lon": 90.4125},
@@ -38,7 +33,6 @@ def aqi_category(val):
     return "Hazardous"
 
 def fetch_aqi():
-    rows = []
     lats = ",".join(str(c["lat"]) for c in CITIES)
     lons = ",".join(str(c["lon"]) for c in CITIES)
     url = (
@@ -48,54 +42,29 @@ def fetch_aqi():
         f"&timezone=Asia%2FDhaka"
     )
 
-    try:
-        r = requests.get(url, timeout=15)
-        r.raise_for_status()
-        data = r.json()
+    data = get(url).json()
+    if len(data) != len(CITIES):
+        raise ScrapeError(f"open-meteo returned {len(data)} of {len(CITIES)} cities")
 
-        for idx, c in enumerate(CITIES):
-            item = data[idx] if isinstance(data, list) else data
-            curr = item.get("current", {})
-            aqi = curr.get("us_aqi")
-            rows.append({
-                "city": c["city"],
-                "division": c["division"],
-                "us_aqi": aqi,
-                "category": aqi_category(aqi),
-                "pm2_5_ugm3": curr.get("pm2_5"),
-                "pm10_ugm3": curr.get("pm10"),
-                "no2_ugm3": curr.get("nitrogen_dioxide"),
-                "o3_ugm3": curr.get("ozone")
-            })
-    except Exception as e:
-        print(f"air quality fetch error -> {e}")
-
-    return rows
+    rows = []
+    for c, item in zip(CITIES, data):
+        curr = item["current"]
+        rows.append({
+            "city": c["city"],
+            "division": c["division"],
+            "us_aqi": curr["us_aqi"],
+            "category": aqi_category(curr["us_aqi"]),
+            "pm2_5_ugm3": curr["pm2_5"],
+            "pm10_ugm3": curr["pm10"],
+            "no2_ugm3": curr["nitrogen_dioxide"],
+            "o3_ugm3": curr["ozone"]
+        })
+    return {"observed_at": data[0]["current"]["time"] + "+06:00", "cities": rows}
 
 def main():
-    os.makedirs("data", exist_ok=True)
-    out_path = "data/air_quality.json"
-
-    existing = {}
-    if os.path.exists(out_path):
-        try:
-            with open(out_path, "r", encoding="utf-8") as f:
-                existing = json.load(f)
-        except Exception:
-            existing = {}
-
-    rows = fetch_aqi() or existing.get("cities", [])
-
-    out = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
-        "total_cities": len(rows),
-        "cities": rows
-    }
-
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-
-    print(f"saved air quality for {len(rows)} cities")
+    ds = Dataset("air_quality.json", source="Open-Meteo (CAMS air quality model)")
+    air = ds.part("air_quality", fetch_aqi, lambda old: {k: old.get(k) for k in ("observed_at", "cities")})
+    return ds.save(total_cities=len(air["cities"] or []), **air)
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
