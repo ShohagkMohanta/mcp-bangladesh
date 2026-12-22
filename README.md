@@ -4,7 +4,7 @@
 
 Public data in Bangladesh is mostly locked inside scanned PDFs, broken Bijoy tables, or `.gov.bd` portals that time out outside local BDIX networks.
 
-This repo runs Python scrapers on GitHub Actions every 2 hours, cleans the output into static JSON files under `data/`, and serves them through a Cloudflare Worker supporting both MCP (JSON-RPC 2.0 over HTTP) and standard REST endpoints.
+This repo runs Python scrapers on GitHub Actions several times a day, cleans the output into static JSON files under `data/`, and serves them through a Cloudflare Worker supporting both MCP (JSON-RPC 2.0 over HTTP) and standard REST endpoints.
 
 * **Live server & REST API:** https://mcp.shohag.one
 * **Remote MCP endpoint:** `https://mcp.shohag.one/mcp`
