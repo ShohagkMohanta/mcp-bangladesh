@@ -1,19 +1,12 @@
-import json
-import os
+import io
 import re
 import sys
-import tempfile
-from datetime import datetime, timezone
-from urllib.parse import urljoin, urlparse, unquote
+from datetime import date, datetime
+from difflib import SequenceMatcher
+from urllib.parse import unquote, urljoin, urlparse
 import pdfplumber
-import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
-import urllib3
 from bs4 import BeautifulSoup
-
-sys.stdout.reconfigure(line_buffering=True)
-urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+from common import DHAKA_TZ, Dataset, ScrapeError, find_dates, get, iso_date, short_error, to_int, warn
 
 ROOT_URL = "https://dghs.gov.bd"
 
@@ -27,27 +20,25 @@ MEASLES_INDEX_URLS = [
     "https://dghs.gov.bd/views/latest-news?page=1&page_size=10",
 ]
 
-DENGUE_DIV_ORDER = [
-    "Dhaka", "Mymensingh", "Chattogram", "Khulna",
-    "Rajshahi", "Rangpur", "Barishal", "Sylhet"
-]
-
-MEASLES_DIV_ORDER = [
-    "Dhaka", "Sylhet", "Chattogram", "Rajshahi",
-    "Mymensingh", "Barishal", "Khulna", "Rangpur"
-]
-
-DIGIT_TRANS = str.maketrans(
-    "০১২৩৪৫৬৭৮৯०१२३४५६७८९٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵৬۷۸৯",
-    "0123456789012345678901234567890123456789",
-)
-
 IGNORE_URLS = [
     "new_acr", "csc.dghs", "286d104ce01942429e716d6f9c425cdf",
     "/2024/12/", "old.dghs.gov.bd", "2016_11_2015", "guide%20book"
 ]
 
-YEAR_NUMS = {datetime.now(timezone.utc).year, datetime.now(timezone.utc).year - 1}
+DIVISIONS = {
+    "Dhaka": "ঢাকা", "Mymensingh": "ময়মনসিংহ", "Chattogram": "চট্টগ্রাম", "Khulna": "খুলনা",
+    "Rajshahi": "রাজশাহী", "Rangpur": "রংপুর", "Barishal": "বরিশাল", "Sylhet": "সিলেট"
+}
+
+DENGUE_COLUMNS = [
+    "new_cases_24h", "new_deaths_24h", "total_admitted", "total_deaths", "total_discharged", "currently_admitted"
+]
+
+MEASLES_COLUMNS = [
+    "new_suspected_24h", "new_suspected_deaths_24h", "new_confirmed_24h", "new_confirmed_deaths_24h",
+    "admitted_24h", "discharged_24h", "total_suspected", "total_suspected_deaths",
+    "total_confirmed", "total_confirmed_deaths", "total_admitted", "total_discharged"
+]
 
 DISTRICT_SERIALS = {
     1: ("Dhaka", "Dhaka"), 2: ("Faridpur", "Dhaka"), 3: ("Faridpur", "Dhaka"),
@@ -80,23 +71,6 @@ DISTRICT_SERIALS = {
     79: ("Habiganj", "Sylhet"), 80: ("Moulvibazar", "Sylhet")
 }
 
-def get_http_client():
-    s = requests.Session()
-    s.headers.update({
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
-    })
-    retry = Retry(
-        total=2, connect=2, read=2, backoff_factor=1,
-        status_forcelist=[429, 500, 502, 503, 504],
-        allowed_methods=["HEAD", "GET", "OPTIONS"]
-    )
-    adapter = HTTPAdapter(max_retries=retry)
-    s.mount("https://", adapter)
-    s.mount("http://", adapter)
-    return s
-
-CLIENT = get_http_client()
-
 def clean_bn(text):
     if not text:
         return ""
@@ -116,60 +90,16 @@ def bn_consonants(text):
     stripped = re.sub(r"[^অ-ঔক-হ]", "", s)
     return re.sub(r"(.)\1+", r"\1", stripped)
 
-def parse_date_str(text):
-    if not text:
-        return ""
-    norm = clean_bn(text).translate(DIGIT_TRANS)
-    for d_s, m_s, y_s in re.findall(r"\b(\d{1,2})[-/.](\d{1,2})[-/.](\d{2,4})\b", norm):
-        d, m, y = int(d_s), int(m_s), int(y_s)
-        if d == 1 and m == 1:
-            continue
-        if 1 <= d <= 31 and 1 <= m <= 12:
-            return f"{d:02d}/{m:02d}/{y % 100:02d}"
-    return ""
-
-def parse_int_list(text):
-    if not text:
-        return []
-    norm = clean_bn(text).translate(DIGIT_TRANS)
-    norm = norm.replace("O", "0").replace("o", "0").replace("।", "")
-    norm = re.sub(r"(\d)\s*[,]\s*(\d)", r"\1\2", norm)
-    norm = re.sub(r"(\d)\s*-\s*(\d)", r"\1\2", norm)
-    return [int(n) for n in re.findall(r"\d+", norm)]
-
-def is_summary_row(text):
-    if not text:
-        return False
-    norm = clean_bn(text[:45])
-    cons = bn_consonants(norm)
-    if any(k in cons for k in ["সরবমট", "সবরমট", "বভগরমট", "বভগরসরবমট", "জলরমট"]):
-        return True
-    first = norm.split()[0] if norm.split() else ""
-    return bn_consonants(first) in ("মট", "সরবমট", "সবরমট") or "মোট" in first or "েমাট" in first
-
-def match_division(text):
-    if not text or is_summary_row(text):
+def bulletin_date(text):
+    today = datetime.now(DHAKA_TZ).date().isoformat()
+    dates = [d for d in find_dates(text) if d <= today]
+    if not dates:
         return None
-    cons = bn_consonants(text[:60])
-    if any(k in cons for k in ["লকসমতর", "সটকরপরসন"]):
-        return None
-    if "ঢক" in cons:
-        return "Dhaka"
-    if "সলট" in cons or "লট" in cons:
-        return "Sylhet"
-    if "চটগরম" in cons or "চটগ" in cons:
-        return "Chattogram"
-    if "রজসহ" in cons or "জসহ" in cons or "রজস" in cons:
-        return "Rajshahi"
-    if "মযমনসঙহ" in cons or "মযমন" in cons or "সঙহ" in cons:
-        return "Mymensingh"
-    if "বরসল" in cons or "রসল" in cons or "বসল" in cons or "বরল" in cons:
-        return "Barishal"
-    if "খলন" in cons:
-        return "Khulna"
-    if "রঙপর" in cons or "ঙপর" in cons or "ঙপ" in cons or "রঙপ" in cons:
-        return "Rangpur"
-    return None
+    title, published = dates[0], dates[-1]
+    # in january the title can still have the old year
+    if title[:4] != published[:4] and title[5:7] == published[5:7]:
+        return published[:4] + title[4:]
+    return title
 
 def valid_link(href):
     if not href or "javascript" in href.lower() or href.strip() == "#":
@@ -185,19 +115,11 @@ def download_pdf_bytes(url):
     if not url or any(b in url.lower() for b in IGNORE_URLS):
         return None
     try:
-        r = requests.get(
-            url,
-            headers={
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-                "Connection": "close"
-            },
-            timeout=(10, 25),
-            verify=False
-        )
-        if r.status_code == 200 and r.content.startswith(b"%PDF"):
-            return r.content
+        raw = get(url).content
+        if raw.startswith(b"%PDF"):
+            return raw
     except Exception as e:
-        print(f"pdf fetch skipped on {url} -> {e}")
+        print(f"pdf fetch skipped on {url} -> {short_error(e)}")
     return None
 
 def extract_pdf_links(html, base):
@@ -219,21 +141,19 @@ def resolve_detail_pdf(url, skip_pdfs, default_date):
         if url.lower().endswith(".pdf"):
             raw = download_pdf_bytes(url)
             return (url, default_date, raw) if raw else (None, "", None)
-        r = CLIENT.get(url, timeout=15, verify=False)
-        if r.status_code != 200:
-            return (None, "", None)
-        r_date = default_date or parse_date_str(r.text)
+        html = get(url).text
         found = [
-            u for u in extract_pdf_links(r.text, ROOT_URL)
+            u for u in extract_pdf_links(html, ROOT_URL)
             if u.lower() not in skip_pdfs and not any(b in u.lower() for b in IGNORE_URLS)
         ]
-        recent = [u for u in found if any(f"/{yr}/" in u for yr in YEAR_NUMS)]
+        year = datetime.now(DHAKA_TZ).year
+        recent = [u for u in found if f"/{year}/" in u or f"/{year - 1}/" in u]
         for candidate in recent + [u for u in found if u not in recent]:
             raw = download_pdf_bytes(candidate)
             if raw:
-                return (candidate, r_date, raw)
+                return (candidate, default_date or iso_date(html), raw)
     except Exception as e:
-        print(f"detail lookup error -> {e}")
+        print(f"detail lookup error -> {short_error(e)}")
     return (None, "", None)
 
 def iter_bulletins(index_urls, terms, exclude=None, limit=5):
@@ -243,10 +163,7 @@ def iter_bulletins(index_urls, terms, exclude=None, limit=5):
 
     for idx_url in index_urls:
         try:
-            r = CLIENT.get(idx_url, timeout=15, verify=False)
-            if r.status_code != 200:
-                continue
-            soup = BeautifulSoup(r.text, "html.parser")
+            soup = BeautifulSoup(get(idx_url).text, "html.parser")
             nav_pdfs = set()
             for nav in soup.find_all(["header", "nav", "footer"]):
                 for a in nav.find_all("a", href=True):
@@ -254,14 +171,16 @@ def iter_bulletins(index_urls, terms, exclude=None, limit=5):
                         nav_pdfs.add(urljoin(ROOT_URL, a["href"].strip()).lower())
 
             seen = set()
-            for tr in soup.find_all("tr"):
+            # dghs sometimes moves an old release to the top of the list
+            rows = sorted(soup.find_all("tr"), key=lambda tr: bulletin_date(tr.get_text(" ")) or "", reverse=True)
+            for tr in rows:
                 txt = tr.get_text(" ", strip=True)
                 txt_low = txt.lower()
                 if exclude and any(e in txt_low for e in exclude):
                     continue
                 if not any(t in txt_low for t in terms):
                     continue
-                r_date = parse_date_str(txt)
+                r_date = bulletin_date(txt)
                 pdfs, details = [], []
                 for a in tr.find_all("a", href=True):
                     href = a["href"].strip()
@@ -319,7 +238,7 @@ def iter_bulletins(index_urls, terms, exclude=None, limit=5):
                 if full in seen:
                     continue
                 seen.add(full)
-                r_date = parse_date_str(txt) or parse_date_str(decoded)
+                r_date = bulletin_date(txt) or bulletin_date(decoded)
                 p_url, p_date, raw = resolve_detail_pdf(full, nav_pdfs, r_date)
                 if p_url and raw and p_url.lower() not in seen_pdfs:
                     seen_pdfs.add(p_url.lower())
@@ -328,226 +247,137 @@ def iter_bulletins(index_urls, terms, exclude=None, limit=5):
                     if yielded >= limit:
                         return
         except Exception as e:
-            print(f"index scan error on {idx_url} -> {e}")
+            warn(f"dghs index error -> {short_error(e)}")
 
-def find_latest_bulletin(index_urls, terms):
-    return next(iter_bulletins(index_urls, terms, limit=1), (None, "", None))
+def match_divisions(rows):
+    names = {**DIVISIONS, "Total": "মোট"}
+    scores = []
+    for i, (label, _) in enumerate(rows):
+        key = re.sub(r".?ভগ$", "", bn_consonants(label))
+        for name, bangla in names.items():
+            scores.append((SequenceMatcher(None, key, bn_consonants(bangla)).ratio(), i, name))
+    found, used = {}, set()
+    for score, i, name in sorted(scores, reverse=True):
+        if score >= 0.5 and name not in found and i not in used:
+            found[name] = rows[i][1]
+            used.add(i)
+    names_left = [n for n in names if n not in found]
+    rows_left = [i for i in range(len(rows)) if i not in used]
+    if len(names_left) == len(rows_left) == 1:
+        found[names_left[0]] = rows[rows_left[0]][1]
+    return found
 
-def group_words_by_line(page, tol=4.2):
-    words = page.extract_words()
-    if not words:
-        return []
-    ordered = sorted(words, key=lambda w: (w["top"] + w["bottom"]) / 2.0)
-    lines = []
-    for w in ordered:
-        ymid = (w["top"] + w["bottom"]) / 2.0
-        matched = False
-        for line in lines:
-            if abs(ymid - line["y"]) <= tol:
-                line["words"].append(w)
-                line["y"] = sum((i["top"] + i["bottom"]) / 2.0 for i in line["words"]) / len(line["words"])
-                matched = True
-                break
-        if not matched:
-            lines.append({"y": ymid, "words": [w]})
-    lines.sort(key=lambda l: l["y"])
-    return [sorted(l["words"], key=lambda i: i["x0"]) for l in lines]
+def read_divisions(pages, columns):
+    best = {}
+    for page in pages:
+        for table in page.extract_tables():
+            rows = []
+            for row in table:
+                cells = [c for c in row if c]
+                nums = [to_int(c) for c in cells[-len(columns):]]
+                if len(cells) > len(columns) and None not in nums:
+                    rows.append((" ".join(cells[:-len(columns)]), nums))
+            found = match_divisions(rows)
+            if len(found) > len(best):
+                best = found
+    missing = [d for d in [*DIVISIONS, "Total"] if d not in best]
+    if missing:
+        raise ScrapeError(f"division table not found, missing {', '.join(missing)}")
+    for i, total in enumerate(best["Total"]):
+        added = sum(best[d][i] for d in DIVISIONS)
+        if abs(added - total) > max(2, total * 0.01):
+            raise ScrapeError(f"{columns[i]}: divisions add up to {added}, bulletin says {total}")
+    return {d: dict(zip(columns, best[d])) for d in DIVISIONS}
 
-def split_line_tokens(words, width):
-    left = [w for w in words if w["x0"] < width * 0.19]
-    s_nums = parse_int_list(" ".join(w["text"] for w in left))
-    serial = s_nums[0] if (s_nums and 1 <= s_nums[0] <= 85) else None
+def read_districts(pages):
+    totals, city, country, current = {}, None, None, None
+    for page in pages:
+        for table in page.extract_tables():
+            for row in table:
+                nums = [to_int(c) for c in row[-7:]]
+                if len(row) != 11 or None in nums:
+                    continue
+                if row[2] is None:
+                    city, country = city or nums, nums
+                    continue
+                # medical college rows have no serial, they belong to the district above
+                serial = to_int(row[1])
+                if serial and serial not in DISTRICT_SERIALS:
+                    raise ScrapeError(f"unknown district serial {serial}")
+                current = DISTRICT_SERIALS.get(serial, current)
+                totals[current] = [a + b for a, b in zip(totals.get(current, [0] * 7), nums)]
 
-    bn_words = [
-        w for w in words
-        if w["x0"] < width * 0.62 and re.search(r"[অ-হড়ঢ়য়]", clean_bn(w["text"]))
-    ]
-    label = clean_bn(" ".join(w["text"] for w in bn_words)) if bn_words else ""
+    if len(totals) != 64 or not city:
+        raise ScrapeError(f"found {len(totals)} of 64 districts")
+    for i, key in ((3, "total_admitted"), (4, "total_deaths")):
+        compare(key, sum(n[i] for n in [city, *totals.values()]), country[i])
 
-    max_x1 = max((w["x1"] for w in bn_words), default=width * 0.35)
-    split_x = max(max_x1 - 2.0, width * 0.36)
-    nums = parse_int_list(" ".join(w["text"] for w in words if w["x0"] >= split_x))
-    return (serial, label, nums)
-
-def unpack_dengue_nums(nums):
-    if not nums or len(nums) < 2:
-        return None
-    total_adm = max(nums)
-    if total_adm == 0 or total_adm > 500000:
-        return None
-    idx = nums.index(total_adm)
-    before = nums[:idx]
-    after = nums[idx + 1:]
-    new_24h = max(before) if before else 0
-
-    if not after:
-        deaths, active = 0, 0
-    elif len(after) >= 3:
-        deaths, active = after[0], after[-1]
-    elif len(after) == 2:
-        a, b = after[0], after[1]
-        if a < b and b >= total_adm * 0.5:
-            deaths = a
-            active = max(0, total_adm - a - b)
-        else:
-            deaths = max(0, total_adm - a - b) if abs((a + b) - total_adm) <= 25 else 0
-            active = b
-    else:
-        a = after[0]
-        deaths = 0
-        active = max(0, total_adm - a) if a >= total_adm * 0.5 else a
+    def stats(nums):
+        return {
+            "new_cases_24h": nums[2],
+            "currently_admitted": nums[6],
+            "total_admitted": nums[3],
+            "total_deaths": nums[4],
+            "total_discharged": nums[5]
+        }
 
     return {
-        "new_cases_24h": new_24h,
-        "currently_admitted": active,
-        "total_admitted": total_adm,
-        "total_deaths": deaths
+        "dhaka_city": stats(city),
+        "districts": [{"district": d, "division": v, **stats(nums)} for (d, v), nums in totals.items()]
     }
+
+def compare(label, added, official):
+    if abs(added - official) > max(2, official * 0.005):
+        raise ScrapeError(f"{label}: districts add up to {added}, bulletin says {official}")
+
+def add_up(data):
+    divisions = {}
+    for name in DIVISIONS:
+        rows = [d for d in data["districts"] if d["division"] == name]
+        if name == "Dhaka":
+            rows.append(data["dhaka_city"])
+        divisions[name] = {key: sum(r[key] for r in rows) for key in data["dhaka_city"]}
+    return divisions
+
+def check_districts(data, divisions):
+    added = add_up(data)
+    for div in divisions:
+        name = div["division"]
+        for key in ("total_admitted", "total_deaths"):
+            compare(f"{name} {key}", added[name][key], div[key])
+
+def as_list(divisions):
+    return [{"division": name, **stats} for name, stats in divisions.items()]
 
 def scrape_dengue():
-    pdf_url, rep_date, pdf_bytes = find_latest_bulletin(DENGUE_INDEX_URLS, ["ডেঙ্গু", "ডেংগু", "dengue"])
-    if not pdf_url or not pdf_bytes:
-        print("no live dengue pdf found")
-        return None
-
+    bulletins = iter_bulletins(DENGUE_INDEX_URLS, ["ডেঙ্গু", "ডেংগু", "dengue"], limit=1)
+    pdf_url, row_date, pdf_bytes = next(bulletins, (None, "", None))
+    if not pdf_bytes:
+        raise ScrapeError("no dengue bulletin found")
     print(f"parsing dengue pdf -> {pdf_url}")
-    tmp = None
-    try:
-        with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as f:
-            f.write(pdf_bytes)
-            tmp = f.name
+    return parse_dengue(pdf_bytes, pdf_url, row_date)
 
-        divisions = {}
-        districts = {}
+def parse_dengue(pdf_bytes, pdf_url="", row_date=""):
+    with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
+        today = datetime.now(DHAKA_TZ).date().isoformat()
+        dates = [row_date, *find_dates(pdf.pages[0].extract_text())]
+        try:
+            districts = read_districts(pdf.pages)
+        except Exception as e:
+            districts = e
+        try:
+            divisions = read_divisions(pdf.pages, DENGUE_COLUMNS)
+        except ScrapeError:
+            # bulletins before 26-10-2026 have no division table
+            if isinstance(districts, Exception):
+                raise
+            divisions = add_up(districts)
 
-        with pdfplumber.open(tmp) as pdf:
-            if not pdf.pages:
-                return None
-            if not rep_date:
-                for p in pdf.pages[:2]:
-                    d = parse_date_str(p.extract_text() or "")
-                    if d:
-                        rep_date = d
-                        break
-
-            p1 = pdf.pages[0]
-            candidates = []
-            for words in group_words_by_line(p1, tol=4.5):
-                _, label, nums = split_line_tokens(words, p1.width)
-                if not label or len(nums) < 5:
-                    continue
-                if any(k in bn_consonants(label) for k in ["সরবমট", "সবরমট", "অদযবধ", "ভরতরগ"]):
-                    continue
-                tot_adm, tot_d, tot_rel, act_h = nums[-4], nums[-3], nums[-2], nums[-1]
-                if 50 <= tot_adm <= 100000 and abs((tot_adm - tot_d - tot_rel) - act_h) <= 10:
-                    pre = nums[:-4]
-                    c_24 = pre[0] if pre else 0
-                    d_24 = pre[1] if len(pre) >= 2 else 0
-                    candidates.append((match_division(label), {
-                        "new_cases_24h": c_24,
-                        "new_deaths_24h": d_24,
-                        "currently_admitted": act_h,
-                        "total_admitted": tot_adm,
-                        "total_deaths": tot_d
-                    }))
-
-            if len(candidates) == 8:
-                for i, (div_name, stats) in enumerate(candidates):
-                    key = div_name or DENGUE_DIV_ORDER[i]
-                    divisions[key] = stats
-            else:
-                for div_name, stats in candidates:
-                    if div_name:
-                        divisions[div_name] = stats
-
-            for p_idx in range(3, len(pdf.pages)):
-                page = pdf.pages[p_idx]
-                words = page.extract_words()
-                if not words:
-                    continue
-                pw = page.width
-                d_words = sorted([w for w in words if w["x0"] >= pw * 0.40], key=lambda w: (w["top"] + w["bottom"]) / 2.0)
-                l_words = [w for w in words if w["x0"] < pw * 0.40]
-
-                clusters = []
-                for w in d_words:
-                    yc = (w["top"] + w["bottom"]) / 2.0
-                    placed = False
-                    for c in clusters:
-                        if abs(yc - c["y"]) <= 3.6:
-                            c["words"].append(w)
-                            c["y"] = sum((i["top"] + i["bottom"]) / 2.0 for i in c["words"]) / len(c["words"])
-                            placed = True
-                            break
-                    if not placed:
-                        clusters.append({"y": yc, "words": [w]})
-
-                for c in sorted(clusters, key=lambda i: i["y"]):
-                    yc = c["y"]
-                    r_nums = parse_int_list(" ".join(w["text"] for w in sorted(c["words"], key=lambda i: i["x0"])))
-                    if len(r_nums) < 3 or any(yr in r_nums for yr in YEAR_NUMS) or max(r_nums) > 500000:
-                        continue
-                    near_labels = sorted([w for w in l_words if abs(((w["top"] + w["bottom"]) / 2.0) - yc) <= 8.5], key=lambda i: i["x0"])
-                    s_cands = []
-                    for w in near_labels:
-                        if pw * 0.08 <= w["x0"] <= pw * 0.30:
-                            s_cands.extend([n for n in parse_int_list(w["text"]) if 1 <= n <= 85])
-                    serial = s_cands[0] if s_cands else None
-                    label = clean_bn(" ".join(w["text"] for w in near_labels))
-                    if is_summary_row(label) or "জেলার" in label:
-                        continue
-                    if serial in DISTRICT_SERIALS:
-                        dist_name, div_name = DISTRICT_SERIALS[serial]
-                        parsed = unpack_dengue_nums(r_nums)
-                        if parsed:
-                            if dist_name not in districts:
-                                districts[dist_name] = {"district": dist_name, "division": div_name, **parsed}
-                            else:
-                                cur = districts[dist_name]
-                                cur["new_cases_24h"] += parsed["new_cases_24h"]
-                                cur["currently_admitted"] += parsed["currently_admitted"]
-                                cur["total_admitted"] += parsed["total_admitted"]
-                                cur["total_deaths"] += parsed["total_deaths"]
-
-        div_list = [{"division": k, **v} for k, v in divisions.items()]
-        return {
-            "report_date": rep_date,
-            "pdf_url": pdf_url,
-            "divisions": div_list,
-            "districts": list(districts.values())
-        }
-    except Exception as e:
-        print(f"dengue parse error -> {e}")
-        return None
-    finally:
-        if tmp and os.path.exists(tmp):
-            try:
-                os.remove(tmp)
-            except OSError:
-                pass
-
-def unpack_measles_nums(nums):
-    if len(nums) < 6:
-        return None
-    peak = max(nums)
-    if peak < 50 or peak > 195000:
-        return None
-    c_24 = nums[0]
-    adm = nums[-2]
-    rel = nums[-1]
-    if adm < 20 or adm > 160000:
-        return None
-    d_24 = nums[1] if (len(nums) >= 11 and nums[1] <= 10) else 0
-    tot_d = d_24
-    if len(nums) >= 8 and 0 <= nums[-5] < 5000:
-        tot_d = nums[-5]
     return {
-        "new_cases_24h": c_24,
-        "currently_admitted": max(0, adm - rel),
-        "total_suspected": peak,
-        "new_deaths_24h": d_24,
-        "total_deaths": tot_d
-    }
+        "report_date": max((d for d in dates if d and d <= today), default=None),
+        "pdf_url": pdf_url,
+        "divisions": as_list(divisions)
+    }, districts
 
 def is_measles_pdf(pdf):
     if not pdf.pages:
@@ -563,102 +393,67 @@ def is_measles_pdf(pdf):
     markers = ["হমসঙকরনত", "হমরগ", "সনদহজনকহম", "নসচতহম"]
     return any(m in cons for m in markers) or "measles" in low
 
-def scrape_measles():
+def parse_measles(pdf_bytes, pdf_url="", row_date="", old=None):
+    with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
+        if not is_measles_pdf(pdf):
+            raise ScrapeError("not a measles bulletin")
+        divisions = read_divisions(pdf.pages, MEASLES_COLUMNS)
+
+    old = old or {}
+    if old.get("report_date") and row_date:
+        days = (date.fromisoformat(row_date) - date.fromisoformat(old["report_date"])).days
+        if days < 0:
+            raise ScrapeError(f"bulletin of {row_date} is older than the saved one")
+        # dghs printed the names in the wrong order on 19-12-2026
+        before = {d["division"]: d["total_suspected"] for d in old["divisions"]}
+        now = {name: d["total_suspected"] for name, d in divisions.items()}
+        lower = [n for n in now if now[n] < before[n] * 0.98]
+        moved = [n for n in now if min(before, key=lambda b: abs(before[b] - now[n])) != n]
+        if 0 < len(lower) < 8 and len(moved) > 1 and days <= 3:
+            raise ScrapeError(f"division names look swapped: {', '.join(moved)}")
+    return {"report_date": row_date or None, "pdf_url": pdf_url, "divisions": as_list(divisions)}
+
+def scrape_measles(old=None):
+    error = "no measles bulletin found"
     candidates = iter_bulletins(
         MEASLES_INDEX_URLS,
         ["হাম", "measles", "প্রেস রিলিজ", "প্রেস-রিলিজ"],
         exclude=["ডেঙ্গু", "ডেংগু", "dengue"],
         limit=6
     )
-
-    for pdf_url, rep_date, pdf_bytes in candidates:
+    for pdf_url, row_date, pdf_bytes in candidates:
         print(f"checking measles pdf -> {pdf_url}")
-        tmp = None
         try:
-            with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as f:
-                f.write(pdf_bytes)
-                tmp = f.name
-
-            divisions = {}
-            with pdfplumber.open(tmp) as pdf:
-                if not is_measles_pdf(pdf):
-                    print("skipping non-measles bulletin")
-                    continue
-
-                if not rep_date and pdf.pages:
-                    rep_date = parse_date_str(pdf.pages[0].extract_text() or "")
-
-                for page in pdf.pages:
-                    found = []
-                    for words in group_words_by_line(page, tol=4.2):
-                        line = clean_bn(" ".join(w["text"] for w in words))
-                        if not line or "%" in line or is_summary_row(line):
-                            continue
-                        nums = parse_int_list(line)
-                        if any(yr in nums for yr in YEAR_NUMS):
-                            continue
-                        parsed = unpack_measles_nums(nums)
-                        if parsed and nums[0] < 1000:
-                            found.append((match_division(line), parsed))
-                    if len(found) >= 8:
-                        for i, (div_name, stats) in enumerate(found[:8]):
-                            key = div_name if (div_name and div_name not in divisions) else MEASLES_DIV_ORDER[i]
-                            divisions[key] = stats
-                    else:
-                        for div_name, stats in found:
-                            if div_name and div_name not in divisions:
-                                divisions[div_name] = stats
-
-            if len(divisions) < 4:
-                print(f"skipping incomplete measles parse ({len(divisions)} divs)")
-                continue
-
-            return {
-                "report_date": rep_date,
-                "pdf_url": pdf_url,
-                "divisions": [{"division": k, **v} for k, v in divisions.items()]
-            }
+            return parse_measles(pdf_bytes, pdf_url, row_date, old)
         except Exception as e:
-            print(f"measles parse error -> {e}")
-        finally:
-            if tmp and os.path.exists(tmp):
-                try:
-                    os.remove(tmp)
-                except OSError:
-                    pass
-
-    print("no live measles pdf found")
-    return None
+            error = short_error(e)
+            print(f"skipped -> {error}")
+    raise ScrapeError(error)
 
 def main():
-    os.makedirs("data", exist_ok=True)
-    out_path = "data/dengue_live.json"
+    ds = Dataset("dengue_live.json", source="DGHS HEOC & Control Room")
+    old = ds.old.get("dengue", {})
+    district_keys = ["districts_report_date", "dhaka_city", "districts"]
+    districts = ScrapeError("no new dengue bulletin")
 
-    existing = {}
-    if os.path.exists(out_path):
-        try:
-            with open(out_path, "r", encoding="utf-8") as f:
-                existing = json.load(f)
-        except Exception:
-            existing = {}
+    def dengue():
+        nonlocal districts
+        summary, found = scrape_dengue()
+        if (summary["report_date"] or "") < (old.get("report_date") or ""):
+            raise ScrapeError(f"newest bulletin found is from {summary['report_date']}")
+        districts = found
+        return summary
 
-    dengue_data = scrape_dengue() or existing.get("dengue", {})
-    measles_data = scrape_measles() or existing.get("measles", {})
+    def dengue_districts():
+        if isinstance(districts, Exception):
+            raise districts
+        check_districts(districts, summary["divisions"])
+        return {"districts_report_date": summary["report_date"], **districts}
 
-    payload = {
-        "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
-        "source": "DGHS HEOC & Control Room",
-        "dengue": dengue_data,
-        "measles": measles_data
-    }
-
-    with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
-
-    d_divs = len(dengue_data.get("divisions", [])) if isinstance(dengue_data, dict) else 0
-    d_dists = len(dengue_data.get("districts", [])) if isinstance(dengue_data, dict) else 0
-    m_divs = len(measles_data.get("divisions", [])) if isinstance(measles_data, dict) else 0
-    print(f"saved dghs data: dengue ({d_divs} divs, {d_dists} districts), measles ({m_divs} divs)")
+    summary = ds.part("dengue", dengue, lambda _: {k: v for k, v in old.items() if k not in district_keys})
+    rows = ds.part("districts", dengue_districts, lambda _: {k: old.get(k) for k in district_keys})
+    measles = ds.part("measles", lambda: scrape_measles(ds.old.get("measles")), lambda prev: prev.get("measles", {}))
+    return ds.save(dengue={**summary, **rows}, measles=measles)
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
