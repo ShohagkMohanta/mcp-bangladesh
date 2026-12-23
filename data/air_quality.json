@@ -1,147 +1,147 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-22T19:39:03Z",
-  "checked_at": "2026-12-22T19:39:03Z",
+  "updated_at": "2026-12-23T00:30:59Z",
+  "checked_at": "2026-12-23T00:30:59Z",
   "stale": false,
   "error": null,
   "source": "Open-Meteo (CAMS air quality model)",
   "total_cities": 13,
-  "observed_at": "2026-12-23T01:00+06:00",
+  "observed_at": "2026-12-23T06:00+06:00",
   "cities": [
     {
       "city": "Dhaka",
       "division": "Dhaka",
       "us_aqi": 159,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 85.4,
-      "pm10_ugm3": 86.8,
-      "no2_ugm3": 28.3,
-      "o3_ugm3": 42.0
+      "pm2_5_ugm3": 80.3,
+      "pm10_ugm3": 81.7,
+      "no2_ugm3": 31.3,
+      "o3_ugm3": 24.0
     },
     {
       "city": "Narayanganj",
       "division": "Dhaka",
       "us_aqi": 166,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 83.4,
-      "pm10_ugm3": 84.8,
-      "no2_ugm3": 36.9,
-      "o3_ugm3": 46.0
+      "pm2_5_ugm3": 74.7,
+      "pm10_ugm3": 75.7,
+      "no2_ugm3": 28.9,
+      "o3_ugm3": 34.0
     },
     {
       "city": "Gazipur",
       "division": "Dhaka",
       "us_aqi": 159,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 85.4,
-      "pm10_ugm3": 86.8,
-      "no2_ugm3": 28.3,
-      "o3_ugm3": 42.0
+      "pm2_5_ugm3": 80.3,
+      "pm10_ugm3": 81.7,
+      "no2_ugm3": 31.3,
+      "o3_ugm3": 24.0
     },
     {
       "city": "Chattogram",
       "division": "Chattogram",
-      "us_aqi": 132,
+      "us_aqi": 150,
       "category": "Unhealthy for Sensitive Groups",
-      "pm2_5_ugm3": 59.8,
-      "pm10_ugm3": 61.2,
-      "no2_ugm3": 15.0,
-      "o3_ugm3": 86.0
+      "pm2_5_ugm3": 58.1,
+      "pm10_ugm3": 59.8,
+      "no2_ugm3": 18.0,
+      "o3_ugm3": 47.0
     },
     {
       "city": "Rajshahi",
       "division": "Rajshahi",
-      "us_aqi": 187,
+      "us_aqi": 188,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 168.6,
-      "pm10_ugm3": 170.9,
-      "no2_ugm3": 40.3,
-      "o3_ugm3": 35.0
+      "pm2_5_ugm3": 115.0,
+      "pm10_ugm3": 116.6,
+      "no2_ugm3": 16.4,
+      "o3_ugm3": 49.0
     },
     {
       "city": "Bogura",
       "division": "Rajshahi",
-      "us_aqi": 172,
+      "us_aqi": 175,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 119.7,
-      "pm10_ugm3": 121.5,
-      "no2_ugm3": 24.0,
-      "o3_ugm3": 45.0
+      "pm2_5_ugm3": 105.9,
+      "pm10_ugm3": 107.3,
+      "no2_ugm3": 20.8,
+      "o3_ugm3": 32.0
     },
     {
       "city": "Naogaon",
       "division": "Rajshahi",
-      "us_aqi": 179,
+      "us_aqi": 183,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 131.3,
-      "pm10_ugm3": 133.6,
-      "no2_ugm3": 22.8,
-      "o3_ugm3": 48.0
+      "pm2_5_ugm3": 114.6,
+      "pm10_ugm3": 116.2,
+      "no2_ugm3": 18.5,
+      "o3_ugm3": 36.0
     },
     {
       "city": "Sylhet",
       "division": "Sylhet",
-      "us_aqi": 159,
+      "us_aqi": 155,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 100.4,
-      "pm10_ugm3": 104.5,
-      "no2_ugm3": 32.3,
-      "o3_ugm3": 50.0
+      "pm2_5_ugm3": 78.9,
+      "pm10_ugm3": 81.7,
+      "no2_ugm3": 28.9,
+      "o3_ugm3": 22.0
     },
     {
       "city": "Khulna",
       "division": "Khulna",
-      "us_aqi": 166,
+      "us_aqi": 167,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 117.3,
-      "pm10_ugm3": 119.0,
-      "no2_ugm3": 29.0,
+      "pm2_5_ugm3": 84.5,
+      "pm10_ugm3": 85.2,
+      "no2_ugm3": 17.0,
       "o3_ugm3": 50.0
     },
     {
       "city": "Barishal",
       "division": "Barishal",
-      "us_aqi": 164,
+      "us_aqi": 167,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 85.4,
-      "pm10_ugm3": 87.3,
-      "no2_ugm3": 21.1,
-      "o3_ugm3": 53.0
+      "pm2_5_ugm3": 81.0,
+      "pm10_ugm3": 82.4,
+      "no2_ugm3": 19.6,
+      "o3_ugm3": 41.0
     },
     {
       "city": "Rangpur",
       "division": "Rangpur",
-      "us_aqi": 161,
+      "us_aqi": 166,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 95.9,
-      "pm10_ugm3": 101.0,
-      "no2_ugm3": 32.7,
-      "o3_ugm3": 31.0
+      "pm2_5_ugm3": 57.3,
+      "pm10_ugm3": 60.1,
+      "no2_ugm3": 19.4,
+      "o3_ugm3": 32.0
     },
     {
       "city": "Mymensingh",
       "division": "Mymensingh",
-      "us_aqi": 158,
+      "us_aqi": 157,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 93.4,
-      "pm10_ugm3": 98.0,
-      "no2_ugm3": 42.8,
-      "o3_ugm3": 22.0
+      "pm2_5_ugm3": 67.8,
+      "pm10_ugm3": 71.0,
+      "no2_ugm3": 27.6,
+      "o3_ugm3": 20.0
     },
     {
       "city": "Cumilla",
       "division": "Chattogram",
-      "us_aqi": 176,
+      "us_aqi": 175,
       "category": "Unhealthy",
-      "pm2_5_ugm3": 111.3,
-      "pm10_ugm3": 112.9,
-      "no2_ugm3": 46.5,
-      "o3_ugm3": 27.0
+      "pm2_5_ugm3": 98.7,
+      "pm10_ugm3": 99.9,
+      "no2_ugm3": 40.5,
+      "o3_ugm3": 16.0
     }
   ],
   "parts": {
     "air_quality": {
-      "updated_at": "2026-12-22T19:39:03Z",
+      "updated_at": "2026-12-23T00:30:59Z",
       "stale": false,
       "error": null
     }
