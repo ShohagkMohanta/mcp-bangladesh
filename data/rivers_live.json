@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-23T08:49:27Z",
-  "checked_at": "2026-12-23T08:49:27Z",
+  "updated_at": "2026-12-23T17:19:42Z",
+  "checked_at": "2026-12-23T17:19:42Z",
   "stale": false,
   "error": null,
   "source": "FFWC / BWDB",
@@ -393,7 +393,7 @@
       "water_level_m": 7.68,
       "margin_m": 4.52,
       "recorded_at": "2026-12-15T15:00+06:00",
-      "status": "NORMAL"
+      "status": "OLD_READING"
     },
     {
       "river": "Atrai",
@@ -800,7 +800,7 @@
       "water_level_m": 0.56,
       "margin_m": 3.19,
       "recorded_at": "2026-12-15T15:00+06:00",
-      "status": "NORMAL"
+      "status": "OLD_READING"
     },
     {
       "river": "Madaripur Beel Route",
@@ -1410,7 +1410,7 @@
   ],
   "parts": {
     "readings": {
-      "updated_at": "2026-12-23T08:49:27Z",
+      "updated_at": "2026-12-23T17:19:42Z",
       "stale": false,
       "error": null
     }

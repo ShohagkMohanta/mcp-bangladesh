@@ -1,13 +1,20 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-23T08:49:45Z",
-  "checked_at": "2026-12-23T08:49:56Z",
+  "updated_at": "2026-12-23T17:19:57Z",
+  "checked_at": "2026-12-23T17:20:09Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের পরিকল্পনা ও উন্নয়ন উইং এর দু'জন কর্মকর্তার বিদেশ ভ্রমণাদেশ",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/3887570a-8bc7-4d05-a835-42714c478234.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -56,13 +63,6 @@
       "title": "সারাদেশে ২০২৭ শিক্ষাবর্ষের বিনামূল্যে পাঠ্যপুস্তক বিতরণ কার্যক্রমের শুভ উদ্বোধন",
       "published_date": "2026-12-15",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/4adf0b5c-f6e1-485a-b9dc-31ac793474c5.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "icddr,b কর্তৃক নারায়ণগঞ্জ জেলার নির্বাচিত (রূপগঞ্জ, সোনারগাঁও ও বন্দর) তিনটি উপজেলায় একটি গবেষণা প্রকল্প বাস্তবায়ন সংক্রান্ত",
-      "published_date": "2026-12-13",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ba9a40d3-86f1-4e21-9ca2-8dcccad54854.pdf"
     },
     {
       "agency_code": "SHED",
@@ -179,6 +179,13 @@
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
+      "title": "বাংলাদেশ মেরিন একাডেমি বরিশাল, রংপুর, পাবনা এবং সিলেট- এর ঊর্ধ্বতন প্রকৌশলী প্রশিক্ষক এবং বাংলাদেশ মেরিন একাডেমি, চট্টগ্রাম এর শিক্ষা কর্মকর্তা (পদার্থবিদ্যা) পদে নিয়োগ পরীক্ষার ফলাফল।",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/6df1b374-5ec4-454d-9ec2-940d8f738738.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
       "title": "নিয়োগপত্র (সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর)",
       "published_date": "2026-12-20",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/8b12f42b-54a6-4d83-843f-ead725e74fe8.pdf"
@@ -224,13 +231,6 @@
       "title": "৫০ তম বিসিএস পরীক্ষার চূড়ান্ত ফলাফল",
       "published_date": "2026-12-15",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/1218a43f-5d21-48c4-87b2-5c5e850d25d8.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৯ (নয়) ক্যাটাগরি পদের যোগদান",
-      "published_date": "2026-09-09",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/8/fa85d2e8-6b26-465f-af24-19542dc177a4.pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-23T08:49:45Z",
+      "updated_at": "2026-12-23T17:19:57Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-23T08:49:47Z",
+      "updated_at": "2026-12-23T17:19:58Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-23T08:49:49Z",
+      "updated_at": "2026-12-23T17:20:00Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-23T08:49:51Z",
+      "updated_at": "2026-12-23T17:20:02Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-23T08:49:53Z",
+      "updated_at": "2026-12-23T17:20:06Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-23T08:49:56Z",
+      "updated_at": "2026-12-23T17:20:09Z",
       "stale": false,
       "error": null
     }
