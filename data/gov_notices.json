@@ -1,13 +1,20 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-23T00:31:11Z",
-  "checked_at": "2026-12-23T00:31:22Z",
+  "updated_at": "2026-12-23T08:49:45Z",
+  "checked_at": "2026-12-23T08:49:56Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "সারাদেশে ২০২৭ শিক্ষাবর্ষের মাদ্রাসা শিক্ষা প্রতিষ্ঠানে বিনামূল্যে পাঠ্যপুস্তক বিতরণ কার্যক্রমের শুভ উদ্বোধন।",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/e68a3b53-9c8c-4e1c-aa0b-44c90ca7c325.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -58,11 +65,18 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ba9a40d3-86f1-4e21-9ca2-8dcccad54854.pdf"
     },
     {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "‘বাংলাদেশ মানে’ ক্যাম্পেইন উপলক্ষ্যে রচনা প্রতিযোগিতা আয়োজন।",
-      "published_date": "2026-12-10",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/50081ece-47d3-489f-a447-aac02bcd5a5c.pdf"
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "Government Order (G.O) in Seoul, Korea (Replaced)",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/b70b1068-f37c-4289-9c91-61fa6b90cd8f.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "সরকারি/বেসরকারি নিম্নমাধ্যমিক, মাধ্যমিক, উচ্চ মাধ্যমিক এবং স্নাতক/স্নাতকোত্তর পর্যায়ের শিক্ষা প্রতিষ্ঠানসমূহের ২০২৭ শিক্ষাবর্ষের ছুটির তালিকা (সংশোধিত)",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/55ee5e88-c488-48ad-ba14-db5162b1f231.pdf"
     },
     {
       "agency_code": "SHED",
@@ -107,18 +121,18 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/2d64b7e5-b983-4b6a-8d37-673ff4c6f061.pdf"
     },
     {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Sajal Dhar (15732), Passport No: [removed], Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Patiya Government College, Chattogram has been granted ExBangladesh leave",
-      "published_date": "2026-12-17",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f484041d-0b05-498c-bb88-183eb6fc8ef4.pdf"
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
+      "title": "Training in Budgeting and Accounting System (TIBAS)” শীর্ষক ৪০তম ব্যাচের প্রশিক্ষণ কোর্সে অংশগ্রহণের জন্য কর্মকর্তা মনোনয়ন।",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/1f6111f5-8d14-43f2-885f-29f7e27bd640.pdf"
     },
     {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Shyeda Shamima Sultana (17765), Passport No: [removed], Associate Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Government Zaheda Safir Women’s College, Jamalpur Ex-Bangladesh leave",
-      "published_date": "2026-12-17",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/7fb2a679-6eea-41cb-bd44-9266037a589f.pdf"
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
+      "title": "Permission for Employment under lien of Mrs Pranati Biswas.",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/d376b8f0-aa44-4b4a-b20e-c06c52ab7164.pdf"
     },
     {
       "agency_code": "MOF",
@@ -161,27 +175,6 @@
       "title": "Emergency Return Passage সুবিধা সংক্রান্ত।",
       "published_date": "2026-12-15",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/e6b725ec-3048-42f6-b07d-d3cb7253fae2.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "হিসাব মহানিয়ন্ত্রক এর কার্যালয়ের রাজস্বখাতভুক্ত জনাব মোস্তফা নুরুন্নবি শাকিল, সিস্টেম এনালিস্ট (গ্রেড-৫) পদে নিয়োগ প্রদান।",
-      "published_date": "2026-12-14",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/1b5ef3e2-139b-4de4-a6d5-fc56027d156e.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "হিসাব মহানিয়ন্ত্রক এর কার্যালয়ের রাজস্বখাতভুক্ত ২ জন কর্মকর্তাকে রক্ষণাবেক্ষণ প্রকৌশলী (গ্রেড-৬) পদে নিয়োগ প্রদান।",
-      "published_date": "2026-12-14",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/eacf2fc2-25c9-4e29-b3b2-83055096c105.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "স্বরাষ্ট্র মন্ত্রণালয়ের অধীন ন্যাশনাল টেলিকমিউনিকেশন মনিটরিং সেন্টার এর জুনিয়র ইঞ্জিনিয়ার ট্রান্সমিশন (গ্রেড-৯) পদের লিখিত পরীক্ষায় উত্তীর্ণ প্রার্থীদের ফলাফল প্রকাশ",
-      "published_date": "2026-12-22",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/c71a7188-b383-4548-9cd0-9b00468f4871.pdf"
     },
     {
       "agency_code": "BPSC",
@@ -233,6 +226,27 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/1218a43f-5d21-48c4-87b2-5c5e850d25d8.pdf"
     },
     {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৯ (নয়) ক্যাটাগরি পদের যোগদান",
+      "published_date": "2026-09-09",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/8/fa85d2e8-6b26-465f-af24-19542dc177a4.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "লাইব্রেরীয়ান পদে পদোন্নতি সংক্রান্ত প্রজ্ঞাপন (৮১৬)",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/4b9a44f4-f46e-4387-b65c-bc48823d183a.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "বদলি/পদায়ন সংক্রান্ত অফিস আদেশ (৮১৫)",
+      "published_date": "2026-12-21",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/77dbc671-ed7d-4963-b342-7cbce5eee14a.pdf"
+    },
+    {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
       "title": "বদলি/পদায়ন সংক্রান্ত অফিস আদেশ (২৮৪)",
@@ -275,18 +289,18 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/80957f39-75ef-4188-b4ca-aead499e7d5e.pdf"
     },
     {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "প্রকল্প মূল্যায়ন কমিটি (পিইসি) সভার বিজ্ঞপ্তি - শিল্প ও শক্তি বিভাগ (৩৯০)",
-      "published_date": "2026-12-17",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/8e288dc4-71ce-45cf-9086-a28731a569fa.pdf"
+      "agency_code": "DPE",
+      "agency_name": "Directorate of Primary Education",
+      "title": "IPEMIS System এর নতুন Equipment Management System Module (EQMS)-এ সকল অফিস ও সরকারি প্রাথমিক বিদ্যালয়ের ICT Equipment সংক্রান্ত তথ্য সংযোজন প্রসঙ্গে।",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2026/11/96a1cf86-f18e-4e60-bee4-72a3d9709389.pdf"
     },
     {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "অভিযোগ প্রতিকার ব্যবস্থাপনা (GRS) সংক্রান্ত কর্মপরিকল্পনা বাস্তবায়ন এর জন্য জিআরএস সফটওয়্যার বিষয়ক সেমিনারে কর্মকর্তা মনোনয়ন(১০৩)",
-      "published_date": "2026-12-15",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/12c22ea8-724d-406c-b0bd-af1a654d83a3.pdf"
+      "agency_code": "DPE",
+      "agency_name": "Directorate of Primary Education",
+      "title": "সাপ্তাহিক ক্লাস রুটিন ও বার্ষিক পাঠ পরিকল্পনা-২০২৭",
+      "published_date": "2026-12-23",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2026/11/e8a09da0-5a82-41be-bde4-675d08cb9c79.pdf"
     },
     {
       "agency_code": "DPE",
@@ -329,50 +343,36 @@
       "title": "প্রাথমিক শিক্ষা পরিবারের পক্ষ থেকে দেশনেত্রী বেগম খালেদা জিয়া এঁর মৃত্যুতে গভীর শোক প্রকাশ",
       "published_date": "2025-12-30",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/c3c5ee564a8d4d359bb1815897e03a7b.pdf"
-    },
-    {
-      "agency_code": "DPE",
-      "agency_name": "Directorate of Primary Education",
-      "title": "সাবেক প্রধানমন্ত্রী বেগম খালেদা জিয়া এঁর মৃত্যুতে রাষ্টীয় শোক পালনের প্রজ্ঞাপন",
-      "published_date": "2025-12-30",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/3f2d00dd384741968352dc4addd373bc.pdf"
-    },
-    {
-      "agency_code": "DPE",
-      "agency_name": "Directorate of Primary Education",
-      "title": "সরকারি প্রাথমিক বিদ্যালয়ে \"সহকারী শিক্ষক নিয়োগ ২০২৫\" এর লিখিত পরীক্ষা গ্রহণ সংক্রান্ত সংবাদ বিজ্ঞপ্তি (সংশোধিত)",
-      "published_date": "2025-12-26",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/44d9b277fd5b4ebda84e27de46ef9646.pdf"
     }
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-23T00:31:11Z",
+      "updated_at": "2026-12-23T08:49:45Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-23T00:31:12Z",
+      "updated_at": "2026-12-23T08:49:47Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-23T00:31:14Z",
+      "updated_at": "2026-12-23T08:49:49Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-23T00:31:16Z",
+      "updated_at": "2026-12-23T08:49:51Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-23T00:31:19Z",
+      "updated_at": "2026-12-23T08:49:53Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-23T00:31:22Z",
+      "updated_at": "2026-12-23T08:49:56Z",
       "stale": false,
       "error": null
     }
