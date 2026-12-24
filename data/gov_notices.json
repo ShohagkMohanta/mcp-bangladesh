@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-23T22:58:43Z",
-  "checked_at": "2026-12-23T22:58:52Z",
+  "updated_at": "2026-12-24T06:07:52Z",
+  "checked_at": "2026-12-24T06:08:04Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
@@ -179,6 +179,13 @@
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
+      "title": "আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের আইন ও বিচার বিভাগের গ্রন্থাগারিক (৯ম গ্রেড) পদের ব্যবহারিক পরীক্ষার তারিখ ও সময়সূচি",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/95510ccd-ff1b-4b4f-91f8-b76ba8e416db.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
       "title": "বাংলাদেশ মেরিন একাডেমি বরিশাল, রংপুর, পাবনা এবং সিলেট- এর ঊর্ধ্বতন প্রকৌশলী প্রশিক্ষক এবং বাংলাদেশ মেরিন একাডেমি, চট্টগ্রাম এর শিক্ষা কর্মকর্তা (পদার্থবিদ্যা) পদে নিয়োগ পরীক্ষার ফলাফল।",
       "published_date": "2026-12-23",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/6df1b374-5ec4-454d-9ec2-940d8f738738.pdf"
@@ -226,11 +233,18 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/a029bb9b-67b6-4a81-99d1-58f92983b499.pdf"
     },
     {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "৫০ তম বিসিএস পরীক্ষার চূড়ান্ত ফলাফল",
-      "published_date": "2026-12-15",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/1218a43f-5d21-48c4-87b2-5c5e850d25d8.pdf"
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "একনেক সভার সিদ্ধান্ত অবহিতকরণ (৭৭১)",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/e7cf721b-6be5-4984-994a-6e2adca91905.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "০৮.১২.২০২৬ তারিখে একনেক সভার সিদ্ধান্ত অবহিতকরণ (৭৭০)",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/07a1b4cb-54f1-4f4b-928e-510c6af567dd.pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -273,20 +287,6 @@
       "title": "“ড্রাফট্সম্যান” পদে পদোন্নতি সংক্রান্ত অফিস আদেশ (৭৯৯)",
       "published_date": "2026-12-20",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/c29ec20d-6f59-4636-889a-ee33d73a6bc3.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "“অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক” পদে পদোন্নতি সংক্রান্ত অফিস আদেশ (৭৯৮)",
-      "published_date": "2026-12-20",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/faf125d8-867e-4f45-a73d-87ab54e6d682.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "ব্যক্তিগত কর্মকর্তা পদে পদোন্নতি সংক্রান্ত প্রজ্ঞাপন (৭৯৬)",
-      "published_date": "2026-12-20",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/80957f39-75ef-4188-b4ca-aead499e7d5e.pdf"
     },
     {
       "agency_code": "DPE",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-23T22:58:43Z",
+      "updated_at": "2026-12-24T06:07:52Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-23T22:58:45Z",
+      "updated_at": "2026-12-24T06:07:54Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-23T22:58:46Z",
+      "updated_at": "2026-12-24T06:07:56Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-23T22:58:48Z",
+      "updated_at": "2026-12-24T06:07:57Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-23T22:58:49Z",
+      "updated_at": "2026-12-24T06:08:00Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-23T22:58:52Z",
+      "updated_at": "2026-12-24T06:08:04Z",
       "stale": false,
       "error": null
     }
