@@ -1,13 +1,20 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-24T06:07:52Z",
-  "checked_at": "2026-12-24T06:08:04Z",
+  "updated_at": "2026-12-24T13:55:54Z",
+  "checked_at": "2026-12-24T13:56:02Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "ইউনিয়ন পরিষদ নির্বাচনকে প্রভাবমুক্ত রাখার লক্ষ্যে ইউনিয়ন পরিষদ (নির্বাচন আচরণ) বিধিমালা, ২০২৬ এর বিধি ২৪ যথাযথ প্রতিপালনে সংশ্লিষ্ট সকলকে নির্দেশনা প্রদান সংক্রান্ত।",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/53a4b9e6-f408-4241-96e2-96bbe26b617a.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -58,11 +65,18 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6f7cbaae-fa48-4572-8a41-9db20118ea81.pdf"
     },
     {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "সারাদেশে ২০২৭ শিক্ষাবর্ষের বিনামূল্যে পাঠ্যপুস্তক বিতরণ কার্যক্রমের শুভ উদ্বোধন",
-      "published_date": "2026-12-15",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/4adf0b5c-f6e1-485a-b9dc-31ac793474c5.pdf"
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "Dr. Begum Hadiatull Aziz (13693), Passport No: [removed], Associate Professor (History), Rajshahi College, Rajshahi has been granted Ex-Bangladesh leave",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f5858eea-48b6-4fea-ab00-7160c90c016c.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "Putul Chandra Barman (16212), Passport No: [removed], Associate Professor (English), OSD at the Directorate of Secondary and Higher Education (DSHE), Dhaka; Insitu: Rajbari Government Adarsha Mohila College, Rajbari has been granted Ex-Bangladesh leave",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/12abc74b-86fd-4295-b42a-255f74c4f6ab.pdf"
     },
     {
       "agency_code": "SHED",
@@ -105,20 +119,6 @@
       "title": "Nazmoon Ara (6993), Passport No: [removed], Professor (Chemistry), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Tongi Government College, Gazipur has been granted Ex-Bangladesh leave",
       "published_date": "2026-12-21",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/86c2f4f0-f0ed-43f8-a486-09551275efb0.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "প্রজ্ঞাপন বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তাগণকে পুনরাদেশ না দেয়া পর্যন্ত নিজ বেতন ও বেতনক্রমে তার নামের পাশে বর্ণিত পদ ও কর্মস্থলে বদলি/পদায়ন করা হলো",
-      "published_date": "2026-12-17",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/fe750a17-61c6-4457-bbc7-7272ee8d2ddd.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "জনাব হাছিনা আকতার, প্রধান শিক্ষক (ভারপ্রাপ্ত) মূলপদ: সহকারী প্রধান শিক্ষক ফরিদগঞ্জ আবিদুর রেজা পাইলট মডেল সরকারি উচ্চ বিদ্যালয, ফরিদঞ্জ, চাঁদপুর এর বহি:বাংলাদেশ ছুটি মঞ্জুর",
-      "published_date": "2026-12-17",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/2d64b7e5-b983-4b6a-8d37-673ff4c6f061.pdf"
     },
     {
       "agency_code": "MOF",
@@ -179,6 +179,27 @@
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
+      "title": "৫০তম বিসিএস পরীক্ষা-২০২৫ এর অধীন নন-ক্যাডার পদে চূড়ান্ত মনোনয়ন।",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/dfd0d3d6-2e3b-4eb9-b18b-ab6e6b02f52a.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "সাধারণ পুলের আওতায় নিয়োগযোগ্য বিভিন্ন মন্ত্রণালয়/বিভাগ/দপ্তর/অধিদপ্তর/পরিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল) (১০ম গ্রেড) ০২ জন প্রার্থীর মৌখিক পরীক্ষার তারিখ পুনঃনির্ধারণ প্রসঙ্গে।",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/67a9e82c-00cc-414d-93b1-f8d10ae976f8.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতালের ব্যক্তিগত কর্মকর্তা (১০ম গ্রেড) পদের সাঁট-লিপি ও কম্পিউটার মুদ্রাক্ষর গতি পরীক্ষার কেন্দ্র, সময়সূচি ও নির্দেশাবলি",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/a8e792bc-71d0-4c57-a3fe-b2569b6f46a1.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
       "title": "আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের আইন ও বিচার বিভাগের গ্রন্থাগারিক (৯ম গ্রেড) পদের ব্যবহারিক পরীক্ষার তারিখ ও সময়সূচি",
       "published_date": "2026-12-24",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/95510ccd-ff1b-4b4f-91f8-b76ba8e416db.pdf"
@@ -212,25 +233,25 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/4f4bde33-c7c4-45f5-b3b2-f8760b21a29b.pdf"
     },
     {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৩ (তিন) ক্যাটাগরির পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত প্রার্থীদের ফলাফল প্রকাশ।",
-      "published_date": "2026-12-17",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/e01785b3-4eb2-4b3c-b55d-4f7cf0839130.pdf"
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "পরিকল্পনা বিভাগের মাসিক সমন্বয় সভার নোটিশ (৪০৪)",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/ed549110-77ba-44ed-99d2-d0f189768c7a.pdf"
     },
     {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য অধিদপ্তরাধীন এমআইএস এর সিনিয়র কম্পিউটার অপারেটর (৯ম গ্রেড) পদে সরাসরি পন্থায় নিয়োগের লক্ষ্যে প্রার্থীদের লিখিত পরীক্ষা গ্রহণ",
-      "published_date": "2026-12-15",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/d6c7ba84-9b1b-4174-9c12-bce36544665e.pdf"
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "সমন্বয় সভার বিজ্ঞপ্তি - সাধারণ অর্থনীতি বিভাগ (৩৭)",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/23827861-9eab-4e85-9425-0abc09bf4dfa.pdf"
     },
     {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য প্রকৌশল অধিদপ্তরের “সহকারী স্থপতি” (৯ম গ্রেড) পদের অনলাইনে আবেদনকারী প্রার্থীদের লিখিত পরীক্ষার কেন্দ্র, সময়সূচি, আসন ব্যবস্থা ও নির্দেশনাবলী",
-      "published_date": "2026-12-15",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/a029bb9b-67b6-4a81-99d1-58f92983b499.pdf"
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "প্রশাসনিক কর্মকর্তা পদে পদোন্নতি সংক্রান্ত প্রজ্ঞাপন (৮২০)",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/6c8b9b01-ad12-42fa-93a6-c73e33839b25.pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -266,27 +287,6 @@
       "title": "বদলি/পদায়ন সংক্রান্ত অফিস আদেশ (২৮৪)",
       "published_date": "2026-12-21",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/cf6df4d7-81de-4ddb-9b1f-9a335382c3d4.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "সরকারি চাকরি থেকে অবসর প্রদান সংক্রান্ত অফিস আদেশ (২৮৩)",
-      "published_date": "2026-12-21",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/40dc3326-9d23-4927-9611-0e1c93509844.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "দক্ষতা নবায়ন প্রশিক্ষণ কোর্সের ৮ম ব্যাচে কর্মকর্তা/কর্মচারী মনোনয়ন (৩৪০)",
-      "published_date": "2026-12-20",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/272f1d2a-15f2-4f67-8fed-92f17008dca7.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "“ড্রাফট্সম্যান” পদে পদোন্নতি সংক্রান্ত অফিস আদেশ (৭৯৯)",
-      "published_date": "2026-12-20",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/c29ec20d-6f59-4636-889a-ee33d73a6bc3.pdf"
     },
     {
       "agency_code": "DPE",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-24T06:07:52Z",
+      "updated_at": "2026-12-24T13:55:54Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-24T06:07:54Z",
+      "updated_at": "2026-12-24T13:55:55Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-24T06:07:56Z",
+      "updated_at": "2026-12-24T13:55:57Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-24T06:07:57Z",
+      "updated_at": "2026-12-24T13:55:58Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-24T06:08:00Z",
+      "updated_at": "2026-12-24T13:56:00Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-24T06:08:04Z",
+      "updated_at": "2026-12-24T13:56:02Z",
       "stale": false,
       "error": null
     }

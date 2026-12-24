@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-24T06:08:06Z",
-  "checked_at": "2026-12-24T06:08:09Z",
+  "updated_at": "2026-12-24T13:56:07Z",
+  "checked_at": "2026-12-24T13:56:10Z",
   "stale": false,
   "error": null,
   "sources": [
@@ -9,6 +9,11 @@
     "Trading Corporation of Bangladesh (tcb.gov.bd)"
   ],
   "usd_bdt_reference_rates": [
+    {
+      "date": "2026-12-24",
+      "rate_11am_bdt": 125.3143,
+      "rate_5pm_bdt": 125.4673
+    },
     {
       "date": "2026-12-23",
       "rate_11am_bdt": 124.7507,
@@ -28,11 +33,6 @@
       "date": "2026-12-20",
       "rate_11am_bdt": 124.859,
       "rate_5pm_bdt": 124.8433
-    },
-    {
-      "date": "2026-12-17",
-      "rate_11am_bdt": 124.9347,
-      "rate_5pm_bdt": 124.9589
     }
   ],
   "cpi_inflation": [
@@ -53,6 +53,11 @@
   ],
   "tcb_daily_price_reports": [
     {
+      "date": "2026-12-24",
+      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/04eb583c-c031-484b-9948-45921cd6d288.pdf"
+    },
+    {
       "date": "2026-12-23",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/c1221584-700c-4574-910f-d23ca7cf0cec.pdf"
@@ -71,26 +76,21 @@
       "date": "2026-12-20",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/a3aa785d-9681-4cd2-b365-46ca966e98b1.pdf"
-    },
-    {
-      "date": "2026-12-19",
-      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/61b3070d-dc34-488e-8883-635a34e57dc7.pdf"
     }
   ],
   "parts": {
     "usd_bdt_reference_rates": {
-      "updated_at": "2026-12-24T06:08:06Z",
+      "updated_at": "2026-12-24T13:56:07Z",
       "stale": false,
       "error": null
     },
     "cpi_inflation": {
-      "updated_at": "2026-12-24T06:08:07Z",
+      "updated_at": "2026-12-24T13:56:08Z",
       "stale": false,
       "error": null
     },
     "tcb_daily_price_reports": {
-      "updated_at": "2026-12-24T06:08:09Z",
+      "updated_at": "2026-12-24T13:56:10Z",
       "stale": false,
       "error": null
     }
