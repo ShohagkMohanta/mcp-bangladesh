@@ -130,6 +130,22 @@ def test_late_bulletin_does_not_replace_a_newer_one(tmp_path, monkeypatch):
     assert saved["dengue"]["report_date"] == saved["dengue"]["districts_report_date"] == "2026-12-21"
     assert saved["dengue"]["pdf_url"] == "new.pdf" and len(saved["dengue"]["districts"]) == 64
 
+def test_measles_file_under_the_dengue_title(monkeypatch):
+    wrong, right = sample("measles.pdf"), sample("dengue.pdf")
+    with pytest.raises(ScrapeError):
+        dghs.parse_dengue(wrong)
+    bulletins = [("wrong.pdf", "2026-12-22", wrong), ("right.pdf", "2026-12-21", right)]
+    monkeypatch.setattr(dghs, "iter_bulletins", lambda *args: iter(bulletins))
+    summary, districts = dghs.scrape_dengue()
+    assert (summary["pdf_url"], summary["report_date"]) == ("right.pdf", "2026-12-21")
+    assert len(districts["districts"]) == 64
+
+def test_dengue_columns_in_the_wrong_order(monkeypatch):
+    columns = dghs.DENGUE_COLUMNS[2:] + dghs.DENGUE_COLUMNS[:2]
+    monkeypatch.setattr(dghs, "DENGUE_COLUMNS", columns)
+    with pytest.raises(ScrapeError):
+        dghs.parse_dengue(sample("dengue.pdf"))
+
 def test_old_release_on_top_of_the_list(monkeypatch):
     rows = [("(১০/১০/২০২৬) ২৩-১২-২০২৬", "old"), ("(২১/১২/২০২৬) ২১-১২-২০২৬", "new"), ("(২০/১২/২০২৬) ২০-১২-২০২৬", "yesterday")]
     html = "<table>" + "".join(f'<tr><td>প্রেস রিলিজ {dates}</td><td><a href="/{name}.pdf">দেখুন</a></td></tr>' for dates, name in rows)

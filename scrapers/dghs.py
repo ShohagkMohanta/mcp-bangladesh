@@ -274,9 +274,10 @@ def read_divisions(pages, columns):
             rows = []
             for row in table:
                 cells = [c for c in row if c]
-                nums = [to_int(c) for c in cells[-len(columns):]]
-                if len(cells) > len(columns) and None not in nums:
-                    rows.append((" ".join(cells[:-len(columns)]), nums))
+                label, nums = cells[:-len(columns)], [to_int(c) for c in cells[-len(columns):]]
+                # serial and name, a longer row is from another table
+                if len(label) in (1, 2) and None not in nums:
+                    rows.append((" ".join(label), nums))
             found = match_divisions(rows)
             if len(found) > len(best):
                 best = found
@@ -350,12 +351,15 @@ def as_list(divisions):
     return [{"division": name, **stats} for name, stats in divisions.items()]
 
 def scrape_dengue():
-    bulletins = iter_bulletins(DENGUE_INDEX_URLS, ["ডেঙ্গু", "ডেংগু", "dengue"], limit=1)
-    pdf_url, row_date, pdf_bytes = next(bulletins, (None, "", None))
-    if not pdf_bytes:
-        raise ScrapeError("no dengue bulletin found")
-    print(f"parsing dengue pdf -> {pdf_url}")
-    return parse_dengue(pdf_bytes, pdf_url, row_date)
+    for pdf_url, row_date, pdf_bytes in iter_bulletins(DENGUE_INDEX_URLS, ["ডেঙ্গু", "ডেংগু", "dengue"]):
+        print(f"checking dengue pdf -> {pdf_url}")
+        with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
+            measles = is_measles_pdf(pdf)
+        if not measles:
+            return parse_dengue(pdf_bytes, pdf_url, row_date)
+        # dghs put the measles file under the dengue title on 24-12-2026
+        print("skipped -> measles bulletin")
+    raise ScrapeError("no dengue bulletin found")
 
 def parse_dengue(pdf_bytes, pdf_url="", row_date=""):
     with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
@@ -372,6 +376,11 @@ def parse_dengue(pdf_bytes, pdf_url="", row_date=""):
             if isinstance(districts, Exception):
                 raise
             divisions = add_up(districts)
+
+    for name, d in divisions.items():
+        patients = d["total_deaths"] + d["total_discharged"] + d["currently_admitted"]
+        if abs(patients - d["total_admitted"]) > max(10, d["total_admitted"] * 0.01):
+            raise ScrapeError(f"{name}: {patients} patients, bulletin says {d['total_admitted']}")
 
     return {
         "report_date": max((d for d in dates if d and d <= today), default=None),
