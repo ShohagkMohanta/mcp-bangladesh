@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-26T04:30:41Z",
-  "checked_at": "2026-12-26T04:30:53Z",
+  "updated_at": "2026-12-26T10:59:50Z",
+  "checked_at": "2026-12-26T11:00:02Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
@@ -67,6 +67,13 @@
     {
       "agency_code": "SHED",
       "agency_name": "Ministry of Education (SHED)",
+      "title": "৪৯ তম বিসিএস (বিশেষ) শিক্ষা ক্যাডারের একজন কর্মকর্তার পদায়ন",
+      "published_date": "2026-12-26",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/aedf080d-b13a-4207-ae25-b47b042e7cd0.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
       "title": "Dr. Begum Hadiatull Aziz (13693), Passport No: [removed], Associate Professor (History), Rajshahi College, Rajshahi has been granted Ex-Bangladesh leave",
       "published_date": "2026-12-24",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f5858eea-48b6-4fea-ab00-7160c90c016c.pdf"
@@ -112,13 +119,6 @@
       "title": "Kazi Arafat Hossain (14352), Passport No: [removed], Associate Professor (Political Science), Gopalganj Government College, Gopalganj has been granted Ex-Bangladesh leave",
       "published_date": "2026-12-21",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/ccae35fd-63ef-4793-a635-db420cf1725e.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Nazmoon Ara (6993), Passport No: [removed], Professor (Chemistry), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Tongi Government College, Gazipur has been granted Ex-Bangladesh leave",
-      "published_date": "2026-12-21",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/86c2f4f0-f0ed-43f8-a486-09551275efb0.pdf"
     },
     {
       "agency_code": "MOF",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-26T04:30:41Z",
+      "updated_at": "2026-12-26T10:59:50Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-26T04:30:43Z",
+      "updated_at": "2026-12-26T10:59:52Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-26T04:30:45Z",
+      "updated_at": "2026-12-26T10:59:54Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-26T04:30:46Z",
+      "updated_at": "2026-12-26T10:59:55Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-26T04:30:50Z",
+      "updated_at": "2026-12-26T10:59:59Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-26T04:30:53Z",
+      "updated_at": "2026-12-26T11:00:02Z",
       "stale": false,
       "error": null
     }
