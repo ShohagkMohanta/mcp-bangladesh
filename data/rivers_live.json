@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-26T02:22:09Z",
-  "checked_at": "2026-12-26T02:22:09Z",
+  "updated_at": "2026-12-26T04:26:55Z",
+  "checked_at": "2026-12-26T04:26:55Z",
   "stale": false,
   "error": null,
   "source": "FFWC / BWDB",
@@ -811,7 +811,7 @@
       "water_level_m": 0.42,
       "margin_m": 2.93,
       "recorded_at": "2026-12-18T09:00+06:00",
-      "status": "NORMAL"
+      "status": "OLD_READING"
     },
     {
       "river": "Kirtankhola",
@@ -1410,7 +1410,7 @@
   ],
   "parts": {
     "readings": {
-      "updated_at": "2026-12-26T02:22:09Z",
+      "updated_at": "2026-12-26T04:26:55Z",
       "stale": false,
       "error": null
     }

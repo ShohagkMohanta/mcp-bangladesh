@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "updated_at": "2026-12-25T21:20:47Z",
-  "checked_at": "2026-12-26T02:22:14Z",
+  "checked_at": "2026-12-26T04:27:01Z",
   "stale": true,
-  "error": "dengue: no dengue bulletin found; districts: no new dengue bulletin; measles: no measles bulletin found",
+  "error": "dengue: dghs.gov.bd returned 526; districts: no new dengue bulletin; measles: dghs.gov.bd returned 526",
   "source": "DGHS HEOC & Control Room",
   "dengue": {
     "report_date": "2026-12-23",
@@ -799,7 +799,7 @@
     "dengue": {
       "updated_at": "2026-12-25T21:20:47Z",
       "stale": true,
-      "error": "no dengue bulletin found"
+      "error": "dghs.gov.bd returned 526"
     },
     "districts": {
       "updated_at": "2026-12-25T21:20:47Z",
@@ -809,7 +809,7 @@
     "measles": {
       "updated_at": "2026-12-25T21:20:51Z",
       "stale": true,
-      "error": "no measles bulletin found"
+      "error": "dghs.gov.bd returned 526"
     }
   }
 }
