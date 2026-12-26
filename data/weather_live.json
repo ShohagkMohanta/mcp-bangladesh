@@ -1,19 +1,19 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-26T04:26:56Z",
-  "checked_at": "2026-12-26T04:26:58Z",
+  "updated_at": "2026-12-26T04:30:33Z",
+  "checked_at": "2026-12-26T04:30:35Z",
   "stale": false,
   "error": null,
   "source": "Open-Meteo (districts), Bangladesh Meteorological Department (bmd_stations)",
   "note": "BMD rain is for the 24 hours up to 6 AM on bmd_report_date.",
   "total_districts": 15,
-  "observed_at": "2026-12-26T10:15+06:00",
+  "observed_at": "2026-12-26T10:30+06:00",
   "districts": [
     {
       "district": "Dhaka",
       "division": "Dhaka",
-      "temp_c": 22.3,
-      "humidity_pct": 71,
+      "temp_c": 22.7,
+      "humidity_pct": 69,
       "current_rain_mm": 0.0,
       "wind_kmh": 2.0,
       "today_max_c": 24.8,
@@ -23,10 +23,10 @@
     {
       "district": "Chattogram",
       "division": "Chattogram",
-      "temp_c": 23.6,
-      "humidity_pct": 70,
+      "temp_c": 24.0,
+      "humidity_pct": 67,
       "current_rain_mm": 0.0,
-      "wind_kmh": 2.5,
+      "wind_kmh": 2.3,
       "today_max_c": 25.6,
       "today_min_c": 14.8,
       "today_rain_sum_mm": 0.0
@@ -34,10 +34,10 @@
     {
       "district": "Rajshahi",
       "division": "Rajshahi",
-      "temp_c": 21.2,
-      "humidity_pct": 71,
+      "temp_c": 21.7,
+      "humidity_pct": 69,
       "current_rain_mm": 0.0,
-      "wind_kmh": 3.0,
+      "wind_kmh": 3.3,
       "today_max_c": 24.5,
       "today_min_c": 14.1,
       "today_rain_sum_mm": 0.0
@@ -45,8 +45,8 @@
     {
       "district": "Bogura",
       "division": "Rajshahi",
-      "temp_c": 22.2,
-      "humidity_pct": 70,
+      "temp_c": 22.5,
+      "humidity_pct": 68,
       "current_rain_mm": 0.0,
       "wind_kmh": 2.4,
       "today_max_c": 24.5,
@@ -56,10 +56,10 @@
     {
       "district": "Naogaon",
       "division": "Rajshahi",
-      "temp_c": 21.9,
-      "humidity_pct": 68,
+      "temp_c": 22.3,
+      "humidity_pct": 66,
       "current_rain_mm": 0.0,
-      "wind_kmh": 1.8,
+      "wind_kmh": 1.9,
       "today_max_c": 24.8,
       "today_min_c": 14.0,
       "today_rain_sum_mm": 0.0
@@ -67,8 +67,8 @@
     {
       "district": "Sylhet",
       "division": "Sylhet",
-      "temp_c": 22.8,
-      "humidity_pct": 59,
+      "temp_c": 23.2,
+      "humidity_pct": 58,
       "current_rain_mm": 0.0,
       "wind_kmh": 1.5,
       "today_max_c": 25.6,
@@ -78,10 +78,10 @@
     {
       "district": "Sunamganj",
       "division": "Sylhet",
-      "temp_c": 22.1,
-      "humidity_pct": 63,
+      "temp_c": 22.6,
+      "humidity_pct": 61,
       "current_rain_mm": 0.0,
-      "wind_kmh": 1.0,
+      "wind_kmh": 0.6,
       "today_max_c": 24.9,
       "today_min_c": 14.1,
       "today_rain_sum_mm": 0.0
@@ -89,10 +89,10 @@
     {
       "district": "Khulna",
       "division": "Khulna",
-      "temp_c": 23.5,
-      "humidity_pct": 65,
+      "temp_c": 23.8,
+      "humidity_pct": 64,
       "current_rain_mm": 0.0,
-      "wind_kmh": 1.7,
+      "wind_kmh": 1.8,
       "today_max_c": 26.3,
       "today_min_c": 14.5,
       "today_rain_sum_mm": 0.0
@@ -100,10 +100,10 @@
     {
       "district": "Barishal",
       "division": "Barishal",
-      "temp_c": 22.8,
-      "humidity_pct": 71,
+      "temp_c": 23.1,
+      "humidity_pct": 69,
       "current_rain_mm": 0.0,
-      "wind_kmh": 5.0,
+      "wind_kmh": 4.9,
       "today_max_c": 25.1,
       "today_min_c": 16.1,
       "today_rain_sum_mm": 0.0
@@ -111,10 +111,10 @@
     {
       "district": "Rangpur",
       "division": "Rangpur",
-      "temp_c": 20.8,
-      "humidity_pct": 71,
+      "temp_c": 21.2,
+      "humidity_pct": 70,
       "current_rain_mm": 0.0,
-      "wind_kmh": 4.2,
+      "wind_kmh": 4.1,
       "today_max_c": 24.8,
       "today_min_c": 14.3,
       "today_rain_sum_mm": 0.0
@@ -122,10 +122,10 @@
     {
       "district": "Kurigram",
       "division": "Rangpur",
-      "temp_c": 21.0,
-      "humidity_pct": 74,
+      "temp_c": 21.5,
+      "humidity_pct": 72,
       "current_rain_mm": 0.0,
-      "wind_kmh": 5.3,
+      "wind_kmh": 5.4,
       "today_max_c": 24.7,
       "today_min_c": 14.5,
       "today_rain_sum_mm": 0.0
@@ -133,10 +133,10 @@
     {
       "district": "Mymensingh",
       "division": "Mymensingh",
-      "temp_c": 22.0,
-      "humidity_pct": 65,
+      "temp_c": 22.4,
+      "humidity_pct": 63,
       "current_rain_mm": 0.0,
-      "wind_kmh": 3.5,
+      "wind_kmh": 3.4,
       "today_max_c": 24.8,
       "today_min_c": 15.0,
       "today_rain_sum_mm": 0.0
@@ -144,10 +144,10 @@
     {
       "district": "Cumilla",
       "division": "Chattogram",
-      "temp_c": 23.6,
-      "humidity_pct": 61,
+      "temp_c": 23.9,
+      "humidity_pct": 60,
       "current_rain_mm": 0.0,
-      "wind_kmh": 2.4,
+      "wind_kmh": 2.0,
       "today_max_c": 25.8,
       "today_min_c": 14.2,
       "today_rain_sum_mm": 0.0
@@ -155,10 +155,10 @@
     {
       "district": "Feni",
       "division": "Chattogram",
-      "temp_c": 23.5,
-      "humidity_pct": 66,
+      "temp_c": 23.9,
+      "humidity_pct": 64,
       "current_rain_mm": 0.0,
-      "wind_kmh": 1.5,
+      "wind_kmh": 2.1,
       "today_max_c": 26.3,
       "today_min_c": 14.4,
       "today_rain_sum_mm": 0.0
@@ -166,10 +166,10 @@
     {
       "district": "Cox's Bazar",
       "division": "Chattogram",
-      "temp_c": 25.2,
-      "humidity_pct": 60,
+      "temp_c": 25.7,
+      "humidity_pct": 58,
       "current_rain_mm": 0.0,
-      "wind_kmh": 3.4,
+      "wind_kmh": 2.7,
       "today_max_c": 27.1,
       "today_min_c": 17.1,
       "today_rain_sum_mm": 0.0
@@ -588,12 +588,12 @@
   ],
   "parts": {
     "open_meteo": {
-      "updated_at": "2026-12-26T04:26:56Z",
+      "updated_at": "2026-12-26T04:30:33Z",
       "stale": false,
       "error": null
     },
     "bmd": {
-      "updated_at": "2026-12-26T04:26:58Z",
+      "updated_at": "2026-12-26T04:30:35Z",
       "stale": false,
       "error": null
     }

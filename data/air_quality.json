@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-26T04:26:59Z",
-  "checked_at": "2026-12-26T04:26:59Z",
+  "updated_at": "2026-12-26T04:30:36Z",
+  "checked_at": "2026-12-26T04:30:36Z",
   "stale": false,
   "error": null,
   "source": "Open-Meteo (CAMS air quality model)",
@@ -141,7 +141,7 @@
   ],
   "parts": {
     "air_quality": {
-      "updated_at": "2026-12-26T04:26:59Z",
+      "updated_at": "2026-12-26T04:30:36Z",
       "stale": false,
       "error": null
     }
