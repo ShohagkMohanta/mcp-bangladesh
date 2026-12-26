@@ -1,8 +1,10 @@
 import json
 import os
+import re
 import subprocess
 import sys
 from datetime import datetime, timezone
+from common import CONNECTION_ERRORS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCRAPERS = ["rivers", "weather", "air", "dghs", "catalog", "notices", "economy", "power"]
@@ -11,6 +13,8 @@ FILES = [
     "gov_notices.json", "economy_live.json", "power_grid.json"
 ]
 MAX_AGE_HOURS = 72
+# government sites can stay down for days
+MAX_DOWN_HOURS = 14 * 24
 
 def data_age():
     for name in FILES:
@@ -47,9 +51,12 @@ def check():
     failed = 0
     for name, part, hours, error in data_age():
         # river bulletins are rare in winter
-        if name != "rivers_live.json" and (hours is None or hours > MAX_AGE_HOURS):
-            print(f"::error::{name} {part} has no new data for {hours} hours ({error})")
-            failed = 1
+        if name == "rivers_live.json" or (hours is not None and hours <= MAX_AGE_HOURS):
+            continue
+        down = re.search(CONNECTION_ERRORS + r"|returned 5\d\d", error or "")
+        ok = down and hours is not None and hours <= MAX_DOWN_HOURS
+        print(f"::{'warning' if ok else 'error'}::{name} {part} has no new data for {hours} hours ({error})")
+        failed = failed or not ok
     return failed
 
 if __name__ == "__main__":

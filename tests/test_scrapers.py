@@ -14,6 +14,7 @@ import dghs
 import notices
 import power
 import rivers
+import run_all
 import weather
 from common import Dataset, ScrapeError, find_dates, iso_date
 
@@ -250,6 +251,26 @@ def test_bmd():
     assert data["bmd_report_date"] == "2026-12-22" and len(rows) == 51
     assert rows["Tetulia"]["min_c_today"] == 7.7 and rows["Tetulia"]["district"] == "Panchagarh"
     assert rows["Kutubdia"]["max_c_yesterday"] is None
+
+def test_dghs_site_is_down(monkeypatch):
+    def down(url):
+        raise ScrapeError("dghs.gov.bd returned 526")
+    monkeypatch.setattr(dghs, "get", down)
+    for scrape in (dghs.scrape_dengue, dghs.scrape_measles):
+        with pytest.raises(ScrapeError, match="526"):
+            scrape()
+
+@pytest.mark.parametrize("hours, error, failed", [
+    (5, "misc.bpdb.gov.bd timed out", False),
+    (82, "misc.bpdb.gov.bd timed out", False),
+    (82, "dghs.gov.bd returned 526", False),
+    (82, "bpdb page has no generation tables", True),
+    (400, "misc.bpdb.gov.bd timed out", True),
+    (None, "misc.bpdb.gov.bd timed out", True),
+])
+def test_when_old_data_fails_the_run(monkeypatch, hours, error, failed):
+    monkeypatch.setattr(run_all, "data_age", lambda: [("power_grid.json", "generation", hours, error)])
+    assert run_all.check() == failed
 
 def test_failed_source_keeps_old_data(tmp_path, monkeypatch):
     monkeypatch.setattr(common, "DATA_DIR", str(tmp_path))

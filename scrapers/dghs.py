@@ -160,6 +160,7 @@ def iter_bulletins(index_urls, terms, exclude=None, limit=5):
     exclude = [e.lower() for e in (exclude or [])]
     yielded = 0
     seen_pdfs = set()
+    errors = []
 
     for idx_url in index_urls:
         try:
@@ -248,6 +249,10 @@ def iter_bulletins(index_urls, terms, exclude=None, limit=5):
                         return
         except Exception as e:
             warn(f"dghs index error -> {short_error(e)}")
+            errors.append(e)
+
+    if len(errors) == len(index_urls):
+        raise errors[-1]
 
 def match_divisions(rows):
     names = {**DIVISIONS, "Total": "মোট"}

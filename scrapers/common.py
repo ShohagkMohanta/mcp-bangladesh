@@ -26,6 +26,8 @@ HEADERS = {
 BAD_CERT_HOSTS = (".gov.bd", ".bb.org.bd", ".oraclecloud15.com")
 unverified = set()
 
+CONNECTION_ERRORS = r"timed out|refused|reset by peer|unreachable|closed connection|not known"
+
 class ScrapeError(Exception):
     pass
 
@@ -65,7 +67,7 @@ def short_error(e):
     if isinstance(e, requests.exceptions.HTTPError):
         return f"{urlparse(e.response.url).hostname} returned {e.response.status_code}"
     if isinstance(e, requests.exceptions.RequestException) and e.request:
-        reason = re.search(r"timed out|refused|reset by peer|unreachable|closed connection|not known", str(e))
+        reason = re.search(CONNECTION_ERRORS, str(e))
         return f"{urlparse(e.request.url).hostname} {reason[0] if reason else type(e).__name__}"
     return str(e)[:200] or type(e).__name__
 
