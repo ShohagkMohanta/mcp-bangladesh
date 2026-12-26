@@ -448,7 +448,7 @@ def main():
     ds = Dataset("dengue_live.json", source="DGHS HEOC & Control Room")
     old = ds.old.get("dengue", {})
     district_keys = ["districts_report_date", "dhaka_city", "districts"]
-    districts = ScrapeError("no new dengue bulletin")
+    districts = None
 
     def dengue():
         nonlocal districts
@@ -459,6 +459,8 @@ def main():
         return summary
 
     def dengue_districts():
+        if ds.parts["dengue"]["stale"]:
+            raise ScrapeError(ds.parts["dengue"]["error"])
         if isinstance(districts, Exception):
             raise districts
         check_districts(districts, summary["divisions"])

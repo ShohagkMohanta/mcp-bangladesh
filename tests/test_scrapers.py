@@ -252,13 +252,14 @@ def test_bmd():
     assert rows["Tetulia"]["min_c_today"] == 7.7 and rows["Tetulia"]["district"] == "Panchagarh"
     assert rows["Kutubdia"]["max_c_yesterday"] is None
 
-def test_dghs_site_is_down(monkeypatch):
+def test_dghs_site_is_down(tmp_path, monkeypatch):
     def down(url):
         raise ScrapeError("dghs.gov.bd returned 526")
+    monkeypatch.setattr(common, "DATA_DIR", str(tmp_path))
     monkeypatch.setattr(dghs, "get", down)
-    for scrape in (dghs.scrape_dengue, dghs.scrape_measles):
-        with pytest.raises(ScrapeError, match="526"):
-            scrape()
+    assert dghs.main() == 1
+    parts = json.loads((tmp_path / "dengue_live.json").read_text())["parts"]
+    assert {p["error"] for p in parts.values()} == {"dghs.gov.bd returned 526"} and len(parts) == 3
 
 @pytest.mark.parametrize("hours, error, failed", [
     (5, "misc.bpdb.gov.bd timed out", False),
