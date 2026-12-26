@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "updated_at": "2026-12-25T21:20:47Z",
-  "checked_at": "2026-12-26T10:59:47Z",
+  "checked_at": "2026-12-26T17:41:52Z",
   "stale": true,
   "error": "dengue: dghs.gov.bd returned 526; districts: dghs.gov.bd returned 526; measles: dghs.gov.bd returned 526",
   "source": "DGHS HEOC & Control Room",
