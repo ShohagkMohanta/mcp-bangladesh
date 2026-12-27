@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-27T08:51:48Z",
-  "checked_at": "2026-12-27T08:51:57Z",
+  "updated_at": "2026-12-27T16:59:03Z",
+  "checked_at": "2026-12-27T16:59:15Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
@@ -179,6 +179,13 @@
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
+      "title": "সাধারণ পুলের আওতায় নিয়োগযোগ্য বিভিন্ন মন্ত্রণালয়/বিভাগ/দপ্তর/অধিদপ্তর/পরিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল) পদের ০৩ জন প্রার্থীর মৌখিক পরীক্ষার তারিখ পুনঃনির্ধারণ।",
+      "published_date": "2026-12-27",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/7bd0feef-7adb-4280-b12e-97365e75c6ed.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
       "title": "৫০তম বিসিএস পরীক্ষা-২০২৫ এর অধীন নন-ক্যাডার পদে চূড়ান্ত মনোনয়ন।",
       "published_date": "2026-12-24",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/dfd0d3d6-2e3b-4eb9-b18b-ab6e6b02f52a.pdf"
@@ -224,13 +231,6 @@
       "title": "নিয়োগপত্র (অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক)",
       "published_date": "2026-12-20",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/98a02b00-65be-48aa-a011-4eadbebaad52.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "নিয়োগপত্র (অফিস সহায়ক)",
-      "published_date": "2026-12-20",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/4f4bde33-c7c4-45f5-b3b2-f8760b21a29b.pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-27T08:51:48Z",
+      "updated_at": "2026-12-27T16:59:03Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-27T08:51:50Z",
+      "updated_at": "2026-12-27T16:59:05Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-27T08:51:52Z",
+      "updated_at": "2026-12-27T16:59:07Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-27T08:51:53Z",
+      "updated_at": "2026-12-27T16:59:09Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-27T08:51:55Z",
+      "updated_at": "2026-12-27T16:59:13Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-27T08:51:57Z",
+      "updated_at": "2026-12-27T16:59:15Z",
       "stale": false,
       "error": null
     }
