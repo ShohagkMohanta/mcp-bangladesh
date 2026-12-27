@@ -1,9 +1,9 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-25T21:20:47Z",
-  "checked_at": "2026-12-27T01:30:55Z",
-  "stale": true,
-  "error": "dengue: dghs.gov.bd returned 526; districts: dghs.gov.bd returned 526; measles: dghs.gov.bd returned 526",
+  "updated_at": "2026-12-27T08:51:44Z",
+  "checked_at": "2026-12-27T08:51:46Z",
+  "stale": false,
+  "error": null,
   "source": "DGHS HEOC & Control Room",
   "dengue": {
     "report_date": "2026-12-23",
@@ -797,19 +797,19 @@
   },
   "parts": {
     "dengue": {
-      "updated_at": "2026-12-25T21:20:47Z",
-      "stale": true,
-      "error": "dghs.gov.bd returned 526"
+      "updated_at": "2026-12-27T08:51:44Z",
+      "stale": false,
+      "error": null
     },
     "districts": {
-      "updated_at": "2026-12-25T21:20:47Z",
-      "stale": true,
-      "error": "dghs.gov.bd returned 526"
+      "updated_at": "2026-12-27T08:51:44Z",
+      "stale": false,
+      "error": null
     },
     "measles": {
-      "updated_at": "2026-12-25T21:20:51Z",
-      "stale": true,
-      "error": "dghs.gov.bd returned 526"
+      "updated_at": "2026-12-27T08:51:46Z",
+      "stale": false,
+      "error": null
     }
   }
 }

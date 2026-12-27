@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-27T01:30:57Z",
-  "checked_at": "2026-12-27T01:31:05Z",
+  "updated_at": "2026-12-27T08:51:48Z",
+  "checked_at": "2026-12-27T08:51:57Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
@@ -67,6 +67,13 @@
     {
       "agency_code": "SHED",
       "agency_name": "Ministry of Education (SHED)",
+      "title": "৪৬তম বিসিএস (সাধারণ শিক্ষা) ক্যাডারের প্রভাষক পদে পদায়ন",
+      "published_date": "2026-12-26",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/4f49474d-c258-448c-b8d3-fe8b3e6dd662.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
       "title": "৪৯ তম বিসিএস (বিশেষ) শিক্ষা ক্যাডারের একজন কর্মকর্তার পদায়ন",
       "published_date": "2026-12-26",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/aedf080d-b13a-4207-ae25-b47b042e7cd0.pdf"
@@ -112,13 +119,6 @@
       "title": "Md. Shoriful Islam (13459), Passport No. [removed], Associate Professor (English), Rajshahi Government City College, Rajshahi has been granted Ex-Bangladesh leave",
       "published_date": "2026-12-21",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/38438850-ed5d-4ade-b1d8-d654f48d0af2.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Kazi Arafat Hossain (14352), Passport No: [removed], Associate Professor (Political Science), Gopalganj Government College, Gopalganj has been granted Ex-Bangladesh leave",
-      "published_date": "2026-12-21",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/ccae35fd-63ef-4793-a635-db420cf1725e.pdf"
     },
     {
       "agency_code": "MOF",
@@ -235,6 +235,13 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "দক্ষতা নবায়ন প্রশিক্ষণ কোর্সের ৯ম ব্যাচে কর্মকর্তা/কর্মচারী মনোনয়ন (৩৫১)",
+      "published_date": "2026-12-27",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/b36b9ad3-3a48-4edf-96d1-0fee5bf71797.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "পরিকল্পনা বিভাগের মাসিক সমন্বয় সভার নোটিশ (৪০৪)",
       "published_date": "2026-12-24",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/ed549110-77ba-44ed-99d2-d0f189768c7a.pdf"
@@ -280,13 +287,6 @@
       "title": "বদলি/পদায়ন সংক্রান্ত অফিস আদেশ (৮১৫)",
       "published_date": "2026-12-21",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/77dbc671-ed7d-4963-b342-7cbce5eee14a.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "বদলি/পদায়ন সংক্রান্ত অফিস আদেশ (২৮৪)",
-      "published_date": "2026-12-21",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/cf6df4d7-81de-4ddb-9b1f-9a335382c3d4.pdf"
     },
     {
       "agency_code": "DPE",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-27T01:30:57Z",
+      "updated_at": "2026-12-27T08:51:48Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-27T01:30:59Z",
+      "updated_at": "2026-12-27T08:51:50Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-27T01:31:00Z",
+      "updated_at": "2026-12-27T08:51:52Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-27T01:31:01Z",
+      "updated_at": "2026-12-27T08:51:53Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-27T01:31:03Z",
+      "updated_at": "2026-12-27T08:51:55Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-27T01:31:05Z",
+      "updated_at": "2026-12-27T08:51:57Z",
       "stale": false,
       "error": null
     }
