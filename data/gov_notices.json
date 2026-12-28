@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-27T22:18:32Z",
-  "checked_at": "2026-12-27T22:18:44Z",
+  "updated_at": "2026-12-28T06:38:59Z",
+  "checked_at": "2026-12-28T06:39:09Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
@@ -179,48 +179,6 @@
     {
       "agency_code": "BPSC",
       "agency_name": "Bangladesh Public Service Commission",
-      "title": "সাধারণ পুলের আওতায় নিয়োগযোগ্য বিভিন্ন মন্ত্রণালয়/বিভাগ/দপ্তর/অধিদপ্তর/পরিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল) পদের ০৩ জন প্রার্থীর মৌখিক পরীক্ষার তারিখ পুনঃনির্ধারণ।",
-      "published_date": "2026-12-27",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/7bd0feef-7adb-4280-b12e-97365e75c6ed.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "৫০তম বিসিএস পরীক্ষা-২০২৫ এর অধীন নন-ক্যাডার পদে চূড়ান্ত মনোনয়ন।",
-      "published_date": "2026-12-24",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/dfd0d3d6-2e3b-4eb9-b18b-ab6e6b02f52a.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "সাধারণ পুলের আওতায় নিয়োগযোগ্য বিভিন্ন মন্ত্রণালয়/বিভাগ/দপ্তর/অধিদপ্তর/পরিদপ্তরের উপসহকারী প্রকৌশলী (সিভিল) (১০ম গ্রেড) ০২ জন প্রার্থীর মৌখিক পরীক্ষার তারিখ পুনঃনির্ধারণ প্রসঙ্গে।",
-      "published_date": "2026-12-24",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/67a9e82c-00cc-414d-93b1-f8d10ae976f8.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "জনপ্রশাসন মন্ত্রণালয়ের অধীন সরকারি কর্মচারী হাসপাতালের ব্যক্তিগত কর্মকর্তা (১০ম গ্রেড) পদের সাঁট-লিপি ও কম্পিউটার মুদ্রাক্ষর গতি পরীক্ষার কেন্দ্র, সময়সূচি ও নির্দেশাবলি",
-      "published_date": "2026-12-24",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/a8e792bc-71d0-4c57-a3fe-b2569b6f46a1.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "আইন, বিচার ও সংসদ বিষয়ক মন্ত্রণালয়ের আইন ও বিচার বিভাগের গ্রন্থাগারিক (৯ম গ্রেড) পদের ব্যবহারিক পরীক্ষার তারিখ ও সময়সূচি",
-      "published_date": "2026-12-24",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/95510ccd-ff1b-4b4f-91f8-b76ba8e416db.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "বাংলাদেশ মেরিন একাডেমি বরিশাল, রংপুর, পাবনা এবং সিলেট- এর ঊর্ধ্বতন প্রকৌশলী প্রশিক্ষক এবং বাংলাদেশ মেরিন একাডেমি, চট্টগ্রাম এর শিক্ষা কর্মকর্তা (পদার্থবিদ্যা) পদে নিয়োগ পরীক্ষার ফলাফল।",
-      "published_date": "2026-12-23",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/6df1b374-5ec4-454d-9ec2-940d8f738738.pdf"
-    },
-    {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
       "title": "নিয়োগপত্র (সাঁট-মুদ্রাক্ষরিক কাম কম্পিউটার অপারেটর)",
       "published_date": "2026-12-20",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/8b12f42b-54a6-4d83-843f-ead725e74fe8.pdf"
@@ -231,6 +189,48 @@
       "title": "নিয়োগপত্র (অফিস সহকারী কাম কম্পিউটার মুদ্রাক্ষরিক)",
       "published_date": "2026-12-20",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/98a02b00-65be-48aa-a011-4eadbebaad52.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "নিয়োগপত্র (অফিস সহায়ক)",
+      "published_date": "2026-12-20",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/4f4bde33-c7c4-45f5-b3b2-f8760b21a29b.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৩ (তিন) ক্যাটাগরির পদে অপেক্ষমান তালিকা হতে সুপারিশপ্রাপ্ত প্রার্থীদের ফলাফল প্রকাশ।",
+      "published_date": "2026-12-17",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/e01785b3-4eb2-4b3c-b55d-4f7cf0839130.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রণালয়ের স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য অধিদপ্তরাধীন এমআইএস এর সিনিয়র কম্পিউটার অপারেটর (৯ম গ্রেড) পদে সরাসরি পন্থায় নিয়োগের লক্ষ্যে প্রার্থীদের লিখিত পরীক্ষা গ্রহণ",
+      "published_date": "2026-12-15",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/d6c7ba84-9b1b-4174-9c12-bce36544665e.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "স্বাস্থ্য সেবা বিভাগের অধীন স্বাস্থ্য প্রকৌশল অধিদপ্তরের “সহকারী স্থপতি” (৯ম গ্রেড) পদের অনলাইনে আবেদনকারী প্রার্থীদের লিখিত পরীক্ষার কেন্দ্র, সময়সূচি, আসন ব্যবস্থা ও নির্দেশনাবলী",
+      "published_date": "2026-12-15",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/a029bb9b-67b6-4a81-99d1-58f92983b499.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "৫০ তম বিসিএস পরীক্ষার চূড়ান্ত ফলাফল",
+      "published_date": "2026-12-15",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/1218a43f-5d21-48c4-87b2-5c5e850d25d8.pdf"
+    },
+    {
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৯ (নয়) ক্যাটাগরি পদের যোগদান",
+      "published_date": "2026-09-09",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/8/fa85d2e8-6b26-465f-af24-19542dc177a4.pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-27T22:18:32Z",
+      "updated_at": "2026-12-28T06:38:59Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-27T22:18:33Z",
+      "updated_at": "2026-12-28T06:39:01Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-27T22:18:35Z",
+      "updated_at": "2026-12-28T06:39:02Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-27T22:18:37Z",
+      "updated_at": "2026-12-28T06:39:04Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-27T22:18:41Z",
+      "updated_at": "2026-12-28T06:39:07Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-27T22:18:44Z",
+      "updated_at": "2026-12-28T06:39:09Z",
       "stale": false,
       "error": null
     }
