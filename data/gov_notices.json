@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-28T19:03:25Z",
-  "checked_at": "2026-12-28T19:03:33Z",
+  "updated_at": "2026-12-29T02:59:54Z",
+  "checked_at": "2026-12-29T03:00:04Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-28T19:03:25Z",
+      "updated_at": "2026-12-29T02:59:54Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-28T19:03:26Z",
+      "updated_at": "2026-12-29T02:59:56Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-28T19:03:28Z",
+      "updated_at": "2026-12-29T02:59:58Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-28T19:03:30Z",
+      "updated_at": "2026-12-29T03:00:00Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-28T19:03:31Z",
+      "updated_at": "2026-12-29T03:00:02Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-28T19:03:33Z",
+      "updated_at": "2026-12-29T03:00:04Z",
       "stale": false,
       "error": null
     }
