@@ -1,13 +1,20 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-29T02:59:54Z",
-  "checked_at": "2026-12-29T03:00:04Z",
+  "updated_at": "2026-12-29T12:35:50Z",
+  "checked_at": "2026-12-29T12:36:02Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "৫৫তম শীতকালীন জাতীয় ক্রীড়া প্রতিযোগিতা ২০২৭ এর উপজেলা পর্যায়ের খেলা শেষে তথ্য প্রেরণ সংক্রান্ত।",
+      "published_date": "2026-12-29",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/731493e0-b9cc-460b-93ca-936d4cb22d51.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -56,13 +63,6 @@
       "title": "Assistant Director (General Administration), Directorate of Secondary and Higher Education Bangladesh, Dhaka has been Granted Ex-Bangladesh Leave.",
       "published_date": "2026-12-15",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/f132b7ff-8e55-4de6-b20b-b2af0eba9285.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "MPO EFT Bill Submit: মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরাধীন শিক্ষা প্রতিষ্ঠানের এমপিওভুক্ত শিক্ষক-কর্মচারীদের ডিসেম্বর-২০২৬ মাসের এমপিও এর অর্থ EFT-তে প্রেরণের লক্ষ্যে প্রতিষ্ঠান প্রধান কর্তৃক বিল সাবমিট সংক্রান্ত।",
-      "published_date": "2026-12-15",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6f7cbaae-fa48-4572-8a41-9db20118ea81.pdf"
     },
     {
       "agency_code": "SHED",
@@ -242,6 +242,13 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "প্রশাসনিক কর্মকর্তা পদে পদোন্নতি সংক্রান্ত প্রজ্ঞাপন (৮২০)",
+      "published_date": "2026-12-24",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/187535dc-bb1e-4c07-aaa8-953e99ea13eb.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "পরিকল্পনা বিভাগের মাসিক সমন্বয় সভার নোটিশ (৪০৪)",
       "published_date": "2026-12-24",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/ed549110-77ba-44ed-99d2-d0f189768c7a.pdf"
@@ -252,13 +259,6 @@
       "title": "সমন্বয় সভার বিজ্ঞপ্তি - সাধারণ অর্থনীতি বিভাগ (৩৭)",
       "published_date": "2026-12-24",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/23827861-9eab-4e85-9425-0abc09bf4dfa.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "প্রশাসনিক কর্মকর্তা পদে পদোন্নতি সংক্রান্ত প্রজ্ঞাপন (৮২০)",
-      "published_date": "2026-12-24",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/6c8b9b01-ad12-42fa-93a6-c73e33839b25.pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -287,6 +287,13 @@
       "title": "বদলি/পদায়ন সংক্রান্ত অফিস আদেশ (৮১৫)",
       "published_date": "2026-12-21",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/77dbc671-ed7d-4963-b342-7cbce5eee14a.pdf"
+    },
+    {
+      "agency_code": "DPE",
+      "agency_name": "Directorate of Primary Education",
+      "title": "সেবা প্রদান প্রতিশ্রুতি (সিটিজেনস চার্টার) ২০২৬ ত্রৈমাসিক তথ্যসহ সকল তথ্য হালনাগাদকরণ।",
+      "published_date": "2026-12-29",
+      "url": "https://dpe.gov.bd/pages/notices/সেবা-প্রদান-প্রতিশ্রুতি-সিটিজেনস-চার্টার-২০২৬-ত্রৈমাসিক-তথ্যসহ-সকল-তথ্য-হালনাগাদকরণ-01f3251e-6b33582519c09459721ae6c0"
     },
     {
       "agency_code": "DPE",
@@ -336,43 +343,36 @@
       "title": "উপজেলা প্রাইমারি এডুকেশন ট্রেনিং সেন্টার (ইউপিইটিসি), ঈশ্বরগঞ্জ, ময়মনসিংহ-এ কর্মরত ইন্সট্রাক্টর, শেখ মোকশেদা জামান এর শোকবার্তা প্রকাশ",
       "published_date": "2026-11-23",
       "url": "https://dpe.gov.bd/pages/notices/জনাব-আশীষ-চিরান-উপজেলা-প্রাথমিক-শিক্ষা-অফিসার-নাইক্ষংছড়ি-বান্দরবান-এর-শোকবার্তা-e2159bc3-6a6b3058ce042a1a7d12536f"
-    },
-    {
-      "agency_code": "DPE",
-      "agency_name": "Directorate of Primary Education",
-      "title": "সাবেক প্রধানমন্ত্রী বেগম খালেদা জিয়া এঁর মৃত্যুতে রাষ্টীয়ভাবে শোক পালনের কর্মসূচী থাকার কারণে আগামী ০২জানুয়ারি ২০২৬ তারিখ অনষ্ঠেয় “সরকারি প্রাথমিক বিদ্যালয়ে সহকারী শিক্ষক নিয়োগ ২০২৫” এর লিখিত পরীক্ষা আগামী ০৯ জানুয়ারি ২০২৬ (শুক্রবার) সকাল ১০:০০ ঘটিকা হতে ১১:৩০ ঘটিকা পর্যন্ত নির্ধারিত কেন্দ্রে অনুষ্ঠিত হবে।",
-      "published_date": "2025-12-30",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dpe/2024/12/fc04bff9b3fe4c988dcad2733b7fd310.pdf"
     }
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-29T02:59:54Z",
+      "updated_at": "2026-12-29T12:35:50Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-29T02:59:56Z",
+      "updated_at": "2026-12-29T12:35:52Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-29T02:59:58Z",
+      "updated_at": "2026-12-29T12:35:54Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-29T03:00:00Z",
+      "updated_at": "2026-12-29T12:35:56Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-29T03:00:02Z",
+      "updated_at": "2026-12-29T12:35:59Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-29T03:00:04Z",
+      "updated_at": "2026-12-29T12:36:02Z",
       "stale": false,
       "error": null
     }
