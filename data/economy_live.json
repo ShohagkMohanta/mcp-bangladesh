@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-30T11:55:22Z",
-  "checked_at": "2026-12-30T11:55:26Z",
+  "updated_at": "2026-12-30T19:34:29Z",
+  "checked_at": "2026-12-30T19:34:32Z",
   "stale": false,
   "error": null,
   "sources": [
@@ -9,6 +9,11 @@
     "Trading Corporation of Bangladesh (tcb.gov.bd)"
   ],
   "usd_bdt_reference_rates": [
+    {
+      "date": "2026-12-30",
+      "rate_11am_bdt": 125.5206,
+      "rate_5pm_bdt": 125.6855
+    },
     {
       "date": "2026-12-29",
       "rate_11am_bdt": 125.5113,
@@ -28,11 +33,6 @@
       "date": "2026-12-24",
       "rate_11am_bdt": 125.3143,
       "rate_5pm_bdt": 125.4673
-    },
-    {
-      "date": "2026-12-23",
-      "rate_11am_bdt": 124.7507,
-      "rate_5pm_bdt": 125.1028
     }
   ],
   "cpi_inflation": [
@@ -80,17 +80,17 @@
   ],
   "parts": {
     "usd_bdt_reference_rates": {
-      "updated_at": "2026-12-30T11:55:22Z",
+      "updated_at": "2026-12-30T19:34:29Z",
       "stale": false,
       "error": null
     },
     "cpi_inflation": {
-      "updated_at": "2026-12-30T11:55:23Z",
+      "updated_at": "2026-12-30T19:34:29Z",
       "stale": false,
       "error": null
     },
     "tcb_daily_price_reports": {
-      "updated_at": "2026-12-30T11:55:26Z",
+      "updated_at": "2026-12-30T19:34:32Z",
       "stale": false,
       "error": null
     }
