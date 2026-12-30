@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-30T02:43:12Z",
-  "checked_at": "2026-12-30T02:43:15Z",
+  "updated_at": "2026-12-30T11:55:22Z",
+  "checked_at": "2026-12-30T11:55:26Z",
   "stale": false,
   "error": null,
   "sources": [
@@ -53,6 +53,11 @@
   ],
   "tcb_daily_price_reports": [
     {
+      "date": "2026-12-30",
+      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/5babcb9c-63a5-4589-8bef-4bb611b5a8c6.pdf"
+    },
+    {
       "date": "2026-12-29",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/d3ae4bb5-60be-4bcc-8a9f-764bd30ac105.pdf"
@@ -71,26 +76,21 @@
       "date": "2026-12-26",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/3f23bc88-a4a5-451a-8857-a0f0f2bebfaa.pdf"
-    },
-    {
-      "date": "2026-12-24",
-      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/04eb583c-c031-484b-9948-45921cd6d288.pdf"
     }
   ],
   "parts": {
     "usd_bdt_reference_rates": {
-      "updated_at": "2026-12-30T02:43:12Z",
+      "updated_at": "2026-12-30T11:55:22Z",
       "stale": false,
       "error": null
     },
     "cpi_inflation": {
-      "updated_at": "2026-12-30T02:43:12Z",
+      "updated_at": "2026-12-30T11:55:23Z",
       "stale": false,
       "error": null
     },
     "tcb_daily_price_reports": {
-      "updated_at": "2026-12-30T02:43:15Z",
+      "updated_at": "2026-12-30T11:55:26Z",
       "stale": false,
       "error": null
     }

@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-30T02:43:01Z",
-  "checked_at": "2026-12-30T02:43:10Z",
+  "updated_at": "2026-12-30T11:55:08Z",
+  "checked_at": "2026-12-30T11:55:20Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
@@ -67,6 +67,20 @@
     {
       "agency_code": "SHED",
       "agency_name": "Ministry of Education (SHED)",
+      "title": "সকল শিক্ষা প্রতিষ্ঠানে (নিম্ন মাধ্যমিক/মাধ্যমিক/স্কুল এন্ড কলেজে) ফুলের বাগান করা",
+      "published_date": "2026-12-28",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/aa008d85-191a-41d1-a8f3-d59c557dbe86.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
+      "title": "বেসরকারি শিক্ষা প্রতিষ্ঠানে অতিরিক্ত ফি আদায় প্রসংগে",
+      "published_date": "2026-12-28",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/48de2778-1194-411c-a049-6eac3d628ccf.pdf"
+    },
+    {
+      "agency_code": "SHED",
+      "agency_name": "Ministry of Education (SHED)",
       "title": "৪৬তম বিসিএস (সাধারণ শিক্ষা) ক্যাডারের প্রভাষক পদে পদায়ন",
       "published_date": "2026-12-26",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/4f49474d-c258-448c-b8d3-fe8b3e6dd662.pdf"
@@ -107,18 +121,11 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/55ee5e88-c488-48ad-ba14-db5162b1f231.pdf"
     },
     {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Professor Dr. Md. Zulhash Uddin, Vice-Chancellor of Bangladesh University of Textiles (BUTEX), Tejgaon, Dhaka travelling to China",
-      "published_date": "2026-12-22",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f2617895-94c5-44e1-828a-33aacc2596a4.pdf"
-    },
-    {
-      "agency_code": "SHED",
-      "agency_name": "Ministry of Education (SHED)",
-      "title": "Md. Shoriful Islam (13459), Passport No. [removed], Associate Professor (English), Rajshahi Government City College, Rajshahi has been granted Ex-Bangladesh leave",
-      "published_date": "2026-12-21",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/38438850-ed5d-4ade-b1d8-d654f48d0af2.pdf"
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
+      "title": "অর্থ বিভাগের ইনস্টিটিউট অব পাবলিক ফাইন্যান্স বাংলাদেশ (আইপিএফ)-এর নামে প্রচারিত ‘বেতন নির্ধারন যাচাইকরণ’ সংক্রান্ত ভুয়া বিজ্ঞপ্তি প্রসঙ্গে।",
+      "published_date": "2026-12-30",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/d02a8a2e-9bb5-4853-8cf8-63fcd89a9bf0.pdf"
     },
     {
       "agency_code": "MOF",
@@ -170,11 +177,11 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/aa343246-217c-4961-9b8b-781db2681989.pdf"
     },
     {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "Emergency Return Passage সুবিধা সংক্রান্ত।",
-      "published_date": "2026-12-15",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/e6b725ec-3048-42f6-b07d-d3cb7253fae2.pdf"
+      "agency_code": "BPSC",
+      "agency_name": "Bangladesh Public Service Commission",
+      "title": "জনাব মোঃ মাইদুল ইসলাম (অফিস সহায়ক) কে চাকুরি হতে অপসারণ প্রসঙ্গে।",
+      "published_date": "2026-12-30",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/699dcec4-d59b-4694-8d19-34780842beae.pdf"
     },
     {
       "agency_code": "BPSC",
@@ -226,11 +233,18 @@
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/11/1218a43f-5d21-48c4-87b2-5c5e850d25d8.pdf"
     },
     {
-      "agency_code": "BPSC",
-      "agency_name": "Bangladesh Public Service Commission",
-      "title": "বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের ০৯ (নয়) ক্যাটাগরি পদের যোগদান",
-      "published_date": "2026-09-09",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bpsc/2026/8/fa85d2e8-6b26-465f-af24-19542dc177a4.pdf"
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "সভার নোটিশ - পরিকল্পনা অনুবিভাগ (২৮)",
+      "published_date": "2026-12-30",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/ad96b6f8-dbc4-4513-b8e9-2a0f942a61b4.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "সংশোধিত সভার নোটিশ - পরিকল্পনা বিভাগ (৪১১)",
+      "published_date": "2026-12-30",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/0c8b84a9-a2c6-452f-9532-a20a8d75bac6.pdf"
     },
     {
       "agency_code": "PLANDIV",
@@ -273,20 +287,6 @@
       "title": "০৮.১২.২০২৬ তারিখে একনেক সভার সিদ্ধান্ত অবহিতকরণ (৭৭০)",
       "published_date": "2026-12-24",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/07a1b4cb-54f1-4f4b-928e-510c6af567dd.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "লাইব্রেরীয়ান পদে পদোন্নতি সংক্রান্ত প্রজ্ঞাপন (৮১৬)",
-      "published_date": "2026-12-23",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/4b9a44f4-f46e-4387-b65c-bc48823d183a.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "বদলি/পদায়ন সংক্রান্ত অফিস আদেশ (৮১৫)",
-      "published_date": "2026-12-21",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/77dbc671-ed7d-4963-b342-7cbce5eee14a.pdf"
     },
     {
       "agency_code": "DPE",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-30T02:43:01Z",
+      "updated_at": "2026-12-30T11:55:08Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-30T02:43:02Z",
+      "updated_at": "2026-12-30T11:55:10Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-30T02:43:04Z",
+      "updated_at": "2026-12-30T11:55:12Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-30T02:43:06Z",
+      "updated_at": "2026-12-30T11:55:14Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-30T02:43:07Z",
+      "updated_at": "2026-12-30T11:55:17Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-30T02:43:10Z",
+      "updated_at": "2026-12-30T11:55:20Z",
       "stale": false,
       "error": null
     }
