@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "updated_at": "2026-12-31T01:04:26Z",
-  "checked_at": "2026-12-31T01:04:28Z",
-  "stale": false,
-  "error": null,
+  "checked_at": "2026-12-31T09:30:22Z",
+  "stale": true,
+  "error": "usd_bdt_reference_rates: www.bb.org.bd timed out; cpi_inflation: www.bb.org.bd timed out",
   "sources": [
     "Bangladesh Bank (bb.org.bd)",
     "Trading Corporation of Bangladesh (tcb.gov.bd)"
@@ -53,6 +53,11 @@
   ],
   "tcb_daily_price_reports": [
     {
+      "date": "2026-12-31",
+      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/372e3e73-4d09-4f5c-beb1-bc382508b5d5.pdf"
+    },
+    {
       "date": "2026-12-30",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/5babcb9c-63a5-4589-8bef-4bb611b5a8c6.pdf"
@@ -71,26 +76,21 @@
       "date": "2026-12-27",
       "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/45803259-912d-445b-90c3-4d1ab9d3f03e.pdf"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "Dhaka Daily Retail Market Price Bulletin (TCB)",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tcb/2026/11/3f23bc88-a4a5-451a-8857-a0f0f2bebfaa.pdf"
     }
   ],
   "parts": {
     "usd_bdt_reference_rates": {
       "updated_at": "2026-12-31T01:04:26Z",
-      "stale": false,
-      "error": null
+      "stale": true,
+      "error": "www.bb.org.bd timed out"
     },
     "cpi_inflation": {
       "updated_at": "2026-12-31T01:04:26Z",
-      "stale": false,
-      "error": null
+      "stale": true,
+      "error": "www.bb.org.bd timed out"
     },
     "tcb_daily_price_reports": {
-      "updated_at": "2026-12-31T01:04:28Z",
+      "updated_at": "2026-12-31T09:30:22Z",
       "stale": false,
       "error": null
     }

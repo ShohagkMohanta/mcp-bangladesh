@@ -1,13 +1,20 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-31T01:04:14Z",
-  "checked_at": "2026-12-31T01:04:24Z",
+  "updated_at": "2026-12-31T09:29:01Z",
+  "checked_at": "2026-12-31T09:29:11Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
   "total_agencies": 6,
   "total_notices": 48,
   "notices": [
+    {
+      "agency_code": "DSHE",
+      "agency_name": "Directorate of Secondary & Higher Education",
+      "title": "‘Teacher Training’ এবং ‘Japanese Studies’ কোর্সে অধ্যয়নের জন্য জাপান সরকার প্রদত্ত MEXT Scholarship-2027.",
+      "published_date": "2026-12-31",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/1424ec93-9fa5-46e5-8c6c-9aa1f94965db.pdf"
+    },
     {
       "agency_code": "DSHE",
       "agency_name": "Directorate of Secondary & Higher Education",
@@ -56,13 +63,6 @@
       "title": "প্রফেসর মোহাঃ আতাউল হক খান চৌধুরী, বিশেষ ভারপ্রাপ্ত কর্মকর্তা, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর বাংলাদেশ, ঢাকা এর পিআরএল মঞ্জুরির আদেশ",
       "published_date": "2026-12-17",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6a013b5b-41ed-4247-b8af-3511898daa87.pdf"
-    },
-    {
-      "agency_code": "DSHE",
-      "agency_name": "Directorate of Secondary & Higher Education",
-      "title": "Assistant Director (General Administration), Directorate of Secondary and Higher Education Bangladesh, Dhaka has been Granted Ex-Bangladesh Leave.",
-      "published_date": "2026-12-15",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/f132b7ff-8e55-4de6-b20b-b2af0eba9285.pdf"
     },
     {
       "agency_code": "SHED",
@@ -235,6 +235,13 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "পিইসি সভার বিজ্ঞপ্তি - শিল্প ও শক্তি বিভাগ (৩৮৩)",
+      "published_date": "2026-12-31",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/61c3dbee-bd09-49bd-bbbc-2d479bda5a7f.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "সভার নোটিশ - পরিকল্পনা অনুবিভাগ (২৮)",
       "published_date": "2026-12-30",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/ad96b6f8-dbc4-4513-b8e9-2a0f942a61b4.pdf"
@@ -280,13 +287,6 @@
       "title": "একনেক সভার সিদ্ধান্ত অবহিতকরণ (৭৭১)",
       "published_date": "2026-12-24",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/e7cf721b-6be5-4984-994a-6e2adca91905.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "০৮.১২.২০২৬ তারিখে একনেক সভার সিদ্ধান্ত অবহিতকরণ (৭৭০)",
-      "published_date": "2026-12-24",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/07a1b4cb-54f1-4f4b-928e-510c6af567dd.pdf"
     },
     {
       "agency_code": "DPE",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-31T01:04:14Z",
+      "updated_at": "2026-12-31T09:29:01Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-31T01:04:16Z",
+      "updated_at": "2026-12-31T09:29:03Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-31T01:04:18Z",
+      "updated_at": "2026-12-31T09:29:05Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-31T01:04:20Z",
+      "updated_at": "2026-12-31T09:29:07Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-31T01:04:21Z",
+      "updated_at": "2026-12-31T09:29:08Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-31T01:04:24Z",
+      "updated_at": "2026-12-31T09:29:11Z",
       "stale": false,
       "error": null
     }
