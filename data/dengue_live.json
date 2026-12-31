@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-30T19:34:14Z",
-  "checked_at": "2026-12-30T19:34:16Z",
+  "updated_at": "2026-12-31T01:04:10Z",
+  "checked_at": "2026-12-31T01:04:12Z",
   "stale": false,
   "error": null,
   "source": "DGHS HEOC & Control Room",
@@ -797,17 +797,17 @@
   },
   "parts": {
     "dengue": {
-      "updated_at": "2026-12-30T19:34:14Z",
+      "updated_at": "2026-12-31T01:04:10Z",
       "stale": false,
       "error": null
     },
     "districts": {
-      "updated_at": "2026-12-30T19:34:14Z",
+      "updated_at": "2026-12-31T01:04:10Z",
       "stale": false,
       "error": null
     },
     "measles": {
-      "updated_at": "2026-12-30T19:34:16Z",
+      "updated_at": "2026-12-31T01:04:12Z",
       "stale": false,
       "error": null
     }
