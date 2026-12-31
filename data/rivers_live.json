@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-31T17:55:11Z",
-  "checked_at": "2026-12-31T17:55:11Z",
+  "updated_at": "2026-12-31T23:38:08Z",
+  "checked_at": "2026-12-31T23:38:08Z",
   "stale": false,
   "error": null,
   "source": "FFWC / BWDB",
@@ -1410,7 +1410,7 @@
   ],
   "parts": {
     "readings": {
-      "updated_at": "2026-12-31T17:55:11Z",
+      "updated_at": "2026-12-31T23:38:08Z",
       "stale": false,
       "error": null
     }
