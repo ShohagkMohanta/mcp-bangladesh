@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-31T09:29:01Z",
-  "checked_at": "2026-12-31T09:29:11Z",
+  "updated_at": "2026-12-31T17:55:27Z",
+  "checked_at": "2026-12-31T17:55:37Z",
   "stale": false,
   "error": null,
   "source": "Notice boards of DSHE, SHED, MOF, BPSC, PLANDIV and DPE",
@@ -123,6 +123,13 @@
     {
       "agency_code": "MOF",
       "agency_name": "Ministry of Finance",
+      "title": "৩৯তম “Fiscal Economics and Economic Management (FEEM)” শীর্ষক প্রশিক্ষণ কোর্সে অংশগ্রহণের জন্য কর্মকর্তা মনোনয়ন।",
+      "published_date": "2026-12-31",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/d8ddfc65-24cd-4fae-9c73-229b926ceda0.pdf"
+    },
+    {
+      "agency_code": "MOF",
+      "agency_name": "Ministry of Finance",
       "title": "অর্থ বিভাগের ইনস্টিটিউট অব পাবলিক ফাইন্যান্স বাংলাদেশ (আইপিএফ)-এর নামে প্রচারিত ‘বেতন নির্ধারন যাচাইকরণ’ সংক্রান্ত ভুয়া বিজ্ঞপ্তি প্রসঙ্গে।",
       "published_date": "2026-12-30",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/d02a8a2e-9bb5-4853-8cf8-63fcd89a9bf0.pdf"
@@ -168,13 +175,6 @@
       "title": "বাজেট পরিপত্র-১: মন্ত্রণালয়/বিভাগ ও অন্যান্য প্রতিষ্ঠানসমূহের মধ্যমেয়াদি বাজেট কাঠামো সংশোধন ও হালনাগাদকরণ।",
       "published_date": "2026-12-21",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/c8326538-c125-4fb4-ab28-4b92c1e9e6dd.pdf"
-    },
-    {
-      "agency_code": "MOF",
-      "agency_name": "Ministry of Finance",
-      "title": "অর্থ বিভাগের কোটাভূক্ত সি-১ শ্রেণির বাসা বরাদ্দের বিজ্ঞপ্তি প্রকাশ।",
-      "published_date": "2026-12-21",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/11/aa343246-217c-4961-9b8b-781db2681989.pdf"
     },
     {
       "agency_code": "BPSC",
@@ -235,6 +235,20 @@
     {
       "agency_code": "PLANDIV",
       "agency_name": "Planning Division",
+      "title": "শিক্ষা মন্ত্রণালয় এবং প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়ের প্রকল্পের উন্নয়ন কার্যক্রম ত্বরান্বিতকরণ ও জোরদারকরণের সভার কার্যবিবরণী (১৮৮)",
+      "published_date": "2026-12-31",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/ecd2f0ea-b95c-4327-bd64-5a75fb8fdd2c.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
+      "title": "ব্যক্তিগত কর্মকর্তা পদে পদোন্নতি সংক্রান্ত প্রজ্ঞাপন (৮৪৬)",
+      "published_date": "2026-12-31",
+      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/dddab445-6ea8-46b6-9275-16c11468b5bc.pdf"
+    },
+    {
+      "agency_code": "PLANDIV",
+      "agency_name": "Planning Division",
       "title": "পিইসি সভার বিজ্ঞপ্তি - শিল্প ও শক্তি বিভাগ (৩৮৩)",
       "published_date": "2026-12-31",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/61c3dbee-bd09-49bd-bbbc-2d479bda5a7f.pdf"
@@ -273,20 +287,6 @@
       "title": "পরিকল্পনা বিভাগের মাসিক সমন্বয় সভার নোটিশ (৪০৪)",
       "published_date": "2026-12-24",
       "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/ed549110-77ba-44ed-99d2-d0f189768c7a.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "সমন্বয় সভার বিজ্ঞপ্তি - সাধারণ অর্থনীতি বিভাগ (৩৭)",
-      "published_date": "2026-12-24",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/23827861-9eab-4e85-9425-0abc09bf4dfa.pdf"
-    },
-    {
-      "agency_code": "PLANDIV",
-      "agency_name": "Planning Division",
-      "title": "একনেক সভার সিদ্ধান্ত অবহিতকরণ (৭৭১)",
-      "published_date": "2026-12-24",
-      "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-plandiv/2026/11/e7cf721b-6be5-4984-994a-6e2adca91905.pdf"
     },
     {
       "agency_code": "DPE",
@@ -347,32 +347,32 @@
   ],
   "parts": {
     "DSHE": {
-      "updated_at": "2026-12-31T09:29:01Z",
+      "updated_at": "2026-12-31T17:55:27Z",
       "stale": false,
       "error": null
     },
     "SHED": {
-      "updated_at": "2026-12-31T09:29:03Z",
+      "updated_at": "2026-12-31T17:55:28Z",
       "stale": false,
       "error": null
     },
     "MOF": {
-      "updated_at": "2026-12-31T09:29:05Z",
+      "updated_at": "2026-12-31T17:55:30Z",
       "stale": false,
       "error": null
     },
     "BPSC": {
-      "updated_at": "2026-12-31T09:29:07Z",
+      "updated_at": "2026-12-31T17:55:32Z",
       "stale": false,
       "error": null
     },
     "PLANDIV": {
-      "updated_at": "2026-12-31T09:29:08Z",
+      "updated_at": "2026-12-31T17:55:35Z",
       "stale": false,
       "error": null
     },
     "DPE": {
-      "updated_at": "2026-12-31T09:29:11Z",
+      "updated_at": "2026-12-31T17:55:37Z",
       "stale": false,
       "error": null
     }
