@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "updated_at": "2027-01-01T16:43:31Z",
-  "checked_at": "2027-01-01T16:43:34Z",
+  "updated_at": "2027-01-01T23:40:50Z",
+  "checked_at": "2027-01-01T23:40:53Z",
   "stale": false,
   "error": null,
   "sources": [
@@ -80,17 +80,17 @@
   ],
   "parts": {
     "usd_bdt_reference_rates": {
-      "updated_at": "2027-01-01T16:43:31Z",
+      "updated_at": "2027-01-01T23:40:50Z",
       "stale": false,
       "error": null
     },
     "cpi_inflation": {
-      "updated_at": "2027-01-01T16:43:32Z",
+      "updated_at": "2027-01-01T23:40:51Z",
       "stale": false,
       "error": null
     },
     "tcb_daily_price_reports": {
-      "updated_at": "2027-01-01T16:43:34Z",
+      "updated_at": "2027-01-01T23:40:53Z",
       "stale": false,
       "error": null
     }
