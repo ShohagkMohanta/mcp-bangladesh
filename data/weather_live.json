@@ -1,212 +1,212 @@
 {
   "schema": 2,
-  "updated_at": "2027-01-01T23:40:26Z",
-  "checked_at": "2027-01-01T23:40:28Z",
+  "updated_at": "2027-01-02T06:20:34Z",
+  "checked_at": "2027-01-02T06:20:37Z",
   "stale": false,
   "error": null,
   "source": "Open-Meteo (districts), Bangladesh Meteorological Department (bmd_stations)",
   "note": "BMD rain is for the 24 hours up to 6 AM on bmd_report_date.",
   "total_districts": 15,
-  "observed_at": "2027-01-02T05:30+06:00",
+  "observed_at": "2027-01-02T12:15+06:00",
   "districts": [
     {
       "district": "Dhaka",
       "division": "Dhaka",
-      "temp_c": 14.9,
-      "humidity_pct": 92,
+      "temp_c": 22.3,
+      "humidity_pct": 64,
       "current_rain_mm": 0.0,
-      "wind_kmh": 6.3,
-      "today_max_c": 23.6,
-      "today_min_c": 14.5,
+      "wind_kmh": 5.7,
+      "today_max_c": 23.3,
+      "today_min_c": 14.4,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Chattogram",
       "division": "Chattogram",
-      "temp_c": 15.2,
-      "humidity_pct": 86,
+      "temp_c": 23.9,
+      "humidity_pct": 61,
       "current_rain_mm": 0.0,
-      "wind_kmh": 8.1,
-      "today_max_c": 24.8,
-      "today_min_c": 14.7,
+      "wind_kmh": 6.8,
+      "today_max_c": 24.5,
+      "today_min_c": 14.6,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Rajshahi",
       "division": "Rajshahi",
-      "temp_c": 13.6,
-      "humidity_pct": 94,
+      "temp_c": 22.3,
+      "humidity_pct": 61,
       "current_rain_mm": 0.0,
-      "wind_kmh": 8.2,
-      "today_max_c": 23.3,
+      "wind_kmh": 9.8,
+      "today_max_c": 23.2,
       "today_min_c": 13.3,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Bogura",
       "division": "Rajshahi",
-      "temp_c": 13.2,
-      "humidity_pct": 96,
+      "temp_c": 22.6,
+      "humidity_pct": 61,
       "current_rain_mm": 0.0,
-      "wind_kmh": 7.3,
-      "today_max_c": 23.6,
+      "wind_kmh": 8.5,
+      "today_max_c": 23.4,
       "today_min_c": 12.9,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Naogaon",
       "division": "Rajshahi",
-      "temp_c": 13.4,
-      "humidity_pct": 95,
+      "temp_c": 22.5,
+      "humidity_pct": 60,
       "current_rain_mm": 0.0,
-      "wind_kmh": 7.0,
-      "today_max_c": 23.6,
+      "wind_kmh": 9.9,
+      "today_max_c": 23.5,
       "today_min_c": 13.2,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Sylhet",
       "division": "Sylhet",
-      "temp_c": 13.5,
-      "humidity_pct": 95,
+      "temp_c": 23.9,
+      "humidity_pct": 53,
       "current_rain_mm": 0.0,
-      "wind_kmh": 3.8,
-      "today_max_c": 25.2,
-      "today_min_c": 13.1,
+      "wind_kmh": 3.3,
+      "today_max_c": 25.1,
+      "today_min_c": 13.0,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Sunamganj",
       "division": "Sylhet",
-      "temp_c": 13.2,
-      "humidity_pct": 99,
+      "temp_c": 22.8,
+      "humidity_pct": 57,
       "current_rain_mm": 0.0,
-      "wind_kmh": 1.1,
-      "today_max_c": 24.1,
-      "today_min_c": 12.7,
+      "wind_kmh": 2.2,
+      "today_max_c": 24.0,
+      "today_min_c": 12.3,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Khulna",
       "division": "Khulna",
-      "temp_c": 14.2,
-      "humidity_pct": 93,
+      "temp_c": 23.0,
+      "humidity_pct": 61,
       "current_rain_mm": 0.0,
-      "wind_kmh": 7.2,
-      "today_max_c": 24.3,
-      "today_min_c": 13.4,
+      "wind_kmh": 9.2,
+      "today_max_c": 24.0,
+      "today_min_c": 13.2,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Barishal",
       "division": "Barishal",
-      "temp_c": 15.6,
-      "humidity_pct": 93,
+      "temp_c": 22.5,
+      "humidity_pct": 65,
       "current_rain_mm": 0.0,
-      "wind_kmh": 6.6,
-      "today_max_c": 23.9,
-      "today_min_c": 15.3,
+      "wind_kmh": 9.7,
+      "today_max_c": 23.5,
+      "today_min_c": 15.1,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Rangpur",
       "division": "Rangpur",
-      "temp_c": 12.6,
-      "humidity_pct": 97,
+      "temp_c": 23.0,
+      "humidity_pct": 62,
       "current_rain_mm": 0.0,
-      "wind_kmh": 4.9,
-      "today_max_c": 24.3,
-      "today_min_c": 12.4,
+      "wind_kmh": 4.3,
+      "today_max_c": 23.9,
+      "today_min_c": 12.3,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Kurigram",
       "division": "Rangpur",
-      "temp_c": 12.5,
-      "humidity_pct": 98,
+      "temp_c": 23.0,
+      "humidity_pct": 61,
       "current_rain_mm": 0.0,
-      "wind_kmh": 4.8,
-      "today_max_c": 24.1,
+      "wind_kmh": 5.6,
+      "today_max_c": 23.9,
       "today_min_c": 12.2,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Mymensingh",
       "division": "Mymensingh",
-      "temp_c": 13.8,
-      "humidity_pct": 94,
+      "temp_c": 23.0,
+      "humidity_pct": 61,
       "current_rain_mm": 0.0,
-      "wind_kmh": 6.0,
-      "today_max_c": 24.2,
+      "wind_kmh": 4.9,
+      "today_max_c": 24.0,
       "today_min_c": 13.3,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Cumilla",
       "division": "Chattogram",
-      "temp_c": 14.1,
-      "humidity_pct": 95,
+      "temp_c": 23.7,
+      "humidity_pct": 58,
       "current_rain_mm": 0.0,
-      "wind_kmh": 5.4,
-      "today_max_c": 24.9,
-      "today_min_c": 13.7,
+      "wind_kmh": 6.8,
+      "today_max_c": 24.6,
+      "today_min_c": 13.6,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Feni",
       "division": "Chattogram",
-      "temp_c": 14.5,
-      "humidity_pct": 94,
+      "temp_c": 24.2,
+      "humidity_pct": 56,
       "current_rain_mm": 0.0,
-      "wind_kmh": 7.6,
-      "today_max_c": 25.4,
-      "today_min_c": 14.2,
+      "wind_kmh": 8.3,
+      "today_max_c": 25.2,
+      "today_min_c": 14.1,
       "today_rain_sum_mm": 0.0
     },
     {
       "district": "Cox's Bazar",
       "division": "Chattogram",
-      "temp_c": 15.9,
-      "humidity_pct": 80,
+      "temp_c": 25.5,
+      "humidity_pct": 56,
       "current_rain_mm": 0.0,
-      "wind_kmh": 12.0,
-      "today_max_c": 25.8,
-      "today_min_c": 15.5,
+      "wind_kmh": 9.1,
+      "today_max_c": 25.4,
+      "today_min_c": 15.6,
       "today_rain_sum_mm": 0.0
     }
   ],
-  "bmd_report_date": "2027-01-01",
+  "bmd_report_date": "2027-01-02",
   "bmd_stations": [
     {
       "station": "Dhaka",
       "district": "Dhaka",
       "division": "Dhaka",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.3,
-      "min_c_today": 16.5
+      "max_c_yesterday": 24.4,
+      "min_c_today": 15.1
     },
     {
       "station": "Tangail",
       "district": "Tangail",
       "division": "Dhaka",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 24.7,
-      "min_c_today": 11.8
+      "max_c_yesterday": 23.2,
+      "min_c_today": 12.5
     },
     {
       "station": "Faridpur",
       "district": "Faridpur",
       "division": "Dhaka",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 25.6,
-      "min_c_today": 13.0
+      "max_c_yesterday": 24.4,
+      "min_c_today": 13.7
     },
     {
       "station": "Madaripur",
       "district": "Madaripur",
       "division": "Dhaka",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 25.3,
+      "max_c_yesterday": 23.5,
       "min_c_today": 13.0
     },
     {
@@ -214,127 +214,127 @@
       "district": "Gopalganj",
       "division": "Dhaka",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.0,
-      "min_c_today": 12.0
+      "max_c_yesterday": 24.6,
+      "min_c_today": 11.6
     },
     {
       "station": "Nikli",
       "district": "Kishoreganj",
       "division": "Dhaka",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.0,
-      "min_c_today": 12.5
+      "max_c_yesterday": 24.0,
+      "min_c_today": 12.2
     },
     {
       "station": "Aricha",
       "district": "Manikganj",
       "division": "Dhaka",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.2,
-      "min_c_today": 12.6
+      "max_c_yesterday": 23.7,
+      "min_c_today": 13.6
     },
     {
       "station": "Narsingdi",
       "district": "Narsingdi",
       "division": "Dhaka",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 27.5,
-      "min_c_today": 13.5
+      "max_c_yesterday": 26.5,
+      "min_c_today": 14.2
     },
     {
       "station": "Narayanganj",
       "district": "Narayanganj",
       "division": "Dhaka",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.4,
-      "min_c_today": 16.0
+      "max_c_yesterday": 24.8,
+      "min_c_today": 14.8
     },
     {
       "station": "Rajshahi",
       "district": "Rajshahi",
       "division": "Rajshahi",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 24.3,
-      "min_c_today": 9.4
+      "max_c_yesterday": 24.0,
+      "min_c_today": 11.3
     },
     {
       "station": "Ishurdi",
       "district": "Pabna",
       "division": "Rajshahi",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 24.2,
-      "min_c_today": 10.4
+      "max_c_yesterday": 23.3,
+      "min_c_today": 11.5
     },
     {
       "station": "Bogura",
       "district": "Bogura",
       "division": "Rajshahi",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": null,
-      "min_c_today": 12.8
+      "max_c_yesterday": 22.5,
+      "min_c_today": 13.6
     },
     {
       "station": "Badalgachhi",
       "district": "Naogaon",
       "division": "Rajshahi",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 23.5,
-      "min_c_today": 11.9
+      "max_c_yesterday": 21.5,
+      "min_c_today": 13.0
     },
     {
       "station": "Tarash",
       "district": "Sirajganj",
       "division": "Rajshahi",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 24.5,
-      "min_c_today": 12.7
+      "max_c_yesterday": 22.5,
+      "min_c_today": 12.5
     },
     {
       "station": "Baghabari",
       "district": "Sirajganj",
       "division": "Rajshahi",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 24.4,
-      "min_c_today": 11.8
+      "max_c_yesterday": 22.5,
+      "min_c_today": 12.2
     },
     {
       "station": "Rangpur",
       "district": "Rangpur",
       "division": "Rangpur",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 21.5,
-      "min_c_today": 14.4
+      "max_c_yesterday": 18.8,
+      "min_c_today": 12.8
     },
     {
       "station": "Dinajpur",
       "district": "Dinajpur",
       "division": "Rangpur",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 22.0,
-      "min_c_today": 13.0
+      "max_c_yesterday": 18.0,
+      "min_c_today": 13.1
     },
     {
       "station": "Sayedpur",
       "district": "Nilphamari",
       "division": "Rangpur",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 21.7,
-      "min_c_today": 13.5
+      "max_c_yesterday": 19.0,
+      "min_c_today": 13.8
     },
     {
       "station": "Tetulia",
       "district": "Panchagarh",
       "division": "Rangpur",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 20.1,
-      "min_c_today": 12.4
+      "max_c_yesterday": 18.1,
+      "min_c_today": 13.3
     },
     {
       "station": "Rajarhat",
       "district": "Kurigram",
       "division": "Rangpur",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 22.5,
+      "max_c_yesterday": 24.5,
       "min_c_today": 11.5
     },
     {
@@ -342,7 +342,7 @@
       "district": "Nilphamari",
       "division": "Rangpur",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 20.0,
+      "max_c_yesterday": 22.5,
       "min_c_today": 14.0
     },
     {
@@ -350,95 +350,95 @@
       "district": "Mymensingh",
       "division": "Mymensingh",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 25.4,
-      "min_c_today": 12.3
+      "max_c_yesterday": 22.7,
+      "min_c_today": 11.9
     },
     {
       "station": "Netrokona",
       "district": "Netrokona",
       "division": "Mymensingh",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.0,
-      "min_c_today": 12.5
+      "max_c_yesterday": 23.7,
+      "min_c_today": 12.0
     },
     {
       "station": "Sylhet",
       "district": "Sylhet",
       "division": "Sylhet",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 28.0,
-      "min_c_today": 13.3
+      "max_c_yesterday": 24.6,
+      "min_c_today": 11.1
     },
     {
       "station": "Srimangal",
       "district": "Moulvibazar",
       "division": "Sylhet",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 27.8,
-      "min_c_today": 11.0
+      "max_c_yesterday": 25.2,
+      "min_c_today": 10.2
     },
     {
       "station": "Chattogram",
       "district": "Chattogram",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 29.4,
-      "min_c_today": 17.9
+      "max_c_yesterday": 26.6,
+      "min_c_today": 15.3
     },
     {
       "station": "Rangamati",
       "district": "Rangamati",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 27.5,
-      "min_c_today": 16.0
+      "max_c_yesterday": 25.4,
+      "min_c_today": 14.7
     },
     {
       "station": "Cumilla",
       "district": "Cumilla",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 27.5,
-      "min_c_today": 14.0
+      "max_c_yesterday": 25.5,
+      "min_c_today": 13.0
     },
     {
       "station": "Chandpur",
       "district": "Chandpur",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.6,
-      "min_c_today": 15.2
+      "max_c_yesterday": 24.5,
+      "min_c_today": 14.8
     },
     {
       "station": "M.Court",
       "district": "Noakhali",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.6,
-      "min_c_today": 16.0
+      "max_c_yesterday": 25.5,
+      "min_c_today": 15.0
     },
     {
       "station": "Feni",
       "district": "Feni",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 28.0,
-      "min_c_today": 14.2
+      "max_c_yesterday": 27.0,
+      "min_c_today": 12.5
     },
     {
       "station": "Cox's Bazar",
       "district": "Cox's Bazar",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 29.2,
-      "min_c_today": 18.0
+      "max_c_yesterday": 28.1,
+      "min_c_today": 17.0
     },
     {
       "station": "Sandwip",
       "district": "Chattogram",
       "division": "Chattogram",
       "rain_24h_mm": null,
-      "max_c_yesterday": 29.1,
+      "max_c_yesterday": null,
       "min_c_today": null
     },
     {
@@ -446,31 +446,31 @@
       "district": "Chattogram",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 27.5,
-      "min_c_today": 15.8
+      "max_c_yesterday": 26.8,
+      "min_c_today": 15.2
     },
     {
       "station": "Hatiya",
       "district": "Noakhali",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 27.2,
-      "min_c_today": 13.2
+      "max_c_yesterday": 27.4,
+      "min_c_today": 13.0
     },
     {
       "station": "Kutubdia",
       "district": "Cox's Bazar",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": null,
-      "min_c_today": 14.3
+      "max_c_yesterday": 27.8,
+      "min_c_today": 13.5
     },
     {
       "station": "Teknaf",
       "district": "Cox's Bazar",
       "division": "Chattogram",
       "rain_24h_mm": null,
-      "max_c_yesterday": 29.7,
+      "max_c_yesterday": 29.4,
       "min_c_today": null
     },
     {
@@ -478,122 +478,122 @@
       "district": "Chattogram",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 29.5,
-      "min_c_today": 16.7
+      "max_c_yesterday": 29.0,
+      "min_c_today": 15.5
     },
     {
       "station": "Bandarban",
       "district": "Bandarban",
       "division": "Chattogram",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 28.4,
-      "min_c_today": 14.4
+      "max_c_yesterday": 26.5,
+      "min_c_today": 13.7
     },
     {
       "station": "Ramgati",
       "district": "Lakshmipur",
       "division": "Chattogram",
-      "rain_24h_mm": null,
-      "max_c_yesterday": 27.0,
-      "min_c_today": null
+      "rain_24h_mm": 0.0,
+      "max_c_yesterday": 24.8,
+      "min_c_today": 11.6
     },
     {
       "station": "Khulna",
       "district": "Khulna",
       "division": "Khulna",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.5,
-      "min_c_today": 13.8
+      "max_c_yesterday": 24.5,
+      "min_c_today": 13.3
     },
     {
       "station": "Mongla",
       "district": "Bagerhat",
       "division": "Khulna",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.3,
-      "min_c_today": 16.5
+      "max_c_yesterday": 25.0,
+      "min_c_today": 14.0
     },
     {
       "station": "Satkhira",
       "district": "Satkhira",
       "division": "Khulna",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 25.8,
-      "min_c_today": 14.5
+      "max_c_yesterday": 24.0,
+      "min_c_today": 13.2
     },
     {
       "station": "Jashore",
       "district": "Jashore",
       "division": "Khulna",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.8,
-      "min_c_today": 12.2
+      "max_c_yesterday": 25.2,
+      "min_c_today": 11.4
     },
     {
       "station": "Chuadanga",
       "district": "Chuadanga",
       "division": "Khulna",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 24.4,
-      "min_c_today": 10.4
+      "max_c_yesterday": 23.5,
+      "min_c_today": 10.6
     },
     {
       "station": "Kumarkhali",
       "district": "Kushtia",
       "division": "Khulna",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.0,
-      "min_c_today": 11.6
+      "max_c_yesterday": 23.4,
+      "min_c_today": 12.5
     },
     {
       "station": "Koyra",
       "district": "Khulna",
       "division": "Khulna",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 26.5,
-      "min_c_today": 14.5
+      "max_c_yesterday": 24.6,
+      "min_c_today": 13.5
     },
     {
       "station": "Barishal",
       "district": "Barishal",
       "division": "Barishal",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 27.0,
-      "min_c_today": 13.5
+      "max_c_yesterday": 25.8,
+      "min_c_today": 12.4
     },
     {
       "station": "Patuakhali",
       "district": "Patuakhali",
       "division": "Barishal",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 27.3,
-      "min_c_today": 14.9
+      "max_c_yesterday": 26.0,
+      "min_c_today": 13.2
     },
     {
       "station": "Khepupara",
       "district": "Patuakhali",
       "division": "Barishal",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 28.0,
-      "min_c_today": 15.5
+      "max_c_yesterday": 26.0,
+      "min_c_today": 12.5
     },
     {
       "station": "Bhola",
       "district": "Bhola",
       "division": "Barishal",
       "rain_24h_mm": 0.0,
-      "max_c_yesterday": 27.5,
-      "min_c_today": 14.0
+      "max_c_yesterday": 25.6,
+      "min_c_today": 12.8
     }
   ],
   "parts": {
     "open_meteo": {
-      "updated_at": "2027-01-01T23:40:26Z",
+      "updated_at": "2027-01-02T06:20:34Z",
       "stale": false,
       "error": null
     },
     "bmd": {
-      "updated_at": "2027-01-01T23:40:28Z",
+      "updated_at": "2027-01-02T06:20:37Z",
       "stale": false,
       "error": null
     }
